@@ -1,0 +1,22 @@
+{"loop": "control", "round": 1, "passed": false, "errors": 1}
+{"status": "수정 실행 실패 — 교사 확인 필요", "actual_validation_rounds": 1, "final_output": "initial.json"}
+test_failed_runtime_does_not_claim_reverification (test_loop_control.LoopControlTests.test_failed_runtime_does_not_claim_reverification) ... ok
+{"loop": "control", "round": 1, "passed": true, "errors": 0}
+{"status": "초안 검증 통과", "actual_validation_rounds": 1, "final_output": "initial.json"}
+test_pass_ends_without_extra_generation (test_loop_control.LoopControlTests.test_pass_ends_without_extra_generation) ... ok
+{"loop": "control", "round": 1, "passed": false, "errors": 1}
+{"loop": "control", "round": 2, "passed": false, "errors": 1}
+test_stop_after_three_failed_validations (test_loop_control.LoopControlTests.test_stop_after_three_failed_validations) ... ok
+{"loop": "control", "round": 3, "passed": false, "errors": 1}
+{"status": "교사 확인 필요", "actual_validation_rounds": 3, "final_output": "results/control-repair-3/output.json"}
+test_detect_exact_copy (test_uniqueness.UniquenessTests.test_detect_exact_copy) ... ok
+test_detect_reused_sentence_inside_different_comments (test_uniqueness.UniquenessTests.test_detect_reused_sentence_inside_different_comments) ... ok
+test_empty_holds_are_not_comments (test_uniqueness.UniquenessTests.test_empty_holds_are_not_comments) ... ok
+test_equivalent_rephrasing_is_allowed (test_uniqueness.UniquenessTests.test_equivalent_rephrasing_is_allowed) ... ok
+test_ignore_spacing_punctuation_and_id (test_uniqueness.UniquenessTests.test_ignore_spacing_punctuation_and_id) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.076s
+
+OK
+

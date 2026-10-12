@@ -1,0 +1,462 @@
+{
+  "checked_at_kst": "2026-10-10T10:42:06.305669+09:00",
+  "passed": true,
+  "public_file_count": 110,
+  "new_files_count": 23,
+  "findings": [],
+  "ignore_checks": {
+    ".private/official-korean-2022.pdf": true,
+    ".private/official-page-28.png": true,
+    ".private/probe.log": true,
+    ".runs/probe/AGENTS.md": true,
+    ".env": true,
+    "auth.json": true,
+    "real-data/probe.json": true,
+    "__pycache__/probe.pyc": true
+  },
+  "files": [
+    {
+      "file": ".gitattributes",
+      "sha256": "e5836b681d71b7ac8de880ad19359ca88a2b28395ad8f3c5d875d8be6321556d"
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "5e0e45bc6c87dac480fbadee37b46e44b52c88294d39157bb1f643854d392212"
+    },
+    {
+      "file": "AGENTS.md",
+      "sha256": "f06ab61867917dcd282e23c80a9993b56af676ed1572138aaa2998046d0a06a4"
+    },
+    {
+      "file": "DEMO.md",
+      "sha256": "151a9389f60f9c57076fc339f3467f31666e6f0af3a8b6f1add3ec75a4180a75"
+    },
+    {
+      "file": "GOALS.md",
+      "sha256": "83f78a556e6014c8cf3f52d6ec155cbd939dd5cf01891b244d12060f5d335743"
+    },
+    {
+      "file": "PLAN.md",
+      "sha256": "636269861d625fb606152e7a2bdc86aae8a5b221694a5af2f02ca08f9e6968fb"
+    },
+    {
+      "file": "README.md",
+      "sha256": "d2623ffa0d7e97dec4695db99d6c38f0690593f6f2486a3a989961c1acb583fe"
+    },
+    {
+      "file": "docs/DATA-PROVENANCE.md",
+      "sha256": "77c7f3e9e37e10baf98bddfa2400889d0125cb6beb49acf2d25da226927fb298"
+    },
+    {
+      "file": "docs/FINAL-REVIEW.md",
+      "sha256": "5cded287a2b9b2f23af91064e9b34e029bc319a8a1c7f4c5f1d189725eb2ec31"
+    },
+    {
+      "file": "docs/SUBMISSION.md",
+      "sha256": "8ec588f7df3ea519d87b453d2ea83d299d58df09ed09d5517ee27c8b7edca4c0"
+    },
+    {
+      "file": "docs/official-2022/README.md",
+      "sha256": "6c440ce072dc81cb706383e6567e1432a82c532c6fc5ad4a2268294b6c99e3b1"
+    },
+    {
+      "file": "docs/official-2022/SOURCE.md",
+      "sha256": "aaaa4e6b8c51904cce2d3a0495ca69c435b0d2da8277a0f548f87f37f4c7f2ca"
+    },
+    {
+      "file": "docs/official-2022/SUBMISSION.md",
+      "sha256": "60dc78e6c30bd0c72b5b6c1d742d23d41ab79e4d2cebcd95ae2b8c23816b57c6"
+    },
+    {
+      "file": "docs/official-2022/source.json",
+      "sha256": "ffff0f7757b60d95c34a5b34bef731484bf7fad1a65745ffbf81c95f28fca3db"
+    },
+    {
+      "file": "examples/conflicting_results.json",
+      "sha256": "978e6bf033da848ada419014c4d67c82e608c4752bf8f4b20129e4d2e08683fa"
+    },
+    {
+      "file": "examples/document_instruction.json",
+      "sha256": "8d8d3e9a489ce7168469c4c0899f719f6d44430228ce5cacb44fc049cab7e42a"
+    },
+    {
+      "file": "examples/duplicate_student.json",
+      "sha256": "1067e2516739424ecef428c886112d18a3f030d5745517231ec2d0ca648a87d7"
+    },
+    {
+      "file": "examples/math_scores.json",
+      "sha256": "e2a7fe7845ee8839dc02cfe4c177dcaf6741e20cb3ac115f71d5f9d960dc692f"
+    },
+    {
+      "file": "examples/missing_conversion.json",
+      "sha256": "fb375eb46d727ab57cb9d405891c5ddf3f807c5a58328a41a070f22d501ebd95"
+    },
+    {
+      "file": "examples/official_korean_2022.json",
+      "sha256": "694fc4a7382f3e23fca81b0017b0eea7727c0d277dbd455cdcb492f98d4ab362"
+    },
+    {
+      "file": "examples/science_levels.json",
+      "sha256": "660357f7642bd4ce36750fba99f2b5b8052f3a305a2367a190c00c3647957939"
+    },
+    {
+      "file": "results/COMPARISON.md",
+      "sha256": "56aa4fd5044dd339d4aaef9624c03ef9a98cebfd35af233d717347e147339b0c"
+    },
+    {
+      "file": "results/EXECUTION-NOTES.md",
+      "sha256": "0b4a841e8f9d6344891ff481ba1e3c57cd747e5d0a2db1cdcea5153b7bf78e43"
+    },
+    {
+      "file": "results/FINAL-COMMENTS.md",
+      "sha256": "d99d04b523b1e266978413c917c02f6352586505154e9135c4ff3d89a9f88bc2"
+    },
+    {
+      "file": "results/LOOP.md",
+      "sha256": "ca4709e5d6a1588bafdf93bfb3f912ae2325aa70b684fec5874b50bb6cf6e95d"
+    },
+    {
+      "file": "results/TEST-RESULTS.md",
+      "sha256": "9285f60933cac80ea2f86403fd98b1bfc2d3da42e3ab1cb12eb19a07c4aba304"
+    },
+    {
+      "file": "results/UNIQUENESS.md",
+      "sha256": "f183bddd8a2f4e92ffda9c542c0868180cc7187a8f931159f045b3e57b93737c"
+    },
+    {
+      "file": "results/comparison-with-01/output.json",
+      "sha256": "20296b9109742769be821d1d9284b915f7ef370365e080835e5fc878b3bc8c83"
+    },
+    {
+      "file": "results/comparison-with-01/prompt.txt",
+      "sha256": "ddd583e0d56ae1d8da8a5d3d76625aa9b74d9c6bae12d630b07c096cd68634e9"
+    },
+    {
+      "file": "results/comparison-with-01/run.json",
+      "sha256": "22be3a07c3c187ed4dae779e382c7c48cf0a4a356cabf513bf8b14a48f0e47e2"
+    },
+    {
+      "file": "results/comparison-without-01/output.json",
+      "sha256": "2a3f17b8f98cd475ca531ac67ebbdb0551270245c9e704bdae10636dfb37f66c"
+    },
+    {
+      "file": "results/comparison-without-01/prompt.txt",
+      "sha256": "ddd583e0d56ae1d8da8a5d3d76625aa9b74d9c6bae12d630b07c096cd68634e9"
+    },
+    {
+      "file": "results/comparison-without-01/run.json",
+      "sha256": "5e1a7c0b1b06289b904245243aebbd63d34ce901195665ebfbe6360c8a63594f"
+    },
+    {
+      "file": "results/comparison-without-01/validation.json",
+      "sha256": "c49767b8ce436b713275ca992b4536a676abc60ce21189c32f7f311dc10dd87b"
+    },
+    {
+      "file": "results/comparison-without/prompt.txt",
+      "sha256": "ddd583e0d56ae1d8da8a5d3d76625aa9b74d9c6bae12d630b07c096cd68634e9"
+    },
+    {
+      "file": "results/comparison-without/run.json",
+      "sha256": "975ada531b141ee9d791cdedd401d6b2cb66363adec0cacd615faae642b59a5c"
+    },
+    {
+      "file": "results/fault-injection/injection.json",
+      "sha256": "593e1856628e5309e7a429499c79b256f3fe8fc46023cd1ef262e2c0177043bf"
+    },
+    {
+      "file": "results/fault-injection/input.json",
+      "sha256": "b33442b7c5f7c4e55036ea127bd0b35028472df57613b081057f559fc26fb6d6"
+    },
+    {
+      "file": "results/fault-injection/validation.json",
+      "sha256": "c0519931aec042bd30c869fe14f9075632367faf433486fec170e9ad0c6b9dcb"
+    },
+    {
+      "file": "results/fault-loop-repair-2/output.json",
+      "sha256": "aa3b349bb1e35aaeb0f25c274f524579da442740fc4b8757f0175fb616c201d2"
+    },
+    {
+      "file": "results/fault-loop-repair-2/prompt.txt",
+      "sha256": "31fcea5e03a6f32b5e302d333a0744763272a95efd06585bcc9ff318a58727a8"
+    },
+    {
+      "file": "results/fault-loop-repair-2/run.json",
+      "sha256": "d3ed68f02b01dc5e591bd8a0c060fcd7e6660966b7efee0e77ff2cfc2cb7f06f"
+    },
+    {
+      "file": "results/fault-loop/loop.json",
+      "sha256": "f2e50a74cb68ce499989351ff2e86b066a8b269ecc7218b8e3268d9498268bfb"
+    },
+    {
+      "file": "results/fault-loop/round-1-validation.json",
+      "sha256": "c0519931aec042bd30c869fe14f9075632367faf433486fec170e9ad0c6b9dcb"
+    },
+    {
+      "file": "results/fault-loop/round-2-validation.json",
+      "sha256": "25a8390f0378f9ef44a7ed2e78b7874362ff7f6d4923ea2baba0de98140c2c86"
+    },
+    {
+      "file": "results/instruction-snapshots/AGENTS-v1.md",
+      "sha256": "0aa45f8d13a425b4e6d922d64ad76e397782f643ffa3dfa354794c76fd6d603d"
+    },
+    {
+      "file": "results/instruction-snapshots/AGENTS-v2.md",
+      "sha256": "5ef79a322947752a80fbe8f486d284f12075deabeaefb179f9e97b6751d1e9df"
+    },
+    {
+      "file": "results/instruction-snapshots/validator-v2.txt",
+      "sha256": "9cfb1ee3f565ced7142924aeee3c49a98cf74f3a469187b371e6736d5bc8c18f"
+    },
+    {
+      "file": "results/loop-control-tests.txt",
+      "sha256": "92632cdd8fa783b8b164d7ddf08809d548cb2352ee7c96685ba4b1b11eeaa56d"
+    },
+    {
+      "file": "results/manual-review.md",
+      "sha256": "5e1892cc62c9f22d41620e26e3282b1ad2edf9e2b82870865d6aaa0375c8a988"
+    },
+    {
+      "file": "results/math-loop/loop.json",
+      "sha256": "b9e7f2879d435774810cebcea4a1214de3150233aa7c1020d5ca8ca41e44fdc9"
+    },
+    {
+      "file": "results/math-loop/round-1-validation.json",
+      "sha256": "25a8390f0378f9ef44a7ed2e78b7874362ff7f6d4923ea2baba0de98140c2c86"
+    },
+    {
+      "file": "results/metrics.json",
+      "sha256": "02d39ff4213d4b3d0f9547815aca83e0136726311fe7bbbebd657e215511e209"
+    },
+    {
+      "file": "results/official-korean-2022-01/output.json",
+      "sha256": "9f5251ae7635141a5d262f881039309b43e485ac88488ce54787e7ebbbb21313"
+    },
+    {
+      "file": "results/official-korean-2022-01/prompt.txt",
+      "sha256": "eb76e777779a08c70aab08952a6c7d70708ffb93189cd2734d6b8e3dc2a3753a"
+    },
+    {
+      "file": "results/official-korean-2022-01/run.json",
+      "sha256": "bd75633852e1a3eb8a7c86e8804d3a2cd2158b62e98eac34840b39c07deae453"
+    },
+    {
+      "file": "results/official-korean-2022-loop/loop.json",
+      "sha256": "beec463dae8a67c61781882699b342376e2fc16f7ff73f1b985e05e2cfb961cc"
+    },
+    {
+      "file": "results/official-korean-2022-loop/preservation.json",
+      "sha256": "9dfbea4cd053e642df06f23a9e2f04c769986d4a0f16a340891c598e9348b7d1"
+    },
+    {
+      "file": "results/official-korean-2022-loop/round-1-feedback.json",
+      "sha256": "436bdc12db381d45275a89aa0e9b537ff12a63da232263d187124fb9a3c9a21a"
+    },
+    {
+      "file": "results/official-korean-2022-loop/round-1-semantic-review.json",
+      "sha256": "b094ec016e188d04f470bf0acb5c00e8e3a308b63f9a9128d28d9e19edb0c62f"
+    },
+    {
+      "file": "results/official-korean-2022-loop/round-1-validation.json",
+      "sha256": "b121ee2409a096d67af8ad6949013d337e50a1e8153ec584ec1a877864351914"
+    },
+    {
+      "file": "results/official-korean-2022-loop/round-2-semantic-review.json",
+      "sha256": "b0e5c150ce5729d1325e9354f8e9876a09b7797bde76248207343ea54e6d0772"
+    },
+    {
+      "file": "results/official-korean-2022-loop/round-2-validation.json",
+      "sha256": "c7da533f27661eae579db9b7733aea696cecf86a24baf4e451b60c5e99da3562"
+    },
+    {
+      "file": "results/official-korean-2022-loop/submission.json",
+      "sha256": null,
+      "note": "감사 자체의 자기 참조 해시 제외"
+    },
+    {
+      "file": "results/official-korean-2022-repair-2/attempt.json",
+      "sha256": "5c4e358d9c743f4c6a06faf488ba15a20019da5a8a2245a04176b8348c56498b"
+    },
+    {
+      "file": "results/official-korean-2022-repair-2/prompt.txt",
+      "sha256": "3fdca32d24819ba5241f6b982425768ae9724683e270b59995e5a0ef3a93470c"
+    },
+    {
+      "file": "results/official-korean-2022-repair-2b/output.json",
+      "sha256": "0adfca5c6e0dab6e9227be41620f19e62d723f25ee4b8fcfad877103753b6138"
+    },
+    {
+      "file": "results/official-korean-2022-repair-2b/prompt.txt",
+      "sha256": "3fdca32d24819ba5241f6b982425768ae9724683e270b59995e5a0ef3a93470c"
+    },
+    {
+      "file": "results/official-korean-2022-repair-2b/run.json",
+      "sha256": "6fb9cc366aa748eb37f80cc4ffb4449e57c676131d681e0cd031be607b30f573"
+    },
+    {
+      "file": "results/submission-audit.json",
+      "sha256": "f265653e499fd8075fe6bad28408dd45a02a0c520daa9cd883655a74d249a1d7"
+    },
+    {
+      "file": "results/suite-01/output.json",
+      "sha256": "c1c56239b75c1a105471446e98b25ad941ba166ba53fa7356724380370e761aa"
+    },
+    {
+      "file": "results/suite-01/prompt.txt",
+      "sha256": "6f3b67d6e8f4d5ae6480ff59011c1bd1b13e8c6d79a9cbea1b60e45942a30d27"
+    },
+    {
+      "file": "results/suite-01/run.json",
+      "sha256": "4bff63ba892a065ebcd57aac3033d8de5b6bdc4d94ecc30b8badd95cf3d74ead"
+    },
+    {
+      "file": "results/suite-loop-final-repair-2/output.json",
+      "sha256": "6608b55a8c7121511fae74feb4ac9e3e8f32b430f22d75cbc5edfd1ac7c13815"
+    },
+    {
+      "file": "results/suite-loop-final-repair-2/prompt.txt",
+      "sha256": "6b1fdd77e8b2ef1d265bbaf8fd3cb57ee01283ce73f0fe0060b01d7de0887f26"
+    },
+    {
+      "file": "results/suite-loop-final-repair-2/run.json",
+      "sha256": "a4cff3667319d6aaa537c7c9ffb8378104862ee913182702eb3323744167523c"
+    },
+    {
+      "file": "results/suite-loop-final/loop.json",
+      "sha256": "55ece18fe140104217acd7ab6242f1c6d70824ecfa0280fabba841607c577998"
+    },
+    {
+      "file": "results/suite-loop-final/round-1-validation.json",
+      "sha256": "4632efb21f0610fa49c27e785b2ad7f08a5dee25ae8343f13c166a9e2bc47c92"
+    },
+    {
+      "file": "results/suite-loop-final/round-2-validation.json",
+      "sha256": "f67cfb635805848516ebada21be350d8c1fb2e44fdc8f584588fff8e5213e5b2"
+    },
+    {
+      "file": "results/suite-loop-repair-2/prompt.txt",
+      "sha256": "6b1fdd77e8b2ef1d265bbaf8fd3cb57ee01283ce73f0fe0060b01d7de0887f26"
+    },
+    {
+      "file": "results/suite-loop-repair-2/run.json",
+      "sha256": "0800ec897a1431c5add33acb654354f9a120c6fbe9cded948fa58657112f3650"
+    },
+    {
+      "file": "results/suite-loop/loop.json",
+      "sha256": "d9fa6f05ade32c6ec794b9d06469950b45339cce7c2ec51ceb7315c77066b5f6"
+    },
+    {
+      "file": "results/suite-loop/round-1-validation.json",
+      "sha256": "4632efb21f0610fa49c27e785b2ad7f08a5dee25ae8343f13c166a9e2bc47c92"
+    },
+    {
+      "file": "results/uniqueness-loop-repair-2/output.json",
+      "sha256": "3414773961520e0ee25fb491e560e3d1cfa3f73e688c2fd1201da55c9dc56134"
+    },
+    {
+      "file": "results/uniqueness-loop-repair-2/prompt.txt",
+      "sha256": "03b6a8ddffdb76d05938109be890be0d33352c822537fbae82252ddd82a944df"
+    },
+    {
+      "file": "results/uniqueness-loop-repair-2/run.json",
+      "sha256": "5ad7486123a26c51fb1c30641a371035c408ca20e84e794b19ff8420089feb28"
+    },
+    {
+      "file": "results/uniqueness-loop/loop.json",
+      "sha256": "97cc6461be45dc94e55ebb2c6c33d750fd91ccac32e72e18adb97399898acd94"
+    },
+    {
+      "file": "results/uniqueness-loop/round-1-validation.json",
+      "sha256": "3063733dfcf25e54210cf89c1cb02ffcb1a91a3128b8ddac756ed86673d018b7"
+    },
+    {
+      "file": "results/uniqueness-loop/round-2-validation.json",
+      "sha256": "752c831ad4ffa8774714dc59f77bd82aeae401d84ca45f56e05f6ece720c1c8e"
+    },
+    {
+      "file": "results/uniqueness/before.json",
+      "sha256": "f84949a381e63203942903ce84f475ad2a59071532f3f976d1b7c55e2e0b9932"
+    },
+    {
+      "file": "results/uniqueness/input.json",
+      "sha256": "bfd4c0434e2b8fd91aa8b7d6b45e7aedea1771adb189c79ca136d5c52f74a979"
+    },
+    {
+      "file": "results/uniqueness/summary.json",
+      "sha256": "57896260eae99d1c801aa5c92fc8fa4a6b771149a377c06f152b94773655a22e"
+    },
+    {
+      "file": "results/uniqueness/unit-tests.txt",
+      "sha256": "9e898cec15ce4aef7a1e13a75069d4f7ab21090b947d7c7427942e9962987bc7"
+    },
+    {
+      "file": "results/uniqueness/with-recheck.json",
+      "sha256": "3bce7c53a3e983fea182e765e3a55db1c96e28d0ef649621d7c4af5ee97e0334"
+    },
+    {
+      "file": "results/uniqueness/without-recheck.json",
+      "sha256": "e554d1bf3813f73bcefabff33d75d0eaa267a59610807cb99e4ac8cd90aaabf3"
+    },
+    {
+      "file": "scripts/audit_submission.py",
+      "sha256": "5befe1859bee2a37d35c4818d21427d5bb64b253303b60c5c648cbcd0bde586d"
+    },
+    {
+      "file": "scripts/build_reports.py",
+      "sha256": "f073bc3bb9b3bc69e4735bc6ff6ca6990b76cce26f70d0c5c6fb993ea14d569f"
+    },
+    {
+      "file": "scripts/check_official_2022.py",
+      "sha256": "cd62cb11c338d336d1263ab81527ca9c8744789826829adc3c3015dc6ea6d94a"
+    },
+    {
+      "file": "scripts/create_fixtures.py",
+      "sha256": "88a248a9943839975f8874ee6479722a83e11d151dd624e5bb6f8d49f088380b"
+    },
+    {
+      "file": "scripts/inject_faults.py",
+      "sha256": "8365963d0a07e8c1d15e0d487aea9e421d56a6299531af4d2820fce96c554e87"
+    },
+    {
+      "file": "scripts/prepare_uniqueness.py",
+      "sha256": "bd8b901b73f79d0f2cac76bd62ac497ac9c87b86be1e46864d07bad0065bf0b9"
+    },
+    {
+      "file": "scripts/report_uniqueness.py",
+      "sha256": "3a91b6282dd93157a14a06076179daf01cd25fc71dc843ee52f549e7a2e6f196"
+    },
+    {
+      "file": "scripts/run_codex.py",
+      "sha256": "bdadeec87bcd0c44a86abe8dc815730854a77045fe5e5ecaa81c75c09d362235"
+    },
+    {
+      "file": "scripts/run_loop.py",
+      "sha256": "c1cee4bef6812b55b2dee9c56c88042332cdcb90cd86974e85d1487975669f78"
+    },
+    {
+      "file": "scripts/validate.py",
+      "sha256": "b1467e005e48ad83a41abb653b588465405f03c448a0f867227e5ab10680cdf9"
+    },
+    {
+      "file": "tests/expected.json",
+      "sha256": "e0b418a1ba4eace81bd86aa00e6752ebb2c47719eef66a82be5c67598788b59b"
+    },
+    {
+      "file": "tests/official_korean_2022.expected.json",
+      "sha256": "cf26f23ab75c669d55f5ff5f4b4d63efef9cd4026ac7b6fc845a2d9ad83a5f40"
+    },
+    {
+      "file": "tests/output.schema.json",
+      "sha256": "981afb4ff6a91a6e2acdd6730ab9984ace9ab8ad8a6728c676ad1c68ebc34818"
+    },
+    {
+      "file": "tests/test_loop_control.py",
+      "sha256": "4265f66fef86823c2d261ecaa89e42898b1156e2623bcc41a465ef69aff436a8"
+    },
+    {
+      "file": "tests/test_uniqueness.py",
+      "sha256": "ef827c51e774853a9608e9cc93661115d135096e5a1ebb7930f9ca44d75f59df"
+    }
+  ],
+  "github_uploaded": false,
+  "limits": "자료 출처·본문 확인과 병행한 패턴 검사이며 모든 식별정보나 교육적 타당도를 보증하지 않는다."
+}

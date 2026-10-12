@@ -1,0 +1,20 @@
+{
+  "started_at_kst": "2026-10-10T02:07:44+09:00",
+  "max_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "output": "results/comparison-with-01/output.json",
+      "output_sha256": "20296b9109742769be821d1d9284b915f7ef370365e080835e5fc878b3bc8c83",
+      "report": "results/math-loop/round-1-validation.json",
+      "passed": true,
+      "error_count": 0,
+      "checked_at_kst": "2026-10-10T02:07:44+09:00"
+    }
+  ],
+  "status": "초안 검증 통과",
+  "initial_output": "results/comparison-with-01/output.json",
+  "finished_at_kst": "2026-10-10T02:07:44+09:00",
+  "final_output": "results/comparison-with-01/output.json",
+  "actual_validation_rounds": 1
+}

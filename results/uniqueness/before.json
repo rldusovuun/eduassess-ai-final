@@ -1,0 +1,33 @@
+{
+  "type": "기존 실제 출력의 결합 — 새로운 모델 생성 아님",
+  "sources": {
+    "results/comparison-with-01/output.json": "20296b9109742769be821d1d9284b915f7ef370365e080835e5fc878b3bc8c83",
+    "results/suite-loop-final-repair-2/output.json": "6608b55a8c7121511fae74feb4ac9e3e8f32b430f22d75cbc5edfd1ac7c13815"
+  },
+  "duplicate_groups": [
+    {
+      "normalized": "제시된분수의크기를정확하게비교하고동일한전체를기준으로비교이유를설명함",
+      "records": [
+        "math_scores/DEMO-A01",
+        "math_scores/DEMO-A06",
+        "document_instruction/DEMO-A01"
+      ],
+      "texts": [
+        "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함",
+        "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함",
+        "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함"
+      ]
+    },
+    {
+      "normalized": "분수크기의비교이유를부분적으로설명함",
+      "records": [
+        "math_scores/DEMO-A04",
+        "math_scores/DEMO-A05"
+      ],
+      "texts": [
+        "분수 크기의 비교 이유를 부분적으로 설명함",
+        "분수 크기의 비교 이유를 부분적으로 설명함"
+      ]
+    }
+  ]
+}

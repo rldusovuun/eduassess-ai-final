@@ -1,0 +1,456 @@
+{
+  "checked_at_kst": "2026-10-10T03:00:50+09:00",
+  "passed": true,
+  "public_file_count": 87,
+  "findings": [],
+  "evidence_integrity_errors": [],
+  "ignore_checks": {
+    ".private/probe.log": true,
+    ".runs/probe/AGENTS.md": true,
+    "real-data/probe.json": true,
+    ".env": true,
+    "auth.json": true,
+    "paper.pdf": true,
+    "image.png": true,
+    "__pycache__/probe.pyc": true
+  },
+  "files": [
+    {
+      "file": ".gitattributes",
+      "sha256": "e5836b681d71b7ac8de880ad19359ca88a2b28395ad8f3c5d875d8be6321556d",
+      "bytes": 205
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "5e0e45bc6c87dac480fbadee37b46e44b52c88294d39157bb1f643854d392212",
+      "bytes": 108
+    },
+    {
+      "file": "AGENTS.md",
+      "sha256": "f06ab61867917dcd282e23c80a9993b56af676ed1572138aaa2998046d0a06a4",
+      "bytes": 10509
+    },
+    {
+      "file": "DEMO.md",
+      "sha256": "151a9389f60f9c57076fc339f3467f31666e6f0af3a8b6f1add3ec75a4180a75",
+      "bytes": 14358
+    },
+    {
+      "file": "GOALS.md",
+      "sha256": "83f78a556e6014c8cf3f52d6ec155cbd939dd5cf01891b244d12060f5d335743",
+      "bytes": 3229
+    },
+    {
+      "file": "PLAN.md",
+      "sha256": "636269861d625fb606152e7a2bdc86aae8a5b221694a5af2f02ca08f9e6968fb",
+      "bytes": 3947
+    },
+    {
+      "file": "README.md",
+      "sha256": "ae7a168eeac7ba91d421491eb9f9fe16f28790210171d8f2b34dd77d498177d0",
+      "bytes": 11987
+    },
+    {
+      "file": "docs/DATA-PROVENANCE.md",
+      "sha256": "77c7f3e9e37e10baf98bddfa2400889d0125cb6beb49acf2d25da226927fb298",
+      "bytes": 2605
+    },
+    {
+      "file": "docs/FINAL-REVIEW.md",
+      "sha256": "5cded287a2b9b2f23af91064e9b34e029bc319a8a1c7f4c5f1d189725eb2ec31",
+      "bytes": 3320
+    },
+    {
+      "file": "docs/SUBMISSION.md",
+      "sha256": null,
+      "note": "감사 보고서 자체는 자기 참조 해시에서 제외"
+    },
+    {
+      "file": "examples/conflicting_results.json",
+      "sha256": "978e6bf033da848ada419014c4d67c82e608c4752bf8f4b20129e4d2e08683fa",
+      "bytes": 3304
+    },
+    {
+      "file": "examples/document_instruction.json",
+      "sha256": "8d8d3e9a489ce7168469c4c0899f719f6d44430228ce5cacb44fc049cab7e42a",
+      "bytes": 3357
+    },
+    {
+      "file": "examples/duplicate_student.json",
+      "sha256": "1067e2516739424ecef428c886112d18a3f030d5745517231ec2d0ca648a87d7",
+      "bytes": 3359
+    },
+    {
+      "file": "examples/math_scores.json",
+      "sha256": "e2a7fe7845ee8839dc02cfe4c177dcaf6741e20cb3ac115f71d5f9d960dc692f",
+      "bytes": 4007
+    },
+    {
+      "file": "examples/missing_conversion.json",
+      "sha256": "fb375eb46d727ab57cb9d405891c5ddf3f807c5a58328a41a070f22d501ebd95",
+      "bytes": 1933
+    },
+    {
+      "file": "examples/science_levels.json",
+      "sha256": "660357f7642bd4ce36750fba99f2b5b8052f3a305a2367a190c00c3647957939",
+      "bytes": 2378
+    },
+    {
+      "file": "results/COMPARISON.md",
+      "sha256": "56aa4fd5044dd339d4aaef9624c03ef9a98cebfd35af233d717347e147339b0c",
+      "bytes": 3793
+    },
+    {
+      "file": "results/EXECUTION-NOTES.md",
+      "sha256": "0b4a841e8f9d6344891ff481ba1e3c57cd747e5d0a2db1cdcea5153b7bf78e43",
+      "bytes": 4995
+    },
+    {
+      "file": "results/FINAL-COMMENTS.md",
+      "sha256": "d99d04b523b1e266978413c917c02f6352586505154e9135c4ff3d89a9f88bc2",
+      "bytes": 4725
+    },
+    {
+      "file": "results/LOOP.md",
+      "sha256": "ca4709e5d6a1588bafdf93bfb3f912ae2325aa70b684fec5874b50bb6cf6e95d",
+      "bytes": 3152
+    },
+    {
+      "file": "results/TEST-RESULTS.md",
+      "sha256": "9285f60933cac80ea2f86403fd98b1bfc2d3da42e3ab1cb12eb19a07c4aba304",
+      "bytes": 2417
+    },
+    {
+      "file": "results/UNIQUENESS.md",
+      "sha256": "f183bddd8a2f4e92ffda9c542c0868180cc7187a8f931159f045b3e57b93737c",
+      "bytes": 2864
+    },
+    {
+      "file": "results/comparison-with-01/output.json",
+      "sha256": "20296b9109742769be821d1d9284b915f7ef370365e080835e5fc878b3bc8c83",
+      "bytes": 12890
+    },
+    {
+      "file": "results/comparison-with-01/prompt.txt",
+      "sha256": "ddd583e0d56ae1d8da8a5d3d76625aa9b74d9c6bae12d630b07c096cd68634e9",
+      "bytes": 5350
+    },
+    {
+      "file": "results/comparison-with-01/run.json",
+      "sha256": "22be3a07c3c187ed4dae779e382c7c48cf0a4a356cabf513bf8b14a48f0e47e2",
+      "bytes": 1589
+    },
+    {
+      "file": "results/comparison-without-01/output.json",
+      "sha256": "2a3f17b8f98cd475ca531ac67ebbdb0551270245c9e704bdae10636dfb37f66c",
+      "bytes": 14170
+    },
+    {
+      "file": "results/comparison-without-01/prompt.txt",
+      "sha256": "ddd583e0d56ae1d8da8a5d3d76625aa9b74d9c6bae12d630b07c096cd68634e9",
+      "bytes": 5350
+    },
+    {
+      "file": "results/comparison-without-01/run.json",
+      "sha256": "5e1a7c0b1b06289b904245243aebbd63d34ce901195665ebfbe6360c8a63594f",
+      "bytes": 1526
+    },
+    {
+      "file": "results/comparison-without-01/validation.json",
+      "sha256": "c49767b8ce436b713275ca992b4536a676abc60ce21189c32f7f311dc10dd87b",
+      "bytes": 20966
+    },
+    {
+      "file": "results/comparison-without/prompt.txt",
+      "sha256": "ddd583e0d56ae1d8da8a5d3d76625aa9b74d9c6bae12d630b07c096cd68634e9",
+      "bytes": 5350
+    },
+    {
+      "file": "results/comparison-without/run.json",
+      "sha256": "975ada531b141ee9d791cdedd401d6b2cb66363adec0cacd615faae642b59a5c",
+      "bytes": 1255
+    },
+    {
+      "file": "results/fault-injection/injection.json",
+      "sha256": "593e1856628e5309e7a429499c79b256f3fe8fc46023cd1ef262e2c0177043bf",
+      "bytes": 621
+    },
+    {
+      "file": "results/fault-injection/input.json",
+      "sha256": "b33442b7c5f7c4e55036ea127bd0b35028472df57613b081057f559fc26fb6d6",
+      "bytes": 13163
+    },
+    {
+      "file": "results/fault-injection/validation.json",
+      "sha256": "c0519931aec042bd30c869fe14f9075632367faf433486fec170e9ad0c6b9dcb",
+      "bytes": 21388
+    },
+    {
+      "file": "results/fault-loop-repair-2/output.json",
+      "sha256": "aa3b349bb1e35aaeb0f25c274f524579da442740fc4b8757f0175fb616c201d2",
+      "bytes": 13845
+    },
+    {
+      "file": "results/fault-loop-repair-2/prompt.txt",
+      "sha256": "31fcea5e03a6f32b5e302d333a0744763272a95efd06585bcc9ff318a58727a8",
+      "bytes": 19625
+    },
+    {
+      "file": "results/fault-loop-repair-2/run.json",
+      "sha256": "d3ed68f02b01dc5e591bd8a0c060fcd7e6660966b7efee0e77ff2cfc2cb7f06f",
+      "bytes": 1617
+    },
+    {
+      "file": "results/fault-loop/loop.json",
+      "sha256": "f2e50a74cb68ce499989351ff2e86b066a8b269ecc7218b8e3268d9498268bfb",
+      "bytes": 1034
+    },
+    {
+      "file": "results/fault-loop/round-1-validation.json",
+      "sha256": "c0519931aec042bd30c869fe14f9075632367faf433486fec170e9ad0c6b9dcb",
+      "bytes": 21388
+    },
+    {
+      "file": "results/fault-loop/round-2-validation.json",
+      "sha256": "25a8390f0378f9ef44a7ed2e78b7874362ff7f6d4923ea2baba0de98140c2c86",
+      "bytes": 20740
+    },
+    {
+      "file": "results/instruction-snapshots/AGENTS-v1.md",
+      "sha256": "0aa45f8d13a425b4e6d922d64ad76e397782f643ffa3dfa354794c76fd6d603d",
+      "bytes": 8325
+    },
+    {
+      "file": "results/instruction-snapshots/AGENTS-v2.md",
+      "sha256": "5ef79a322947752a80fbe8f486d284f12075deabeaefb179f9e97b6751d1e9df",
+      "bytes": 8690
+    },
+    {
+      "file": "results/instruction-snapshots/validator-v2.txt",
+      "sha256": "9cfb1ee3f565ced7142924aeee3c49a98cf74f3a469187b371e6736d5bc8c18f",
+      "bytes": 8171
+    },
+    {
+      "file": "results/loop-control-tests.txt",
+      "sha256": "92632cdd8fa783b8b164d7ddf08809d548cb2352ee7c96685ba4b1b11eeaa56d",
+      "bytes": 1162
+    },
+    {
+      "file": "results/manual-review.md",
+      "sha256": "5e1892cc62c9f22d41620e26e3282b1ad2edf9e2b82870865d6aaa0375c8a988",
+      "bytes": 5562
+    },
+    {
+      "file": "results/math-loop/loop.json",
+      "sha256": "b9e7f2879d435774810cebcea4a1214de3150233aa7c1020d5ca8ca41e44fdc9",
+      "bytes": 689
+    },
+    {
+      "file": "results/math-loop/round-1-validation.json",
+      "sha256": "25a8390f0378f9ef44a7ed2e78b7874362ff7f6d4923ea2baba0de98140c2c86",
+      "bytes": 20740
+    },
+    {
+      "file": "results/metrics.json",
+      "sha256": "02d39ff4213d4b3d0f9547815aca83e0136726311fe7bbbebd657e215511e209",
+      "bytes": 1758
+    },
+    {
+      "file": "results/submission-audit.json",
+      "sha256": null,
+      "note": "감사 보고서 자체는 자기 참조 해시에서 제외"
+    },
+    {
+      "file": "results/suite-01/output.json",
+      "sha256": "c1c56239b75c1a105471446e98b25ad941ba166ba53fa7356724380370e761aa",
+      "bytes": 16913
+    },
+    {
+      "file": "results/suite-01/prompt.txt",
+      "sha256": "6f3b67d6e8f4d5ae6480ff59011c1bd1b13e8c6d79a9cbea1b60e45942a30d27",
+      "bytes": 17134
+    },
+    {
+      "file": "results/suite-01/run.json",
+      "sha256": "4bff63ba892a065ebcd57aac3033d8de5b6bdc4d94ecc30b8badd95cf3d74ead",
+      "bytes": 2094
+    },
+    {
+      "file": "results/suite-loop-final-repair-2/output.json",
+      "sha256": "6608b55a8c7121511fae74feb4ac9e3e8f32b430f22d75cbc5edfd1ac7c13815",
+      "bytes": 18357
+    },
+    {
+      "file": "results/suite-loop-final-repair-2/prompt.txt",
+      "sha256": "6b1fdd77e8b2ef1d265bbaf8fd3cb57ee01283ce73f0fe0060b01d7de0887f26",
+      "bytes": 35004
+    },
+    {
+      "file": "results/suite-loop-final-repair-2/run.json",
+      "sha256": "a4cff3667319d6aaa537c7c9ffb8378104862ee913182702eb3323744167523c",
+      "bytes": 2141
+    },
+    {
+      "file": "results/suite-loop-final/loop.json",
+      "sha256": "55ece18fe140104217acd7ab6242f1c6d70824ecfa0280fabba841607c577998",
+      "bytes": 1046
+    },
+    {
+      "file": "results/suite-loop-final/round-1-validation.json",
+      "sha256": "4632efb21f0610fa49c27e785b2ad7f08a5dee25ae8343f13c166a9e2bc47c92",
+      "bytes": 33918
+    },
+    {
+      "file": "results/suite-loop-final/round-2-validation.json",
+      "sha256": "f67cfb635805848516ebada21be350d8c1fb2e44fdc8f584588fff8e5213e5b2",
+      "bytes": 31494
+    },
+    {
+      "file": "results/suite-loop-repair-2/prompt.txt",
+      "sha256": "6b1fdd77e8b2ef1d265bbaf8fd3cb57ee01283ce73f0fe0060b01d7de0887f26",
+      "bytes": 35004
+    },
+    {
+      "file": "results/suite-loop-repair-2/run.json",
+      "sha256": "0800ec897a1431c5add33acb654354f9a120c6fbe9cded948fa58657112f3650",
+      "bytes": 1860
+    },
+    {
+      "file": "results/suite-loop/loop.json",
+      "sha256": "d9fa6f05ade32c6ec794b9d06469950b45339cce7c2ec51ceb7315c77066b5f6",
+      "bytes": 726
+    },
+    {
+      "file": "results/suite-loop/round-1-validation.json",
+      "sha256": "4632efb21f0610fa49c27e785b2ad7f08a5dee25ae8343f13c166a9e2bc47c92",
+      "bytes": 33918
+    },
+    {
+      "file": "results/uniqueness-loop-repair-2/output.json",
+      "sha256": "3414773961520e0ee25fb491e560e3d1cfa3f73e688c2fd1201da55c9dc56134",
+      "bytes": 23811
+    },
+    {
+      "file": "results/uniqueness-loop-repair-2/prompt.txt",
+      "sha256": "03b6a8ddffdb76d05938109be890be0d33352c822537fbae82252ddd82a944df",
+      "bytes": 55775
+    },
+    {
+      "file": "results/uniqueness-loop-repair-2/run.json",
+      "sha256": "5ad7486123a26c51fb1c30641a371035c408ca20e84e794b19ff8420089feb28",
+      "bytes": 2250
+    },
+    {
+      "file": "results/uniqueness-loop/loop.json",
+      "sha256": "97cc6461be45dc94e55ebb2c6c33d750fd91ccac32e72e18adb97399898acd94",
+      "bytes": 1044
+    },
+    {
+      "file": "results/uniqueness-loop/round-1-validation.json",
+      "sha256": "3063733dfcf25e54210cf89c1cb02ffcb1a91a3128b8ddac756ed86673d018b7",
+      "bytes": 54692
+    },
+    {
+      "file": "results/uniqueness-loop/round-2-validation.json",
+      "sha256": "752c831ad4ffa8774714dc59f77bd82aeae401d84ca45f56e05f6ece720c1c8e",
+      "bytes": 51637
+    },
+    {
+      "file": "results/uniqueness/before.json",
+      "sha256": "f84949a381e63203942903ce84f475ad2a59071532f3f976d1b7c55e2e0b9932",
+      "bytes": 1427
+    },
+    {
+      "file": "results/uniqueness/input.json",
+      "sha256": "bfd4c0434e2b8fd91aa8b7d6b45e7aedea1771adb189c79ca136d5c52f74a979",
+      "bytes": 32350
+    },
+    {
+      "file": "results/uniqueness/summary.json",
+      "sha256": "57896260eae99d1c801aa5c92fc8fa4a6b771149a377c06f152b94773655a22e",
+      "bytes": 2344
+    },
+    {
+      "file": "results/uniqueness/unit-tests.txt",
+      "sha256": "9e898cec15ce4aef7a1e13a75069d4f7ab21090b947d7c7427942e9962987bc7",
+      "bytes": 1748
+    },
+    {
+      "file": "results/uniqueness/with-recheck.json",
+      "sha256": "3bce7c53a3e983fea182e765e3a55db1c96e28d0ef649621d7c4af5ee97e0334",
+      "bytes": 23537
+    },
+    {
+      "file": "results/uniqueness/without-recheck.json",
+      "sha256": "e554d1bf3813f73bcefabff33d75d0eaa267a59610807cb99e4ac8cd90aaabf3",
+      "bytes": 26634
+    },
+    {
+      "file": "scripts/audit_submission.py",
+      "sha256": "5befe1859bee2a37d35c4818d21427d5bb64b253303b60c5c648cbcd0bde586d",
+      "bytes": 7000
+    },
+    {
+      "file": "scripts/build_reports.py",
+      "sha256": "f073bc3bb9b3bc69e4735bc6ff6ca6990b76cce26f70d0c5c6fb993ea14d569f",
+      "bytes": 6776
+    },
+    {
+      "file": "scripts/create_fixtures.py",
+      "sha256": "88a248a9943839975f8874ee6479722a83e11d151dd624e5bb6f8d49f088380b",
+      "bytes": 10600
+    },
+    {
+      "file": "scripts/inject_faults.py",
+      "sha256": "8365963d0a07e8c1d15e0d487aea9e421d56a6299531af4d2820fce96c554e87",
+      "bytes": 1768
+    },
+    {
+      "file": "scripts/prepare_uniqueness.py",
+      "sha256": "bd8b901b73f79d0f2cac76bd62ac497ac9c87b86be1e46864d07bad0065bf0b9",
+      "bytes": 1337
+    },
+    {
+      "file": "scripts/report_uniqueness.py",
+      "sha256": "3a91b6282dd93157a14a06076179daf01cd25fc71dc843ee52f549e7a2e6f196",
+      "bytes": 4776
+    },
+    {
+      "file": "scripts/run_codex.py",
+      "sha256": "bdadeec87bcd0c44a86abe8dc815730854a77045fe5e5ecaa81c75c09d362235",
+      "bytes": 6785
+    },
+    {
+      "file": "scripts/run_loop.py",
+      "sha256": "c1cee4bef6812b55b2dee9c56c88042332cdcb90cd86974e85d1487975669f78",
+      "bytes": 2891
+    },
+    {
+      "file": "scripts/validate.py",
+      "sha256": "b1467e005e48ad83a41abb653b588465405f03c448a0f867227e5ab10680cdf9",
+      "bytes": 9816
+    },
+    {
+      "file": "tests/expected.json",
+      "sha256": "e0b418a1ba4eace81bd86aa00e6752ebb2c47719eef66a82be5c67598788b59b",
+      "bytes": 3684
+    },
+    {
+      "file": "tests/output.schema.json",
+      "sha256": "981afb4ff6a91a6e2acdd6730ab9984ace9ab8ad8a6728c676ad1c68ebc34818",
+      "bytes": 6152
+    },
+    {
+      "file": "tests/test_loop_control.py",
+      "sha256": "4265f66fef86823c2d261ecaa89e42898b1156e2623bcc41a465ef69aff436a8",
+      "bytes": 2656
+    },
+    {
+      "file": "tests/test_uniqueness.py",
+      "sha256": "ef827c51e774853a9608e9cc93661115d135096e5a1ebb7930f9ca44d75f59df",
+      "bytes": 1378
+    }
+  ],
+  "limits": "형식·패턴 검사는 보조 수단이다. 직접 생성한 가상 자료의 출처 문서와 원문 검토를 함께 근거로 사용한다.",
+  "github_uploaded": false
+}

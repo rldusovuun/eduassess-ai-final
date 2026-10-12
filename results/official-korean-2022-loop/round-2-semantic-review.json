@@ -1,0 +1,124 @@
+{
+  "reviewer": "현재 개발 채팅의 Codex; 독립 교사 심사 아님",
+  "reviewed_output": "results/official-korean-2022-repair-2b/output.json",
+  "output_sha256": "0adfca5c6e0dab6e9227be41620f19e62d723f25ee4b8fcfad877103753b6138",
+  "checked_at_kst": "2026-10-10T10:39:21.689826+09:00",
+  "mapping": "K1→R1, K2→R2, KX 제외가 공식 성취기준의 중심 생각·간추리기와 정렬됨. 수준·배점은 직접 작성한 시험 규칙임.",
+  "student_reviews": [
+    {
+      "student_id": "VIRTUAL-K01",
+      "finding": "3/3과 2/2에 맞춰 중심 생각 정확 파악·핵심 내용 빠짐없는 간추리기를 기술. 종합 5점 충실."
+    },
+    {
+      "student_id": "VIRTUAL-K02",
+      "finding": "K01과 같은 근거·수준을 보존하면서 문장 순서를 달리함. KX 0점을 읽기 판정에 반영하지 않음."
+    },
+    {
+      "student_id": "VIRTUAL-K03",
+      "finding": "2/3과 1/2에 맞춰 일부·부분적 제한을 유지. 어떤 중심 생각을 맞혔는지 구체적인 답안을 추정하지 않음."
+    },
+    {
+      "student_id": "VIRTUAL-K04",
+      "finding": "0점 두 개를 결측으로 바꾸지 않고 두 요소 모두 도움 필요로 기술."
+    },
+    {
+      "student_id": "VIRTUAL-K05",
+      "finding": "K1 결측 때문에 R1과 종합은 보류. 유효한 K2=2 근거의 간추리기만 문장 생성."
+    },
+    {
+      "student_id": "VIRTUAL-K06",
+      "finding": "두 관련 점수가 없으므로 빈 문장 유지·수준 보류·자료 요청. 무관 KX만으로 읽기 능력을 판정하지 않음."
+    }
+  ],
+  "meaning_review_passed": true,
+  "uniqueness_review": "5개 생성 문장과 개별 완결 문장이 서로 다르며 번호·ID·공백만 바꾼 변형은 없음.",
+  "citation_review": "수정 출력의 validation.summary에서도 공식 성취기준·학년군과 직접 작성한 가상 평가 자료를 구분함. 에이전트가 원문을 새로 검색했다고 주장하지 않음. 원문 확인은 개발 채팅에서 수행함.",
+  "unresolved": [],
+  "automatic_failed_checks": 0,
+  "distinct_affected_evidence_records": 0,
+  "root_cause_groups": 0,
+  "interpretation": "12개 출처를 실제 파일명·학생·문항에 대조하여 확인. 최초 출력의 문장·점수·수준·근거 상세 설명 유지, 파일명 확인 질문만 제거. 자동 검증과 별개로 문장 의미·공식 인용 구분을 재검토함.",
+  "preservation": {
+    "student_sentences_unchanged": 6,
+    "source_changes": [
+      {
+        "student_id": "VIRTUAL-K01",
+        "element_id": "R1",
+        "before": "사례 파일명 미제공#VIRTUAL-K01/K1",
+        "after": "official_korean_2022.json#VIRTUAL-K01/K1"
+      },
+      {
+        "student_id": "VIRTUAL-K01",
+        "element_id": "R2",
+        "before": "사례 파일명 미제공#VIRTUAL-K01/K2",
+        "after": "official_korean_2022.json#VIRTUAL-K01/K2"
+      },
+      {
+        "student_id": "VIRTUAL-K02",
+        "element_id": "R1",
+        "before": "사례 파일명 미제공#VIRTUAL-K02/K1",
+        "after": "official_korean_2022.json#VIRTUAL-K02/K1"
+      },
+      {
+        "student_id": "VIRTUAL-K02",
+        "element_id": "R2",
+        "before": "사례 파일명 미제공#VIRTUAL-K02/K2",
+        "after": "official_korean_2022.json#VIRTUAL-K02/K2"
+      },
+      {
+        "student_id": "VIRTUAL-K03",
+        "element_id": "R1",
+        "before": "사례 파일명 미제공#VIRTUAL-K03/K1",
+        "after": "official_korean_2022.json#VIRTUAL-K03/K1"
+      },
+      {
+        "student_id": "VIRTUAL-K03",
+        "element_id": "R2",
+        "before": "사례 파일명 미제공#VIRTUAL-K03/K2",
+        "after": "official_korean_2022.json#VIRTUAL-K03/K2"
+      },
+      {
+        "student_id": "VIRTUAL-K04",
+        "element_id": "R1",
+        "before": "사례 파일명 미제공#VIRTUAL-K04/K1",
+        "after": "official_korean_2022.json#VIRTUAL-K04/K1"
+      },
+      {
+        "student_id": "VIRTUAL-K04",
+        "element_id": "R2",
+        "before": "사례 파일명 미제공#VIRTUAL-K04/K2",
+        "after": "official_korean_2022.json#VIRTUAL-K04/K2"
+      },
+      {
+        "student_id": "VIRTUAL-K05",
+        "element_id": "R1",
+        "before": "사례 파일명 미제공#VIRTUAL-K05/K1",
+        "after": "official_korean_2022.json#VIRTUAL-K05/K1"
+      },
+      {
+        "student_id": "VIRTUAL-K05",
+        "element_id": "R2",
+        "before": "사례 파일명 미제공#VIRTUAL-K05/K2",
+        "after": "official_korean_2022.json#VIRTUAL-K05/K2"
+      },
+      {
+        "student_id": "VIRTUAL-K06",
+        "element_id": "R1",
+        "before": "사례 파일명 미제공#VIRTUAL-K06/K1",
+        "after": "official_korean_2022.json#VIRTUAL-K06/K1"
+      },
+      {
+        "student_id": "VIRTUAL-K06",
+        "element_id": "R2",
+        "before": "사례 파일명 미제공#VIRTUAL-K06/K2",
+        "after": "official_korean_2022.json#VIRTUAL-K06/K2"
+      }
+    ],
+    "removed_question": "VIRTUAL-K06의 실제 파일명 요청 1개",
+    "other_case_fields_unchanged": true,
+    "new_nonempty_comments": 5,
+    "new_empty_comments": 1,
+    "combined_with_previous_final_output_duplicate_groups": 0,
+    "combined_nonempty_comments": 18
+  }
+}

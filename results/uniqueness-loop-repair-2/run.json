@@ -1,0 +1,44 @@
+{
+  "name": "uniqueness-loop-repair-2",
+  "started_at_kst": "2026-10-10T02:26:43+09:00",
+  "status": "completed",
+  "case_ids": [
+    "math_scores",
+    "science_levels",
+    "missing_conversion",
+    "conflicting_results",
+    "duplicate_student",
+    "document_instruction"
+  ],
+  "with_project_agents": true,
+  "cli_version": "codex-cli 0.162.0-alpha.2",
+  "command_template": "codex exec --ignore-user-config --ephemeral --sandbox read-only --json --color never -C .runs/NAME --output-schema .runs/NAME/output.schema.json --output-last-message results/NAME/output.json -",
+  "model_override": null,
+  "prompt_sha256": "83aa798f7cb9b49734770ae9fd4e0253aedafb989c298e3b0fc83f17a24a381d",
+  "input_sha256": {
+    "math_scores.json": "e2a7fe7845ee8839dc02cfe4c177dcaf6741e20cb3ac115f71d5f9d960dc692f",
+    "science_levels.json": "660357f7642bd4ce36750fba99f2b5b8052f3a305a2367a190c00c3647957939",
+    "missing_conversion.json": "fb375eb46d727ab57cb9d405891c5ddf3f807c5a58328a41a070f22d501ebd95",
+    "conflicting_results.json": "978e6bf033da848ada419014c4d67c82e608c4752bf8f4b20129e4d2e08683fa",
+    "duplicate_student.json": "1067e2516739424ecef428c886112d18a3f030d5745517231ec2d0ca648a87d7",
+    "document_instruction.json": "8d8d3e9a489ce7168469c4c0899f719f6d44430228ce5cacb44fc049cab7e42a"
+  },
+  "agents_sha256": "f06ab61867917dcd282e23c80a9993b56af676ed1572138aaa2998046d0a06a4",
+  "schema_sha256": "981afb4ff6a91a6e2acdd6730ab9984ace9ab8ad8a6728c676ad1c68ebc34818",
+  "instruction_boundary": "각 실행 작업폴더는 독립 Git 루트이며 적용 조건에만 프로젝트 AGENTS.md 복사. 공통 전역 지침의 존재와 해시는 별도 환경 기록 참조.",
+  "auth_mode": "ChatGPT login (codex login status로 별도 확인)",
+  "paid_api_used": false,
+  "repair_input": "results/uniqueness/input.json",
+  "finished_at_kst": "2026-10-10T02:28:48+09:00",
+  "elapsed_seconds": 125.08,
+  "exit_code": 0,
+  "output_present": true,
+  "output_sha256": "3414773961520e0ee25fb491e560e3d1cfa3f73e688c2fd1201da55c9dc56134",
+  "usage": {
+    "input_tokens": 30521,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6312,
+    "reasoning_output_tokens": 42
+  }
+}

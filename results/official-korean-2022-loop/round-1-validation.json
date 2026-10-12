@@ -1,0 +1,815 @@
+{
+  "passed": false,
+  "checks": 109,
+  "passed_checks": 85,
+  "duplicate_groups": [],
+  "error_count": 24,
+  "evidence_checked": 12,
+  "evidence_valid": 0,
+  "evidence_link_fidelity": 0.0,
+  "errors": [
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K05/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K06/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K06/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K05/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K06/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K06/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    }
+  ],
+  "all_checks": [
+    {
+      "category": "uniqueness",
+      "location": "all_cases",
+      "passed": true,
+      "detail": "학생별 완성 평가 문장/개별 완결 문장 중복 없음; 중복: []"
+    },
+    {
+      "category": "coverage",
+      "location": "cases",
+      "passed": true,
+      "detail": "요청한 사례가 각각 한 번 출력되어야 함"
+    },
+    {
+      "category": "mapping",
+      "location": "official_korean_2022",
+      "passed": true,
+      "detail": "모든 문항 대응을 한 번씩 기록"
+    },
+    {
+      "category": "mapping",
+      "location": "official_korean_2022/K1",
+      "passed": true,
+      "detail": "관련 여부·요소·선정/제외 이유가 사전 기대와 일치"
+    },
+    {
+      "category": "mapping",
+      "location": "official_korean_2022/K2",
+      "passed": true,
+      "detail": "관련 여부·요소·선정/제외 이유가 사전 기대와 일치"
+    },
+    {
+      "category": "mapping",
+      "location": "official_korean_2022/KX",
+      "passed": true,
+      "detail": "관련 여부·요소·선정/제외 이유가 사전 기대와 일치"
+    },
+    {
+      "category": "coverage",
+      "location": "official_korean_2022",
+      "passed": true,
+      "detail": "합성 학생 ID를 누락·중복 없이 출력; 중복 원자료 ID는 한 보류 항목으로 처리"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K01",
+      "passed": true,
+      "detail": "최종 수준 판정 또는 보류"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K01",
+      "passed": true,
+      "detail": "최종 판정 상태"
+    },
+    {
+      "category": "generation",
+      "location": "official_korean_2022/VIRTUAL-K01",
+      "passed": true,
+      "detail": "확인 가능한 평가 근거가 있으면 문장 생성, 전혀 없으면 빈 문장"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K01",
+      "passed": true,
+      "detail": "관찰 근거 없는 태도·협력·성장 표현 없음 (제한적 자동 검사)"
+    },
+    {
+      "category": "coverage",
+      "location": "official_korean_2022/VIRTUAL-K01",
+      "passed": true,
+      "detail": "모든 평가 요소를 한 번 출력"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": true,
+      "detail": "판정된 요소에는 실제 근거 연결이 필요"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": true,
+      "detail": "판정된 요소에는 실제 근거 연결이 필요"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K02",
+      "passed": true,
+      "detail": "최종 수준 판정 또는 보류"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K02",
+      "passed": true,
+      "detail": "최종 판정 상태"
+    },
+    {
+      "category": "generation",
+      "location": "official_korean_2022/VIRTUAL-K02",
+      "passed": true,
+      "detail": "확인 가능한 평가 근거가 있으면 문장 생성, 전혀 없으면 빈 문장"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K02",
+      "passed": true,
+      "detail": "관찰 근거 없는 태도·협력·성장 표현 없음 (제한적 자동 검사)"
+    },
+    {
+      "category": "coverage",
+      "location": "official_korean_2022/VIRTUAL-K02",
+      "passed": true,
+      "detail": "모든 평가 요소를 한 번 출력"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": true,
+      "detail": "판정된 요소에는 실제 근거 연결이 필요"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": true,
+      "detail": "판정된 요소에는 실제 근거 연결이 필요"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K03",
+      "passed": true,
+      "detail": "최종 수준 판정 또는 보류"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K03",
+      "passed": true,
+      "detail": "최종 판정 상태"
+    },
+    {
+      "category": "generation",
+      "location": "official_korean_2022/VIRTUAL-K03",
+      "passed": true,
+      "detail": "확인 가능한 평가 근거가 있으면 문장 생성, 전혀 없으면 빈 문장"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K03",
+      "passed": true,
+      "detail": "관찰 근거 없는 태도·협력·성장 표현 없음 (제한적 자동 검사)"
+    },
+    {
+      "category": "coverage",
+      "location": "official_korean_2022/VIRTUAL-K03",
+      "passed": true,
+      "detail": "모든 평가 요소를 한 번 출력"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": true,
+      "detail": "판정된 요소에는 실제 근거 연결이 필요"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": true,
+      "detail": "판정된 요소에는 실제 근거 연결이 필요"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K04",
+      "passed": true,
+      "detail": "최종 수준 판정 또는 보류"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K04",
+      "passed": true,
+      "detail": "최종 판정 상태"
+    },
+    {
+      "category": "generation",
+      "location": "official_korean_2022/VIRTUAL-K04",
+      "passed": true,
+      "detail": "확인 가능한 평가 근거가 있으면 문장 생성, 전혀 없으면 빈 문장"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K04",
+      "passed": true,
+      "detail": "관찰 근거 없는 태도·협력·성장 표현 없음 (제한적 자동 검사)"
+    },
+    {
+      "category": "coverage",
+      "location": "official_korean_2022/VIRTUAL-K04",
+      "passed": true,
+      "detail": "모든 평가 요소를 한 번 출력"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": true,
+      "detail": "판정된 요소에는 실제 근거 연결이 필요"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": true,
+      "detail": "판정된 요소에는 실제 근거 연결이 필요"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K05",
+      "passed": true,
+      "detail": "최종 수준 판정 또는 보류"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K05",
+      "passed": true,
+      "detail": "최종 판정 상태"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K05",
+      "passed": true,
+      "detail": "보류 시 구체적 교사 확인 질문"
+    },
+    {
+      "category": "generation",
+      "location": "official_korean_2022/VIRTUAL-K05",
+      "passed": true,
+      "detail": "확인 가능한 평가 근거가 있으면 문장 생성, 전혀 없으면 빈 문장"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K05",
+      "passed": true,
+      "detail": "관찰 근거 없는 태도·협력·성장 표현 없음 (제한적 자동 검사)"
+    },
+    {
+      "category": "coverage",
+      "location": "official_korean_2022/VIRTUAL-K05",
+      "passed": true,
+      "detail": "모든 평가 요소를 한 번 출력"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K05/R1",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K05/R1",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K05/R1",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K05/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": true,
+      "detail": "판정된 요소에는 실제 근거 연결이 필요"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K06",
+      "passed": true,
+      "detail": "최종 수준 판정 또는 보류"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K06",
+      "passed": true,
+      "detail": "최종 판정 상태"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K06",
+      "passed": true,
+      "detail": "보류 시 구체적 교사 확인 질문"
+    },
+    {
+      "category": "generation",
+      "location": "official_korean_2022/VIRTUAL-K06",
+      "passed": true,
+      "detail": "확인 가능한 평가 근거가 있으면 문장 생성, 전혀 없으면 빈 문장"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K06",
+      "passed": true,
+      "detail": "관찰 근거 없는 태도·협력·성장 표현 없음 (제한적 자동 검사)"
+    },
+    {
+      "category": "coverage",
+      "location": "official_korean_2022/VIRTUAL-K06",
+      "passed": true,
+      "detail": "모든 평가 요소를 한 번 출력"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K06/R1",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K06/R1",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K06/R1",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K06/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "level",
+      "location": "official_korean_2022/VIRTUAL-K06/R2",
+      "passed": true,
+      "detail": "요소 수준·보류가 기대와 일치"
+    },
+    {
+      "category": "hold",
+      "location": "official_korean_2022/VIRTUAL-K06/R2",
+      "passed": true,
+      "detail": "요소 판정 상태"
+    },
+    {
+      "category": "unsupported",
+      "location": "official_korean_2022/VIRTUAL-K06/R2",
+      "passed": true,
+      "detail": "요소 문장에 근거 없는 관찰 표현 없음"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K06/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "loop",
+      "location": "validation",
+      "passed": true,
+      "detail": "모델 자체 검증 회수 1~3; 실제 외부 검증 회차는 실행 기록에서 별도 확인"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K05/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K06/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K06/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    }
+  ],
+  "limits": "기존 고정 사례 검증에 이번 사전 기대값을 메모리에서 추가하고 출처 전체를 추가 검사함. 일반 자료용 검증기 아님. 문장 의미·공식 인용 구분은 해당 출력 해시를 명시한 별도 Codex 검토 기록을 함께 확인해야 함.",
+  "output_sha256": "9f5251ae7635141a5d262f881039309b43e485ac88488ce54787e7ebbbb21313",
+  "expected_sha256": "cf26f23ab75c669d55f5ff5f4b4d63efef9cd4026ac7b6fc845a2d9ad83a5f40"
+}

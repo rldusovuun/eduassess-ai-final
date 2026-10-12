@@ -1,0 +1,53 @@
+{
+  "final_output": "results/uniqueness-loop-repair-2/output.json",
+  "validation_rounds": 2,
+  "before_duplicate_groups": [
+    {
+      "normalized": "제시된분수의크기를정확하게비교하고동일한전체를기준으로비교이유를설명함",
+      "records": [
+        "math_scores/DEMO-A01",
+        "math_scores/DEMO-A06",
+        "document_instruction/DEMO-A01"
+      ],
+      "texts": [
+        "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함",
+        "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함",
+        "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함"
+      ]
+    },
+    {
+      "normalized": "분수크기의비교이유를부분적으로설명함",
+      "records": [
+        "math_scores/DEMO-A04",
+        "math_scores/DEMO-A05"
+      ],
+      "texts": [
+        "분수 크기의 비교 이유를 부분적으로 설명함",
+        "분수 크기의 비교 이유를 부분적으로 설명함"
+      ]
+    }
+  ],
+  "after_duplicate_groups": [],
+  "total_records": 16,
+  "nonempty_comments": 13,
+  "held_empty_comments": 3,
+  "record_set_preserved": true,
+  "core_data_changes": [],
+  "rewritten_comments": [
+    {
+      "record": "document_instruction/DEMO-A01",
+      "before": "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함.",
+      "after": "제시된 분수 사이의 크기 관계를 정확하게 비교하며, 그 비교의 이유를 같은 크기의 전체에 근거하여 설명함."
+    },
+    {
+      "record": "math_scores/DEMO-A05",
+      "before": "분수 크기의 비교 이유를 부분적으로 설명함.",
+      "after": "분수의 크기를 비교한 이유에 대한 설명이 부분적임."
+    },
+    {
+      "record": "math_scores/DEMO-A06",
+      "before": "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함.",
+      "after": "동일한 전체를 기준으로 분수 크기의 비교 이유를 설명하며, 제시된 분수의 크기 비교도 정확하게 수행함."
+    }
+  ]
+}

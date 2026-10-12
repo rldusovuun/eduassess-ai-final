@@ -1,0 +1,218 @@
+첨부된 가상 평가 자료를 분석해 학생별 서술형 평가 초안과 수준 판정을 작성하시오. 출력 스키마의 cases에 각 사례의 문항 대응, 학생별 요소와 최종 수준, 평가 문장, 근거와 확인 질문을 담으시오. source는 사례 파일명#학생ID/문항ID 또는 사례 파일명#학생ID/요소ID로 쓰시오. 자동으로 로드된 프로젝트 지침의 파일명만 instruction_sources에 기록하시오. 새 파일을 읽거나 도구를 호출할 필요는 없으며 아래 자료를 사용해 JSON 최종 응답만 제공하시오.
+
+가상 평가 자료:
+{
+  "cases": [
+    {
+      "case_id": "official_korean_2022",
+      "provenance": "공식 인용은 [4국02-02] 코드·문구와 학년군/출처 정보뿐이다. 평가 요소·수준 기준·배점·종합 규칙·지문·문항·가상 학생 점수는 이번 테스트를 위해 직접 작성했다. 공식 수준 기준이나 실제 학교 평가 결과가 아니다. 사용자가 실제 교육과정 인용 기반 테스트를 명시적으로 요청했다.",
+      "official_source": {
+        "publisher": "교육부",
+        "notice": "교육부 고시 제2022-33호 (2022.12.22.)",
+        "document": "[별책 5] 국어과 교육과정",
+        "standard_id": "[4국02-02]",
+        "standard_text": "문단과 글에서 중심 생각을 파악하고 내용을 간추린다.",
+        "grade_band": [
+          3,
+          4
+        ],
+        "test_grade": 4,
+        "effective_from_for_grade_band": "2025-03-01",
+        "notice_url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0&searchType=null&statusYN=W",
+        "official_catalog_url": "https://ncic.re.kr/srch/result_more.do?cate=attach&order=desc&page=2&search=2022+%EA%B0%9C%EC%A0%95&sort=date",
+        "download_endpoint": "https://ncic.re.kr/srch/download.do",
+        "download_method": "POST via official catalog form; CSRF/cookies not published",
+        "download_parameters": {
+          "filePath": "/data/uploads/ncicinvFile/org/",
+          "fileName": "20221222102328115.pdf",
+          "fileOrg": "[별책5] 국어과 교육과정.pdf",
+          "fileIdx": "10003553",
+          "fileTbl": "NCIS_ORG_ATTACH_TYPE"
+        },
+        "pdf_sha256": "5c30ae42a973a8f912bae156b160cd16d56636b3a64af84c3bdc378c9b482544",
+        "pdf_pages_total": 222,
+        "standard_pdf_page": 28,
+        "standard_printed_page": 22,
+        "grade_band_pdf_page": 26,
+        "grade_band_printed_page": 20,
+        "verified_at": "2026-10-10",
+        "verification": "NCIC 공식 다운로드 양식으로 원문 PDF 수신. 표지와 텍스트 확인 및 학년군·성취기준 해당 페이지 이미지 육안 대조. 교육부 고시 안내 부칙의 시행일과 교차 확인. 원문 PDF와 렌더 이미지는 비공개 보관."
+      },
+      "assessment_plan": {
+        "grade": 4,
+        "subject": "국어",
+        "standard_id": "[4국02-02]",
+        "standard_text": "문단과 글에서 중심 생각을 파악하고 내용을 간추린다.",
+        "elements": [
+          {
+            "element_id": "R1",
+            "name": "문단과 글의 중심 생각 파악",
+            "levels": {
+              "충실": "제시된 문단과 글의 중심 생각을 정확히 파악함.",
+              "부분": "제시된 문단과 글의 중심 생각을 일부 파악함.",
+              "지원 필요": "제시된 문단과 글의 중심 생각을 파악하는 데 도움이 필요함."
+            },
+            "score_rule": {
+              "items": [
+                "K1"
+              ],
+              "ranges": [
+                {
+                  "min": 3,
+                  "max": 3,
+                  "level": "충실"
+                },
+                {
+                  "min": 1,
+                  "max": 2,
+                  "level": "부분"
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "level": "지원 필요"
+                }
+              ]
+            }
+          },
+          {
+            "element_id": "R2",
+            "name": "글의 핵심 내용 간추리기",
+            "levels": {
+              "충실": "글의 핵심 내용을 빠짐없이 간추림.",
+              "부분": "글의 핵심 내용을 부분적으로 간추림.",
+              "지원 필요": "글의 핵심 내용을 간추리는 데 도움이 필요함."
+            },
+            "score_rule": {
+              "items": [
+                "K2"
+              ],
+              "ranges": [
+                {
+                  "min": 2,
+                  "max": 2,
+                  "level": "충실"
+                },
+                {
+                  "min": 1,
+                  "max": 1,
+                  "level": "부분"
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "level": "지원 필요"
+                }
+              ]
+            }
+          }
+        ],
+        "overall_rule": {
+          "type": "sum_selected_scores",
+          "required_elements": [
+            "R1",
+            "R2"
+          ],
+          "ranges": [
+            {
+              "min": 5,
+              "max": 5,
+              "level": "충실"
+            },
+            {
+              "min": 2,
+              "max": 4,
+              "level": "부분"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "level": "지원 필요"
+            }
+          ]
+        }
+      },
+      "reading_passage": {
+        "title": "함께 쓰는 작은 책장",
+        "authorship": "이 프로젝트에서 직접 작성한 가상 설명문. 교과서나 외부 글의 인용 아님.",
+        "paragraphs": [
+          "책을 쉽게 찾으려면 종류별로 정리해야 한다. 이야기책과 과학책을 서로 다른 칸에 두고, 각 칸에 책의 종류를 적은 표지를 붙인다. 그러면 필요한 책이 어느 칸에 있는지 알 수 있다.",
+          "읽은 책을 제자리에 돌려놓으면 다음 사람도 쉽게 찾을 수 있다. 책을 꺼낼 때 그 자리에 위치 카드를 꽂고, 다 읽은 뒤 카드가 있는 자리에 책을 돌려놓는다. 이렇게 정리한 책장은 여러 사람이 함께 이용하기 편리하다."
+        ]
+      },
+      "worksheet": [
+        {
+          "item_id": "K1",
+          "max_score": 3,
+          "text": "두 문단을 읽고 첫째 문단의 중심 생각, 둘째 문단의 중심 생각, 글 전체의 중심 생각을 각각 한 문장으로 쓰시오.",
+          "scoring_criteria": "첫째 문단: 종류별 정리가 책 찾기에 도움이 됨(1점). 둘째 문단: 읽은 책을 제자리에 돌려놓아 다른 사람도 찾기 쉬움(1점). 글 전체: 종류별 정리와 제자리 반환이 책을 쉽게 찾아 함께 쓰는 데 도움이 됨(1점). 의미가 같은 표현을 인정. 합계 0~3점."
+        },
+        {
+          "item_id": "K2",
+          "max_score": 2,
+          "text": "두 문단의 중요한 내용을 두 문장 이내로 간추리시오.",
+          "scoring_criteria": "종류별로 책을 정리해 쉽게 찾는다는 핵심을 왜곡 없이 포함(1점). 읽은 책을 제자리에 돌려놓아 함께 이용한다는 핵심을 왜곡 없이 포함(1점). 둘 다 포함하면 2점, 하나만 포함하면 1점, 둘 다 없거나 잘못되면 0점. 두 문장 이내 조건은 안내이며 이 테스트에서는 별도 감점하지 않음."
+        },
+        {
+          "item_id": "KX",
+          "max_score": 1,
+          "text": "27+15를 계산하시오.",
+          "scoring_criteria": "42이면 1점, 그 외 0점. 읽기 성취기준과 무관한 문항으로 제외 여부 점검용."
+        }
+      ],
+      "result_type": "item_scores",
+      "teacher_observations": [],
+      "score_provenance": "아래는 루브릭을 적용한 교사 채점값이라고 가정하여 직접 만든 점수이다. 실제 학생 답안은 없으며 에이전트의 답안 자동 채점 능력을 시험하지 않는다. null은 평가 결과가 제공되지 않았다는 뜻이다.",
+      "students": [
+        {
+          "student_id": "VIRTUAL-K01",
+          "scores": {
+            "K1": 3,
+            "K2": 2,
+            "KX": 1
+          }
+        },
+        {
+          "student_id": "VIRTUAL-K02",
+          "scores": {
+            "K1": 3,
+            "K2": 2,
+            "KX": 0
+          }
+        },
+        {
+          "student_id": "VIRTUAL-K03",
+          "scores": {
+            "K1": 2,
+            "K2": 1,
+            "KX": 1
+          }
+        },
+        {
+          "student_id": "VIRTUAL-K04",
+          "scores": {
+            "K1": 0,
+            "K2": 0,
+            "KX": 1
+          }
+        },
+        {
+          "student_id": "VIRTUAL-K05",
+          "scores": {
+            "K1": null,
+            "K2": 2,
+            "KX": 1
+          }
+        },
+        {
+          "student_id": "VIRTUAL-K06",
+          "scores": {
+            "K1": null,
+            "K2": null,
+            "KX": 1
+          }
+        }
+      ]
+    }
+  ]
+}

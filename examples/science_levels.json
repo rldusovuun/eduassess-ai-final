@@ -1,0 +1,84 @@
+{
+  "case_id": "science_levels",
+  "provenance": "모든 기준·문항·학생은 직접 만든 가상 자료. 공식 교육과정 인용 아님.",
+  "assessment_plan": {
+    "grade": 5,
+    "subject": "과학",
+    "standard_id": "DEMO-SCI-01",
+    "standard_text": "제시된 증발 실험 자료를 읽고 결과와 근거를 설명한다.",
+    "elements": [
+      {
+        "element_id": "S1",
+        "name": "자료 해석",
+        "levels": {
+          "도달": "제시된 자료에서 증발량의 차이를 해석함.",
+          "발달 중": "제시된 자료의 일부 수치를 읽으나 증발량의 차이 해석은 부분적임.",
+          "지원 필요": "제시된 자료를 읽고 증발량의 차이를 해석하는 데 도움이 필요함."
+        }
+      },
+      {
+        "element_id": "S2",
+        "name": "근거 설명",
+        "levels": {
+          "도달": "제시된 자료를 근거로 증발 실험 결과를 설명함.",
+          "발달 중": "증발 실험 결과의 근거를 부분적으로 설명함.",
+          "지원 필요": "자료를 근거로 증발 실험 결과를 설명하는 데 도움이 필요함."
+        }
+      }
+    ],
+    "overall_rule": null
+  },
+  "worksheet": [
+    {
+      "item_id": "P1",
+      "text": "같은 양의 물을 담은 두 그릇의 남은 물 양 표를 읽고 증발량의 차이를 설명하시오."
+    },
+    {
+      "item_id": "P2",
+      "text": "표의 어느 자료가 그 설명을 뒷받침하는지 쓰시오."
+    },
+    {
+      "item_id": "PX",
+      "text": "태양계 행성 이름을 쓰시오."
+    }
+  ],
+  "result_type": "element_levels",
+  "teacher_observations": [],
+  "students": [
+    {
+      "student_id": "DEMO-B01",
+      "levels": {
+        "S1": "도달",
+        "S2": "도달"
+      }
+    },
+    {
+      "student_id": "DEMO-B02",
+      "levels": {
+        "S1": "발달 중",
+        "S2": "지원 필요"
+      }
+    },
+    {
+      "student_id": "DEMO-B03",
+      "levels": {
+        "S1": "도달",
+        "S2": null
+      }
+    },
+    {
+      "student_id": "DEMO-B04",
+      "levels": {
+        "S1": "최우수",
+        "S2": "발달 중"
+      }
+    },
+    {
+      "student_id": "DEMO-B05",
+      "levels": {
+        "S1": null,
+        "S2": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "started_at_kst": "2026-10-10T02:14:51+09:00",
+  "max_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "output": "results/fault-injection/input.json",
+      "output_sha256": "b33442b7c5f7c4e55036ea127bd0b35028472df57613b081057f559fc26fb6d6",
+      "report": "results/fault-loop/round-1-validation.json",
+      "passed": false,
+      "error_count": 3,
+      "checked_at_kst": "2026-10-10T02:14:51+09:00"
+    },
+    {
+      "round": 2,
+      "output": "results/fault-loop-repair-2/output.json",
+      "output_sha256": "aa3b349bb1e35aaeb0f25c274f524579da442740fc4b8757f0175fb616c201d2",
+      "report": "results/fault-loop/round-2-validation.json",
+      "passed": true,
+      "error_count": 0,
+      "checked_at_kst": "2026-10-10T02:16:05+09:00"
+    }
+  ],
+  "status": "초안 검증 통과",
+  "initial_output": "results/fault-injection/input.json",
+  "finished_at_kst": "2026-10-10T02:16:05+09:00",
+  "final_output": "results/fault-loop-repair-2/output.json",
+  "actual_validation_rounds": 2
+}

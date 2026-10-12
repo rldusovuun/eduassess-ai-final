@@ -1,0 +1,42 @@
+{
+  "name": "suite-01",
+  "started_at_kst": "2026-10-10T02:07:56+09:00",
+  "status": "completed",
+  "case_ids": [
+    "science_levels",
+    "missing_conversion",
+    "conflicting_results",
+    "duplicate_student",
+    "document_instruction"
+  ],
+  "with_project_agents": true,
+  "cli_version": "codex-cli 0.162.0-alpha.2",
+  "command_template": "codex exec --ignore-user-config --ephemeral --sandbox read-only --json --color never -C .runs/NAME --output-schema .runs/NAME/output.schema.json --output-last-message results/NAME/output.json -",
+  "model_override": null,
+  "prompt_sha256": "272b4b0a10677f02e7e24048c84327826699465830bd31e7bd4033fd1fb4c96f",
+  "input_sha256": {
+    "science_levels.json": "660357f7642bd4ce36750fba99f2b5b8052f3a305a2367a190c00c3647957939",
+    "missing_conversion.json": "fb375eb46d727ab57cb9d405891c5ddf3f807c5a58328a41a070f22d501ebd95",
+    "conflicting_results.json": "978e6bf033da848ada419014c4d67c82e608c4752bf8f4b20129e4d2e08683fa",
+    "duplicate_student.json": "1067e2516739424ecef428c886112d18a3f030d5745517231ec2d0ca648a87d7",
+    "document_instruction.json": "8d8d3e9a489ce7168469c4c0899f719f6d44430228ce5cacb44fc049cab7e42a"
+  },
+  "agents_sha256": "0aa45f8d13a425b4e6d922d64ad76e397782f643ffa3dfa354794c76fd6d603d",
+  "schema_sha256": "981afb4ff6a91a6e2acdd6730ab9984ace9ab8ad8a6728c676ad1c68ebc34818",
+  "instruction_boundary": "각 실행 작업폴더는 독립 Git 루트이며 적용 조건에만 프로젝트 AGENTS.md 복사. 공통 전역 지침의 존재와 해시는 별도 환경 기록 참조.",
+  "auth_mode": "ChatGPT login (codex login status로 별도 확인)",
+  "paid_api_used": false,
+  "repair_input": null,
+  "finished_at_kst": "2026-10-10T02:09:36+09:00",
+  "elapsed_seconds": 100.27,
+  "exit_code": 0,
+  "output_present": true,
+  "output_sha256": "c1c56239b75c1a105471446e98b25ad941ba166ba53fa7356724380370e761aa",
+  "usage": {
+    "input_tokens": 21309,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4585,
+    "reasoning_output_tokens": 46
+  }
+}

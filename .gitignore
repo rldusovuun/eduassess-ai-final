@@ -1,0 +1,15 @@
+.runs/
+.private/
+__pycache__/
+*.pyc
+.env
+.env.*
+auth.json
+*.log
+*.pdf
+*.png
+*.jpg
+*.docx
+*.xlsx
+real-data/
+

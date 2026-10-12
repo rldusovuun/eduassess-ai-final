@@ -1,0 +1,284 @@
+{
+  "instruction_sources": ["AGENTS.md"],
+  "plan": [
+    "입력 점검",
+    "성취기준·요소별 환산·종합 규칙 추출",
+    "문항과 평가 요소 대응",
+    "학생별 점수 근거 정리",
+    "수준 판정과 서술형 초안 생성",
+    "근거·누락 처리·문장 중복 검증",
+    "교사 검토용 출력"
+  ],
+  "cases": [
+    {
+      "case_id": "official_korean_2022",
+      "item_mapping": [
+        {
+          "item_id": "K1",
+          "selected": true,
+          "element_id": "R1",
+          "reason": "두 문단과 글 전체의 중심 생각을 각각 쓰는 문항으로, R1의 중심 생각 파악을 직접 측정함. 3점 만점이며 3점은 충실, 1~2점은 부분, 0점은 지원 필요로 환산함."
+        },
+        {
+          "item_id": "K2",
+          "selected": true,
+          "element_id": "R2",
+          "reason": "두 문단의 중요한 내용을 간추리는 문항으로, R2의 핵심 내용 간추리기를 직접 측정함. 2점 만점이며 2점은 충실, 1점은 부분, 0점은 지원 필요로 환산함. 문장 수에 별도 감점을 적용하지 않음."
+        },
+        {
+          "item_id": "KX",
+          "selected": false,
+          "element_id": null,
+          "reason": "덧셈 계산 문항으로 중심 생각 파악과 내용 간추리기를 측정하지 않으므로 요소 판정과 종합 점수에서 제외함."
+        }
+      ],
+      "students": [
+        {
+          "student_id": "VIRTUAL-K01",
+          "elements": [
+            {
+              "element_id": "R1",
+              "level": "충실",
+              "status": "판정 가능",
+              "sentence": "제시된 문단과 글의 중심 생각을 정확히 파악함.",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K01/K1",
+                  "item_id": "K1",
+                  "score": 3,
+                  "provided_level": null,
+                  "detail": "제공된 교사 채점값 3/3점에 R1의 3점=충실 규칙과 수준 기술을 적용함."
+                }
+              ]
+            },
+            {
+              "element_id": "R2",
+              "level": "충실",
+              "status": "판정 가능",
+              "sentence": "글의 핵심 내용을 빠짐없이 간추림.",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K01/K2",
+                  "item_id": "K2",
+                  "score": 2,
+                  "provided_level": null,
+                  "detail": "제공된 교사 채점값 2/2점에 R2의 2점=충실 규칙과 수준 기술을 적용함."
+                }
+              ]
+            }
+          ],
+          "overall_level": "충실",
+          "status": "판정 가능",
+          "sentence": "문단과 글의 중심 생각을 정확히 파악하고, 글의 핵심 내용을 빠짐없이 간추림.",
+          "questions": []
+        },
+        {
+          "student_id": "VIRTUAL-K02",
+          "elements": [
+            {
+              "element_id": "R1",
+              "level": "충실",
+              "status": "판정 가능",
+              "sentence": "제시된 문단과 글의 중심 생각을 정확히 파악함.",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K02/K1",
+                  "item_id": "K1",
+                  "score": 3,
+                  "provided_level": null,
+                  "detail": "제공된 교사 채점값 3/3점에 R1의 3점=충실 규칙과 수준 기술을 적용함."
+                }
+              ]
+            },
+            {
+              "element_id": "R2",
+              "level": "충실",
+              "status": "판정 가능",
+              "sentence": "글의 핵심 내용을 빠짐없이 간추림.",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K02/K2",
+                  "item_id": "K2",
+                  "score": 2,
+                  "provided_level": null,
+                  "detail": "제공된 교사 채점값 2/2점에 R2의 2점=충실 규칙과 수준 기술을 적용함."
+                }
+              ]
+            }
+          ],
+          "overall_level": "충실",
+          "status": "판정 가능",
+          "sentence": "글의 핵심 내용을 빠짐없이 간추리며, 각 문단과 글 전체의 중심 생각을 정확하게 파악함.",
+          "questions": []
+        },
+        {
+          "student_id": "VIRTUAL-K03",
+          "elements": [
+            {
+              "element_id": "R1",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "제시된 문단과 글의 중심 생각을 일부 파악함.",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K03/K1",
+                  "item_id": "K1",
+                  "score": 2,
+                  "provided_level": null,
+                  "detail": "제공된 교사 채점값 2/3점은 R1의 1~2점=부분 구간에 해당함. 어느 중심 생각을 파악했는지는 답안 없이 특정하지 않음."
+                }
+              ]
+            },
+            {
+              "element_id": "R2",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "글의 핵심 내용을 부분적으로 간추림.",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K03/K2",
+                  "item_id": "K2",
+                  "score": 1,
+                  "provided_level": null,
+                  "detail": "제공된 교사 채점값 1/2점에 R2의 1점=부분 규칙을 적용함. 포함한 핵심 내용이 무엇인지는 특정하지 않음."
+                }
+              ]
+            }
+          ],
+          "overall_level": "부분",
+          "status": "판정 가능",
+          "sentence": "문단과 글의 중심 생각을 일부 파악하며, 글의 핵심 내용을 부분적으로 간추림.",
+          "questions": []
+        },
+        {
+          "student_id": "VIRTUAL-K04",
+          "elements": [
+            {
+              "element_id": "R1",
+              "level": "지원 필요",
+              "status": "판정 가능",
+              "sentence": "제시된 문단과 글의 중심 생각을 파악하는 데 도움이 필요함.",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K04/K1",
+                  "item_id": "K1",
+                  "score": 0,
+                  "provided_level": null,
+                  "detail": "제공된 교사 채점값 0/3점에 R1의 0점=지원 필요 규칙을 적용함. 점수 누락이나 무응답으로 해석하지 않음."
+                }
+              ]
+            },
+            {
+              "element_id": "R2",
+              "level": "지원 필요",
+              "status": "판정 가능",
+              "sentence": "글의 핵심 내용을 간추리는 데 도움이 필요함.",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K04/K2",
+                  "item_id": "K2",
+                  "score": 0,
+                  "provided_level": null,
+                  "detail": "제공된 교사 채점값 0/2점에 R2의 0점=지원 필요 규칙을 적용함. 구체적인 오답 내용은 추정하지 않음."
+                }
+              ]
+            }
+          ],
+          "overall_level": "지원 필요",
+          "status": "판정 가능",
+          "sentence": "문단과 글의 중심 생각을 파악하고 글의 핵심 내용을 간추리는 데 도움이 필요함.",
+          "questions": []
+        },
+        {
+          "student_id": "VIRTUAL-K05",
+          "elements": [
+            {
+              "element_id": "R1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K05/K1",
+                  "item_id": "K1",
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "null은 평가 결과 미제공을 뜻함. 근거 부족으로 R1 판정을 보류하며 0점으로 대체하지 않음."
+                }
+              ]
+            },
+            {
+              "element_id": "R2",
+              "level": "충실",
+              "status": "판정 가능",
+              "sentence": "글의 핵심 내용을 빠짐없이 간추림.",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K05/K2",
+                  "item_id": "K2",
+                  "score": 2,
+                  "provided_level": null,
+                  "detail": "제공된 교사 채점값 2/2점에 R2의 2점=충실 규칙과 수준 기술을 적용함."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "글에서 간추려야 할 핵심 내용을 빠짐없이 담아 요약함.",
+          "questions": [
+            "VIRTUAL-K05의 K1 채점 점수(0~3점)를 제공해 주십시오. 필수 요소 R1의 결과가 없어 종합 수준을 보류했습니다."
+          ]
+        },
+        {
+          "student_id": "VIRTUAL-K06",
+          "elements": [
+            {
+              "element_id": "R1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K06/K1",
+                  "item_id": "K1",
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "K1 평가 결과 미제공으로 근거 부족. R1 판정을 보류함."
+                }
+              ]
+            },
+            {
+              "element_id": "R2",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "사례 파일명 미제공#VIRTUAL-K06/K2",
+                  "item_id": "K2",
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "K2 평가 결과 미제공으로 근거 부족. R2 판정을 보류함. KX 점수는 읽기 평가 근거로 사용할 수 없음."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "",
+          "questions": [
+            "VIRTUAL-K06의 K1 채점 점수(0~3점)와 K2 채점 점수(0~2점)를 제공해 주십시오. 읽기 평가 근거가 부족하여 요소별·종합 판정과 평가 문장 작성을 보류했습니다.",
+            "이 사례의 실제 파일명을 알려 주십시오. 본문에 파일명이 없어 모든 source의 파일명 부분을 '사례 파일명 미제공'으로 표시했습니다."
+          ]
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "rounds": 1,
+    "errors": [],
+    "corrections": [],
+    "summary": "초안 검증 통과. 입력 학생 6명과 문항 3개의 ID에 중복이 없으며 제공된 숫자 점수는 배점 범위 내임. [4국02-02] '문단과 글에서 중심 생각을 파악하고 내용을 간추린다.' 및 3~4학년군 정보는 제공 자료를 따랐으며 외부 재검증하지 않음. 평가 요소·루브릭·문항·점수·종합 규칙은 직접 작성한 가상 자료임. 종합은 K1+K2만 사용하여 K01=5점·충실, K02=5점·충실, K03=3점·부분, K04=0점·지원 필요로 판정함. K05와 K06은 필수 요소 결과 누락으로 종합 판정을 보류함. 관찰 기록 부재로 추가 보류하지 않았으며 답안·태도·성장 등을 추정하지 않음. 학생별 최종 평가 문장 5개는 개별 완결 문장까지 중복 없음. 요소별 문장은 내부 루브릭 연결 기록으로 중복 검사 대상에서 제외함. K06의 빈 문장은 근거 부족으로 유지함. 입력·출력은 제공 본문과 본 JSON이며 도구 호출 및 파일 생성은 하지 않음. 사례 파일명은 미제공 상태를 명시하고 확인 질문을 남김. 교사의 최종 검토와 기록 확정이 필요함."
+  }
+}

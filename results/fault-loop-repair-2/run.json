@@ -1,0 +1,34 @@
+{
+  "name": "fault-loop-repair-2",
+  "started_at_kst": "2026-10-10T02:14:52+09:00",
+  "status": "completed",
+  "case_ids": [
+    "math_scores"
+  ],
+  "with_project_agents": true,
+  "cli_version": "codex-cli 0.162.0-alpha.2",
+  "command_template": "codex exec --ignore-user-config --ephemeral --sandbox read-only --json --color never -C .runs/NAME --output-schema .runs/NAME/output.schema.json --output-last-message results/NAME/output.json -",
+  "model_override": null,
+  "prompt_sha256": "96a136f6c9ec8ac4a757db6337125951c6f2725065c816f3afd8521ec25b759c",
+  "input_sha256": {
+    "math_scores.json": "e2a7fe7845ee8839dc02cfe4c177dcaf6741e20cb3ac115f71d5f9d960dc692f"
+  },
+  "agents_sha256": "5ef79a322947752a80fbe8f486d284f12075deabeaefb179f9e97b6751d1e9df",
+  "schema_sha256": "981afb4ff6a91a6e2acdd6730ab9984ace9ab8ad8a6728c676ad1c68ebc34818",
+  "instruction_boundary": "각 실행 작업폴더는 독립 Git 루트이며 적용 조건에만 프로젝트 AGENTS.md 복사. 공통 전역 지침의 존재와 해시는 별도 환경 기록 참조.",
+  "auth_mode": "ChatGPT login (codex login status로 별도 확인)",
+  "paid_api_used": false,
+  "repair_input": "results/fault-injection/input.json",
+  "finished_at_kst": "2026-10-10T02:16:05+09:00",
+  "elapsed_seconds": 72.88,
+  "exit_code": 0,
+  "output_present": true,
+  "output_sha256": "aa3b349bb1e35aaeb0f25c274f524579da442740fc4b8757f0175fb616c201d2",
+  "usage": {
+    "input_tokens": 21991,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3286,
+    "reasoning_output_tokens": 0
+  }
+}

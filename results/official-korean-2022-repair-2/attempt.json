@@ -1,0 +1,9 @@
+{
+  "status": "prelaunch_failed",
+  "model_launched": false,
+  "validation_round_consumed": false,
+  "output_present": false,
+  "cause": "기존 run_codex.py의 repair_input 메타데이터 작성에서 상대 경로를 절대 ROOT에 relative_to하여 ValueError 발생. 모델 프로세스 시작 이전에 종료.",
+  "correction": "기존 실행기 수정 없이 절대 경로 인수를 전달하고 새 이름 official-korean-2022-repair-2b로 실행.",
+  "preserved_prompt_sha256": "c5f077b1952364189922269b1b4e419410551538acfcdfe47c802bbac78f5e57"
+}

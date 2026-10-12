@@ -1,0 +1,29 @@
+{
+  "started_at_kst": "2026-10-10T02:26:42+09:00",
+  "max_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "output": "results/uniqueness/input.json",
+      "output_sha256": "bfd4c0434e2b8fd91aa8b7d6b45e7aedea1771adb189c79ca136d5c52f74a979",
+      "report": "results/uniqueness-loop/round-1-validation.json",
+      "passed": false,
+      "error_count": 1,
+      "checked_at_kst": "2026-10-10T02:26:43+09:00"
+    },
+    {
+      "round": 2,
+      "output": "results/uniqueness-loop-repair-2/output.json",
+      "output_sha256": "3414773961520e0ee25fb491e560e3d1cfa3f73e688c2fd1201da55c9dc56134",
+      "report": "results/uniqueness-loop/round-2-validation.json",
+      "passed": true,
+      "error_count": 0,
+      "checked_at_kst": "2026-10-10T02:28:48+09:00"
+    }
+  ],
+  "status": "초안 검증 통과",
+  "initial_output": "results/uniqueness/input.json",
+  "finished_at_kst": "2026-10-10T02:28:48+09:00",
+  "final_output": "results/uniqueness-loop-repair-2/output.json",
+  "actual_validation_rounds": 2
+}

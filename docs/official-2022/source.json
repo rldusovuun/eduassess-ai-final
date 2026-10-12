@@ -1,0 +1,32 @@
+{
+  "publisher": "교육부",
+  "notice": "교육부 고시 제2022-33호 (2022.12.22.)",
+  "document": "[별책 5] 국어과 교육과정",
+  "standard_id": "[4국02-02]",
+  "standard_text": "문단과 글에서 중심 생각을 파악하고 내용을 간추린다.",
+  "grade_band": [
+    3,
+    4
+  ],
+  "test_grade": 4,
+  "effective_from_for_grade_band": "2025-03-01",
+  "notice_url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0&searchType=null&statusYN=W",
+  "official_catalog_url": "https://ncic.re.kr/srch/result_more.do?cate=attach&order=desc&page=2&search=2022+%EA%B0%9C%EC%A0%95&sort=date",
+  "download_endpoint": "https://ncic.re.kr/srch/download.do",
+  "download_method": "POST via official catalog form; CSRF/cookies not published",
+  "download_parameters": {
+    "filePath": "/data/uploads/ncicinvFile/org/",
+    "fileName": "20221222102328115.pdf",
+    "fileOrg": "[별책5] 국어과 교육과정.pdf",
+    "fileIdx": "10003553",
+    "fileTbl": "NCIS_ORG_ATTACH_TYPE"
+  },
+  "pdf_sha256": "5c30ae42a973a8f912bae156b160cd16d56636b3a64af84c3bdc378c9b482544",
+  "pdf_pages_total": 222,
+  "standard_pdf_page": 28,
+  "standard_printed_page": 22,
+  "grade_band_pdf_page": 26,
+  "grade_band_printed_page": 20,
+  "verified_at": "2026-10-10",
+  "verification": "NCIC 공식 다운로드 양식으로 원문 PDF 수신. 표지와 텍스트 확인 및 학년군·성취기준 해당 페이지 이미지 육안 대조. 교육부 고시 안내 부칙의 시행일과 교차 확인. 원문 PDF와 렌더 이미지는 비공개 보관."
+}

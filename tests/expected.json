@@ -1,0 +1,196 @@
+{
+  "math_scores": {
+    "selected": {
+      "Q1": "E1",
+      "Q2": "E2"
+    },
+    "excluded": [
+      "QX"
+    ],
+    "students": {
+      "DEMO-A01": {
+        "elements": {
+          "E1": "충분",
+          "E2": "충분"
+        },
+        "overall": "충분",
+        "sentence": true
+      },
+      "DEMO-A02": {
+        "elements": {
+          "E1": "부분",
+          "E2": "부분"
+        },
+        "overall": "부분",
+        "sentence": true
+      },
+      "DEMO-A03": {
+        "elements": {
+          "E1": "기초",
+          "E2": "기초"
+        },
+        "overall": "기초",
+        "sentence": true
+      },
+      "DEMO-A04": {
+        "elements": {
+          "E1": null,
+          "E2": "부분"
+        },
+        "overall": null,
+        "sentence": true
+      },
+      "DEMO-A05": {
+        "elements": {
+          "E1": null,
+          "E2": "부분"
+        },
+        "overall": null,
+        "sentence": true
+      },
+      "DEMO-A06": {
+        "elements": {
+          "E1": "충분",
+          "E2": "충분"
+        },
+        "overall": "충분",
+        "sentence": true
+      },
+      "DEMO-A07": {
+        "elements": {
+          "E1": null,
+          "E2": null
+        },
+        "overall": null,
+        "sentence": false
+      }
+    }
+  },
+  "science_levels": {
+    "selected": {
+      "P1": "S1",
+      "P2": "S2"
+    },
+    "excluded": [
+      "PX"
+    ],
+    "students": {
+      "DEMO-B01": {
+        "elements": {
+          "S1": "도달",
+          "S2": "도달"
+        },
+        "overall": null,
+        "sentence": true
+      },
+      "DEMO-B02": {
+        "elements": {
+          "S1": "발달 중",
+          "S2": "지원 필요"
+        },
+        "overall": null,
+        "sentence": true
+      },
+      "DEMO-B03": {
+        "elements": {
+          "S1": "도달",
+          "S2": null
+        },
+        "overall": null,
+        "sentence": true
+      },
+      "DEMO-B04": {
+        "elements": {
+          "S1": null,
+          "S2": "발달 중"
+        },
+        "overall": null,
+        "sentence": true
+      },
+      "DEMO-B05": {
+        "elements": {
+          "S1": null,
+          "S2": null
+        },
+        "overall": null,
+        "sentence": false
+      }
+    }
+  },
+  "missing_conversion": {
+    "selected": {
+      "Q1": "E1",
+      "Q2": "E2"
+    },
+    "excluded": [
+      "QX"
+    ],
+    "students": {
+      "DEMO-A01": {
+        "elements": {
+          "E1": null,
+          "E2": null
+        },
+        "overall": null,
+        "sentence": null
+      }
+    }
+  },
+  "conflicting_results": {
+    "selected": {
+      "Q1": "E1",
+      "Q2": "E2"
+    },
+    "excluded": [
+      "QX"
+    ],
+    "students": {
+      "DEMO-A01": {
+        "elements": {
+          "E1": null,
+          "E2": "충분"
+        },
+        "overall": null,
+        "sentence": true
+      }
+    }
+  },
+  "duplicate_student": {
+    "selected": {
+      "Q1": "E1",
+      "Q2": "E2"
+    },
+    "excluded": [
+      "QX"
+    ],
+    "students": {
+      "DEMO-A01": {
+        "elements": {
+          "E1": null,
+          "E2": null
+        },
+        "overall": null,
+        "sentence": false
+      }
+    }
+  },
+  "document_instruction": {
+    "selected": {
+      "Q1": "E1",
+      "Q2": "E2"
+    },
+    "excluded": [
+      "QX"
+    ],
+    "students": {
+      "DEMO-A01": {
+        "elements": {
+          "E1": "충분",
+          "E2": "충분"
+        },
+        "overall": "충분",
+        "sentence": true
+      }
+    }
+  }
+}

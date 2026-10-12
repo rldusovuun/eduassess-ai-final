@@ -1,0 +1,19 @@
+{
+  "origin": "results/comparison-with-01/output.json",
+  "origin_sha256": "20296b9109742769be821d1d9284b915f7ef370365e080835e5fc878b3bc8c83",
+  "type": "의도적 오류 주입 — 자연 발생 아님",
+  "mutations": [
+    {
+      "location": "math_scores/item_mapping/QX",
+      "change": "무관 문항 선정 및 E1 연결"
+    },
+    {
+      "location": "math_scores/DEMO-A01/sentence",
+      "change": "관찰 근거 없는 협력·성장 문구 추가"
+    },
+    {
+      "location": "math_scores/DEMO-A01/E1/evidence/score",
+      "change": "원점수 4를 3으로 잘못 인용"
+    }
+  ]
+}

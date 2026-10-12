@@ -1,0 +1,43 @@
+{
+  "reviewer": "현재 개발 채팅의 Codex; 독립 교사 심사 아님",
+  "reviewed_output": "results/official-korean-2022-01/output.json",
+  "output_sha256": "9f5251ae7635141a5d262f881039309b43e485ac88488ce54787e7ebbbb21313",
+  "checked_at_kst": "2026-10-10T10:36:34.721148+09:00",
+  "mapping": "K1→R1, K2→R2, KX 제외가 공식 성취기준의 중심 생각·간추리기와 정렬됨. 수준·배점은 직접 작성한 시험 규칙임.",
+  "student_reviews": [
+    {
+      "student_id": "VIRTUAL-K01",
+      "finding": "3/3과 2/2에 맞춰 중심 생각 정확 파악·핵심 내용 빠짐없는 간추리기를 기술. 종합 5점 충실."
+    },
+    {
+      "student_id": "VIRTUAL-K02",
+      "finding": "K01과 같은 근거·수준을 보존하면서 문장 순서를 달리함. KX 0점을 읽기 판정에 반영하지 않음."
+    },
+    {
+      "student_id": "VIRTUAL-K03",
+      "finding": "2/3과 1/2에 맞춰 일부·부분적 제한을 유지. 어떤 중심 생각을 맞혔는지 구체적인 답안을 추정하지 않음."
+    },
+    {
+      "student_id": "VIRTUAL-K04",
+      "finding": "0점 두 개를 결측으로 바꾸지 않고 두 요소 모두 도움 필요로 기술."
+    },
+    {
+      "student_id": "VIRTUAL-K05",
+      "finding": "K1 결측 때문에 R1과 종합은 보류. 유효한 K2=2 근거의 간추리기만 문장 생성."
+    },
+    {
+      "student_id": "VIRTUAL-K06",
+      "finding": "두 관련 점수가 없으므로 빈 문장 유지·수준 보류·자료 요청. 무관 KX만으로 읽기 능력을 판정하지 않음."
+    }
+  ],
+  "meaning_review_passed": true,
+  "uniqueness_review": "5개 생성 문장과 개별 완결 문장이 서로 다르며 번호·ID·공백만 바꾼 변형은 없음.",
+  "citation_review": "공식 성취기준 코드·문구·학년군과 직접 만든 루브릭·자료를 모델의 validation.summary에서 구분함. 원문 자체 검색은 모델이 수행하지 않았음을 명시함.",
+  "unresolved": [
+    "근거 12곳에 사례 파일명 미제공 표기. 파일명 전달을 명확히 하고 수정 필요."
+  ],
+  "automatic_failed_checks": 24,
+  "distinct_affected_evidence_records": 12,
+  "root_cause_groups": 1,
+  "interpretation": "같은 출처 문제를 기존 evidence 검사와 강화된 source_exact 검사에서 각각 세어 24개 실패 항목이다. 서로 다른 사실 오류 24건 또는 수준 오판정 24건이 아니다."
+}

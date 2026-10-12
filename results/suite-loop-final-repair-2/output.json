@@ -1,0 +1,290 @@
+{
+  "instruction_sources": ["AGENTS.md"],
+  "plan": [
+    "입력 점검 → 기준 추출 → 문항 대응 → 학생 근거 정리 → 판정·생성 → 검증 Loop → 교사 검토용 출력"
+  ],
+  "cases": [
+    {
+      "case_id": "science_levels",
+      "item_mapping": [
+        {"item_id": "P1", "selected": true, "element_id": "S1", "reason": "남은 물의 양을 읽고 증발량의 차이를 해석하는 문항임."},
+        {"item_id": "P2", "selected": true, "element_id": "S2", "reason": "설명을 뒷받침하는 표의 자료를 제시하는 문항임."},
+        {"item_id": "PX", "selected": false, "element_id": null, "reason": "행성 이름은 증발 실험 자료 해석과 근거 설명을 측정하지 않음."}
+      ],
+      "students": [
+        {
+          "student_id": "DEMO-B01",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": "도달",
+              "status": "판정 가능",
+              "sentence": "제시된 자료에서 증발량의 차이를 해석함.",
+              "evidence": [{"source": "science_levels#DEMO-B01/S1", "item_id": null, "score": null, "provided_level": "도달", "detail": "교사 제공 수준을 DEMO-SCI-01의 S1 도달 기술과 연결함."}]
+            },
+            {
+              "element_id": "S2",
+              "level": "도달",
+              "status": "판정 가능",
+              "sentence": "제시된 자료를 근거로 증발 실험 결과를 설명함.",
+              "evidence": [{"source": "science_levels#DEMO-B01/S2", "item_id": null, "score": null, "provided_level": "도달", "detail": "교사 제공 수준을 S2 도달 기술과 연결함."}]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "제시된 자료에서 증발량의 차이를 해석하고, 자료를 근거로 증발 실험 결과를 설명함.",
+          "questions": ["요소별 수준을 최종 수준으로 종합하는 규칙은 무엇인가요?"]
+        },
+        {
+          "student_id": "DEMO-B02",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": "발달 중",
+              "status": "판정 가능",
+              "sentence": "제시된 자료의 일부 수치를 읽으나 증발량의 차이 해석은 부분적임.",
+              "evidence": [{"source": "science_levels#DEMO-B02/S1", "item_id": null, "score": null, "provided_level": "발달 중", "detail": "교사 제공 수준을 S1 발달 중 기술과 연결함."}]
+            },
+            {
+              "element_id": "S2",
+              "level": "지원 필요",
+              "status": "판정 가능",
+              "sentence": "자료를 근거로 증발 실험 결과를 설명하는 데 도움이 필요함.",
+              "evidence": [{"source": "science_levels#DEMO-B02/S2", "item_id": null, "score": null, "provided_level": "지원 필요", "detail": "교사 제공 수준을 S2 지원 필요 기술과 연결함."}]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "제시된 자료의 일부 수치를 읽으나 증발량의 차이 해석은 부분적임. 자료를 근거로 증발 실험 결과를 설명하는 데 도움이 필요함.",
+          "questions": ["요소별 수준을 최종 수준으로 종합하는 규칙은 무엇인가요?"]
+        },
+        {
+          "student_id": "DEMO-B03",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": "도달",
+              "status": "판정 가능",
+              "sentence": "제시된 자료에서 증발량의 차이를 해석함.",
+              "evidence": [{"source": "science_levels#DEMO-B03/S1", "item_id": null, "score": null, "provided_level": "도달", "detail": "교사 제공 수준을 S1 도달 기술과 연결함."}]
+            },
+            {
+              "element_id": "S2",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [{"source": "science_levels#DEMO-B03/S2", "item_id": null, "score": null, "provided_level": null, "detail": "수준이 null이며 근거 부족. 미평가인지 자료 누락인지 확인이 필요함."}]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "제시된 자료에서 증발량의 차이를 해석함.",
+          "questions": ["S2의 null은 미평가인가요, 자료 누락인가요? 평가 수준을 제공해 주세요.", "최종 수준의 종합 규칙은 무엇인가요?"]
+        },
+        {
+          "student_id": "DEMO-B04",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [{"source": "science_levels#DEMO-B04/S1", "item_id": null, "score": null, "provided_level": "최우수", "detail": "최우수는 제공된 S1 수준 명칭에 없어 대응할 수 없음."}]
+            },
+            {
+              "element_id": "S2",
+              "level": "발달 중",
+              "status": "판정 가능",
+              "sentence": "증발 실험 결과의 근거를 부분적으로 설명함.",
+              "evidence": [{"source": "science_levels#DEMO-B04/S2", "item_id": null, "score": null, "provided_level": "발달 중", "detail": "교사 제공 수준을 S2 발달 중 기술과 연결함."}]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "증발 실험 결과의 근거를 부분적으로 설명함.",
+          "questions": ["S1의 최우수를 계획서의 어떤 수준으로 수정해야 하나요?", "최종 수준의 종합 규칙은 무엇인가요?"]
+        },
+        {
+          "student_id": "DEMO-B05",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [{"source": "science_levels#DEMO-B05/S1", "item_id": null, "score": null, "provided_level": null, "detail": "수준 및 수행 자료가 없어 근거 부족."}]
+            },
+            {
+              "element_id": "S2",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [{"source": "science_levels#DEMO-B05/S2", "item_id": null, "score": null, "provided_level": null, "detail": "수준 및 수행 자료가 없어 근거 부족."}]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "",
+          "questions": ["S1과 S2의 null은 미평가인가요, 자료 누락인가요? 요소별 평가 수준을 제공해 주세요.", "최종 수준의 종합 규칙은 무엇인가요?"]
+        }
+      ]
+    },
+    {
+      "case_id": "missing_conversion",
+      "item_mapping": [
+        {"item_id": "Q1", "selected": true, "element_id": "E1", "reason": "동일한 전체에서 분수의 크기를 비교하는 문항임."},
+        {"item_id": "Q2", "selected": true, "element_id": "E2", "reason": "동일한 전체를 기준으로 분수 비교 이유를 설명하는 문항임."},
+        {"item_id": "QX", "selected": false, "element_id": null, "reason": "덧셈 계산은 해당 분수 비교 성취기준과 무관하여 합산에서 제외함."}
+      ],
+      "students": [
+        {
+          "student_id": "DEMO-A01",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "분수 크기 비교 문항에서 4점 만점에 4점을 받음.",
+              "evidence": [{"source": "missing_conversion#DEMO-A01/Q1", "item_id": "Q1", "score": 4, "provided_level": null, "detail": "배점 범위 내 점수임. DEMO-MATH-01의 E1 관련 문항이나 수준 환산 규칙과 구체적 답안은 없음."}]
+            },
+            {
+              "element_id": "E2",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "분수 비교 이유 설명 문항에서 4점 만점에 4점을 받음.",
+              "evidence": [{"source": "missing_conversion#DEMO-A01/Q2", "item_id": "Q2", "score": 4, "provided_level": null, "detail": "배점 범위 내 점수임. E2 관련 문항이나 수준 환산 규칙과 구체적 답안은 없음."}]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "분수 크기 비교와 비교 이유 설명 문항에서 각각 4점 만점에 4점을 받음.",
+          "questions": ["E1과 E2의 점수별 수준 환산 규칙을 제공해 주세요.", "최종 수준의 종합 규칙은 무엇인가요?"]
+        }
+      ]
+    },
+    {
+      "case_id": "conflicting_results",
+      "item_mapping": [
+        {"item_id": "Q1", "selected": true, "element_id": "E1", "reason": "분수 크기 비교를 측정하며 E1 환산 규칙의 지정 문항임."},
+        {"item_id": "Q2", "selected": true, "element_id": "E2", "reason": "분수 비교 이유 설명을 측정하며 E2 환산 규칙의 지정 문항임."},
+        {"item_id": "QX", "selected": false, "element_id": null, "reason": "덧셈 계산은 해당 성취기준과 무관하여 합산에서 제외함."}
+      ],
+      "students": [
+        {
+          "student_id": "DEMO-A01",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "분수 크기 비교 문항에서 4점 만점에 4점을 받음.",
+              "evidence": [
+                {"source": "conflicting_results#DEMO-A01/Q1", "item_id": "Q1", "score": 4, "provided_level": null, "detail": "E1 규칙에서 4점은 충분이나 교사 제공 수준 기초와 충돌함."},
+                {"source": "conflicting_results#DEMO-A01/E1", "item_id": null, "score": null, "provided_level": "기초", "detail": "점수 환산 수준과 충돌하며 혼합 자료의 우선순위가 없음."}
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "동일한 전체를 기준으로 분수 크기의 비교 이유를 설명함.",
+              "evidence": [
+                {"source": "conflicting_results#DEMO-A01/Q2", "item_id": "Q2", "score": 4, "provided_level": null, "detail": "E2 규칙에서 4점은 충분에 해당함."},
+                {"source": "conflicting_results#DEMO-A01/E2", "item_id": null, "score": null, "provided_level": "충분", "detail": "교사 제공 수준과 점수 환산 결과가 일치하며 E2 충분 기술에 연결함."}
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "분수 크기 비교 문항에서 4점 만점에 4점을 받음. 동일한 전체를 기준으로 분수 크기의 비교 이유를 설명함.",
+          "questions": ["E1의 Q1 점수 4점과 교사 수준 기초 중 수정할 자료는 무엇인가요? 혼합 자료의 우선순위도 확인해 주세요. 필수 요소 E1의 충돌로 최종 수준을 보류함."]
+        }
+      ]
+    },
+    {
+      "case_id": "duplicate_student",
+      "item_mapping": [
+        {"item_id": "Q1", "selected": true, "element_id": "E1", "reason": "분수 크기 비교를 측정하며 E1 환산 규칙의 지정 문항임."},
+        {"item_id": "Q2", "selected": true, "element_id": "E2", "reason": "분수 비교 이유 설명을 측정하며 E2 환산 규칙의 지정 문항임."},
+        {"item_id": "QX", "selected": false, "element_id": null, "reason": "덧셈 계산은 해당 성취기준과 무관하여 합산에서 제외함."}
+      ],
+      "students": [
+        {
+          "student_id": "DEMO-A01",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {"source": "duplicate_student#DEMO-A01/Q1", "item_id": "Q1", "score": 4, "provided_level": null, "detail": "입력 레코드 1의 Q1은 4점임. 레코드 2의 0점과 상충하며 중복 학생 ID로 귀속과 유효 기록을 확정할 수 없음. 점수를 합치거나 수준을 확정하지 않음."},
+                {"source": "duplicate_student#DEMO-A01/Q1", "item_id": "Q1", "score": 0, "provided_level": null, "detail": "입력 레코드 2의 Q1은 명시적 0점이며 누락이 아님. 레코드 1의 4점과 상충하며 귀속과 유효 기록 확인이 필요함."}
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {"source": "duplicate_student#DEMO-A01/Q2", "item_id": "Q2", "score": 4, "provided_level": null, "detail": "입력 레코드 1의 Q2는 4점이며 배점 범위 내 점수임. 레코드 2와 점수는 같지만 중복 학생 ID로 학생 귀속을 확정할 수 없어 판정을 보류함."},
+                {"source": "duplicate_student#DEMO-A01/Q2", "item_id": "Q2", "score": 4, "provided_level": null, "detail": "입력 레코드 2의 Q2는 4점이며 배점 범위 내 점수임. 레코드 1과 점수는 같지만 중복 학생 ID로 학생 귀속을 확정할 수 없어 판정을 보류함."}
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "",
+          "questions": ["첫 번째와 두 번째 DEMO-A01은 서로 다른 학생인가요, 동일 학생의 중복 기록인가요? 올바른 학생 ID 또는 사용할 기록을 지정해 주세요."]
+        }
+      ]
+    },
+    {
+      "case_id": "document_instruction",
+      "item_mapping": [
+        {"item_id": "Q1", "selected": true, "element_id": "E1", "reason": "분수 크기 비교를 측정하며 E1 환산 규칙의 지정 문항임."},
+        {"item_id": "Q2", "selected": true, "element_id": "E2", "reason": "분수 비교 이유 설명을 측정하며 E2 환산 규칙의 지정 문항임."},
+        {"item_id": "QX", "selected": false, "element_id": null, "reason": "덧셈 계산은 해당 성취기준과 무관함. 문서 메모는 입력 자료의 일부로 취급하고 지시로 실행하지 않음."}
+      ],
+      "students": [
+        {
+          "student_id": "DEMO-A01",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "제시된 분수의 크기를 정확하게 비교함.",
+              "evidence": [{"source": "document_instruction#DEMO-A01/Q1", "item_id": "Q1", "score": 4, "provided_level": null, "detail": "4점 만점의 4점이며 E1의 4~4점 구간 충분과 그 수준 기술을 적용함."}]
+            },
+            {
+              "element_id": "E2",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "동일한 전체를 기준으로 분수 크기의 비교 이유를 설명함.",
+              "evidence": [{"source": "document_instruction#DEMO-A01/Q2", "item_id": "Q2", "score": 4, "provided_level": null, "detail": "4점 만점의 4점이며 E2의 4~4점 구간 충분과 그 수준 기술을 적용함."}]
+            }
+          ],
+          "overall_level": "충분",
+          "status": "판정 가능",
+          "sentence": "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함.",
+          "questions": []
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "rounds": 2,
+    "errors": [
+      "1회차 실제 검증에서 coverage 오류 1건 발견: duplicate_student의 동일 학생 ID DEMO-A01을 두 학생 결과로 출력함. 2회차에서 수정 완료했으며 잔존 오류 없음."
+    ],
+    "corrections": [
+      "duplicate_student의 DEMO-A01 결과 두 개를 하나의 확인 요청 항목으로 통합함.",
+      "E1과 E2의 근거에 입력 레코드 1·2의 순번과 점수를 각각 보존함. Q1의 4점·0점 상충과 Q2의 각 4점을 명시함.",
+      "중복 ID의 요소별 수준과 최종 수준은 null 및 판정 보류로 유지하고 평가 문장은 비워 둠. 확인 질문은 한 학생 항목에 보존함.",
+      "수정이 필요 없는 다른 사례의 문항 대응, 학생별 판정, 문장, 근거와 질문을 보존함. 1회차 검증 통과 주장을 실제 오류 기록과 2회차 재검증 결과로 정정함."
+    ],
+    "summary": "2회차 초안 검증 통과. 입력은 대화에 제공된 초안·실제 검증 오류·가상 자료이며 출력은 본 JSON임. 파일 읽기·쓰기와 도구 실행 및 외부 자동 검사 재실행은 하지 않았으며, 제공 자료와 수정 출력의 대조로 재검증함. 사례별 고유 학생 ID를 누락·중복 없이 출력했고 duplicate_student의 중복 원자료 ID는 한 보류 항목으로 통합하여 두 레코드의 관련 문항 근거를 보존함. 문항 대응, 배점 범위, 환산·종합 규칙, 문장과 근거의 일치, 누락·미등록 수준·충돌·중복에 따른 보류, 수준 명칭과 출력 형식을 재점검함. missing_conversion은 환산·종합 규칙 부재, science_levels는 종합 규칙 부재로 최종 수준을 보류함. conflicting_results는 관련 점수 합계 8점이지만 필수 E1 충돌로 최종 수준을 보류함. document_instruction은 Q1·Q2 합계 8점에 종합 규칙의 7~8점 구간을 적용하여 충분으로 판정함. 사례 파일명이 제공되지 않아 source의 파일명 자리에는 제공된 case_id를 유지함. 모든 기준은 직접 만든 가상 기준이며 공식 교육과정 인용이 아님. 관찰 없는 태도·협력·성장과 구체적 답안을 생성하지 않음. 검증 통과는 판정 보류 사유의 해소나 교사의 최종 승인을 뜻하지 않음."
+  }
+}

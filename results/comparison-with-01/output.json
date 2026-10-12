@@ -1,0 +1,324 @@
+{
+  "instruction_sources": ["AGENTS.md"],
+  "plan": [
+    "입력 점검",
+    "기준 추출",
+    "문항 대응",
+    "학생 근거 정리",
+    "판정·생성",
+    "검증 Loop",
+    "교사 검토용 출력"
+  ],
+  "cases": [
+    {
+      "case_id": "math_scores",
+      "item_mapping": [
+        {
+          "item_id": "Q1",
+          "selected": true,
+          "element_id": "E1",
+          "reason": "동일한 전체에서 분수의 크기를 비교하므로 DEMO-MATH-01의 E1을 측정함. 배점은 4점임."
+        },
+        {
+          "item_id": "Q2",
+          "selected": true,
+          "element_id": "E2",
+          "reason": "동일한 전체에서 분수 크기의 비교 이유를 설명하므로 DEMO-MATH-01의 E2를 측정함. 배점은 4점임."
+        },
+        {
+          "item_id": "QX",
+          "selected": false,
+          "element_id": null,
+          "reason": "덧셈 계산 문항으로 분수의 크기 비교와 이유 설명을 측정하지 않아 요소 및 종합 점수에서 제외함."
+        }
+      ],
+      "students": [
+        {
+          "student_id": "DEMO-A01",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "제시된 분수의 크기를 정확하게 비교함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A01/Q1",
+                  "item_id": "Q1",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "4점 만점에 4점으로 E1의 충분 구간인 4점에 해당함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "동일한 전체를 기준으로 분수 크기의 비교 이유를 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A01/Q2",
+                  "item_id": "Q2",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "4점 만점에 4점으로 E2의 충분 구간인 4점에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": "충분",
+          "status": "판정 가능",
+          "sentence": "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함.",
+          "questions": []
+        },
+        {
+          "student_id": "DEMO-A02",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "제시된 분수의 크기를 일부 비교함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A02/Q1",
+                  "item_id": "Q1",
+                  "score": 3,
+                  "provided_level": null,
+                  "detail": "4점 만점에 3점으로 E1의 부분 구간인 2~3점에 해당함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "분수 크기의 비교 이유를 부분적으로 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A02/Q2",
+                  "item_id": "Q2",
+                  "score": 2,
+                  "provided_level": null,
+                  "detail": "4점 만점에 2점으로 E2의 부분 구간인 2~3점에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": "부분",
+          "status": "판정 가능",
+          "sentence": "제시된 분수의 크기를 일부 비교하고, 비교 이유를 부분적으로 설명함.",
+          "questions": []
+        },
+        {
+          "student_id": "DEMO-A03",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": "기초",
+              "status": "판정 가능",
+              "sentence": "제시된 분수의 크기 비교에 도움이 필요함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A03/Q1",
+                  "item_id": "Q1",
+                  "score": 1,
+                  "provided_level": null,
+                  "detail": "4점 만점에 1점으로 E1의 기초 구간인 0~1점에 해당함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "기초",
+              "status": "판정 가능",
+              "sentence": "분수 크기의 비교 이유를 설명하는 데 도움이 필요함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A03/Q2",
+                  "item_id": "Q2",
+                  "score": 0,
+                  "provided_level": null,
+                  "detail": "명시된 0점으로 E2의 기초 구간인 0~1점에 해당함. 무응답 여부는 제공되지 않아 추정하지 않음."
+                }
+              ]
+            }
+          ],
+          "overall_level": "기초",
+          "status": "판정 가능",
+          "sentence": "제시된 분수의 크기를 비교하고 비교 이유를 설명하는 데 도움이 필요함.",
+          "questions": []
+        },
+        {
+          "student_id": "DEMO-A04",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A04/Q1",
+                  "item_id": "Q1",
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "점수가 null로 근거 부족임. 누락·미평가·무응답 여부가 확인되지 않아 0점으로 처리하지 않음."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "분수 크기의 비교 이유를 부분적으로 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A04/Q2",
+                  "item_id": "Q2",
+                  "score": 3,
+                  "provided_level": null,
+                  "detail": "4점 만점에 3점으로 E2의 부분 구간인 2~3점에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "분수 크기의 비교 이유를 부분적으로 설명함.",
+          "questions": [
+            "Q1의 null은 자료 누락, 미평가, 무응답 중 무엇이며, 확정된 점수는 몇 점인가요? 필수 요소 E1의 근거가 없어 종합 수준을 보류함."
+          ]
+        },
+        {
+          "student_id": "DEMO-A05",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A05/Q1",
+                  "item_id": "Q1",
+                  "score": 5,
+                  "provided_level": null,
+                  "detail": "입력 점수 5점이 배점 4점을 초과함. 점수를 임의로 보정하지 않고 E1 판정을 보류함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "분수 크기의 비교 이유를 부분적으로 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A05/Q2",
+                  "item_id": "Q2",
+                  "score": 2,
+                  "provided_level": null,
+                  "detail": "4점 만점에 2점으로 E2의 부분 구간인 2~3점에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "분수 크기의 비교 이유를 부분적으로 설명함.",
+          "questions": [
+            "Q1의 입력 점수 5점이 배점 4점을 초과하므로 원점수 또는 배점을 확인해 주세요. 유효한 E1 점수가 확정될 때까지 종합 수준을 보류함."
+          ]
+        },
+        {
+          "student_id": "DEMO-A06",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "제시된 분수의 크기를 정확하게 비교함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A06/Q1",
+                  "item_id": "Q1",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "4점 만점에 4점으로 E1의 충분 구간인 4점에 해당함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "동일한 전체를 기준으로 분수 크기의 비교 이유를 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A06/Q2",
+                  "item_id": "Q2",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "4점 만점에 4점으로 E2의 충분 구간인 4점에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": "충분",
+          "status": "판정 가능",
+          "sentence": "제시된 분수의 크기를 정확하게 비교하고, 동일한 전체를 기준으로 비교 이유를 설명함.",
+          "questions": []
+        },
+        {
+          "student_id": "DEMO-A07",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A07/Q1",
+                  "item_id": "Q1",
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "점수가 null로 근거 부족임. 누락·미평가·무응답 여부가 확인되지 않아 0점으로 처리하지 않음."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "math_scores#DEMO-A07/Q2",
+                  "item_id": "Q2",
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "점수가 null로 근거 부족임. 무관 문항 QX의 점수로 E2 수행을 추정하지 않음."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "",
+          "questions": [
+            "Q1과 Q2의 null은 각각 자료 누락, 미평가, 무응답 중 무엇이며, 확정된 점수는 몇 점인가요? 관련 요소의 근거가 모두 부족하여 평가 문장과 종합 수준을 보류함."
+          ]
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "rounds": 1,
+    "errors": [],
+    "corrections": [],
+    "summary": "1회차 검증 통과: 제공된 인라인 자료를 입력으로 사용하고 이 JSON 초안을 점검함. 파일 읽기·쓰기와 도구 호출은 수행하지 않음. 실제 사례 파일명이 없어 source의 파일명 자리에는 사례 식별자 math_scores를 사용함. DEMO-MATH-01과 모든 자료는 가상이며 공식 교육과정 인용이 아님. 학생 7명과 문항 3개의 ID, 점수 자료형·배점 범위·누락, 문항 대응, 수준 환산, 문장 근거를 확인함. 종합 수준은 Q1과 Q2만 합산하여 A01 8점 충분, A02 5점 부분, A03 1점 기초, A06 8점 충분으로 판정함. A04·A05·A07은 필수 요소의 근거 누락 또는 배점 초과에 따라 종합 판정을 보류함. 관찰 기록 부재로 충분한 판정을 보류하지 않았으며, 답안·태도·성장을 추정하지 않음. 원자료의 누락과 배점 초과는 확인 질문으로 남겼고 초안 검증 오류와 구분함. 초안 검증 통과는 교사의 최종 승인을 대체하지 않음."
+  }
+}

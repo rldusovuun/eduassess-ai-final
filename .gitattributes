@@ -1,0 +1,7 @@
+# 실행 당시 바이트 해시를 다른 OS에서 clone해도 보존한다.
+# 내용은 UTF-8 텍스트이며 GitHub diff는 텍스트로 표시한다.
+* -text
+*.md diff
+*.json diff
+*.py diff
+*.txt diff

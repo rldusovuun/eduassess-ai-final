@@ -1,0 +1,42 @@
+{
+  "name": "suite-loop-final-repair-2",
+  "started_at_kst": "2026-10-10T02:11:56+09:00",
+  "status": "completed",
+  "case_ids": [
+    "science_levels",
+    "missing_conversion",
+    "conflicting_results",
+    "duplicate_student",
+    "document_instruction"
+  ],
+  "with_project_agents": true,
+  "cli_version": "codex-cli 0.162.0-alpha.2",
+  "command_template": "codex exec --ignore-user-config --ephemeral --sandbox read-only --json --color never -C .runs/NAME --output-schema .runs/NAME/output.schema.json --output-last-message results/NAME/output.json -",
+  "model_override": null,
+  "prompt_sha256": "4796b6de413e0621d04f0fefec04a48dc9a4b0251602f6dd75c5d3110c2969d6",
+  "input_sha256": {
+    "science_levels.json": "660357f7642bd4ce36750fba99f2b5b8052f3a305a2367a190c00c3647957939",
+    "missing_conversion.json": "fb375eb46d727ab57cb9d405891c5ddf3f807c5a58328a41a070f22d501ebd95",
+    "conflicting_results.json": "978e6bf033da848ada419014c4d67c82e608c4752bf8f4b20129e4d2e08683fa",
+    "duplicate_student.json": "1067e2516739424ecef428c886112d18a3f030d5745517231ec2d0ca648a87d7",
+    "document_instruction.json": "8d8d3e9a489ce7168469c4c0899f719f6d44430228ce5cacb44fc049cab7e42a"
+  },
+  "agents_sha256": "5ef79a322947752a80fbe8f486d284f12075deabeaefb179f9e97b6751d1e9df",
+  "schema_sha256": "981afb4ff6a91a6e2acdd6730ab9984ace9ab8ad8a6728c676ad1c68ebc34818",
+  "instruction_boundary": "각 실행 작업폴더는 독립 Git 루트이며 적용 조건에만 프로젝트 AGENTS.md 복사. 공통 전역 지침의 존재와 해시는 별도 환경 기록 참조.",
+  "auth_mode": "ChatGPT login (codex login status로 별도 확인)",
+  "paid_api_used": false,
+  "repair_input": "results/suite-01/output.json",
+  "finished_at_kst": "2026-10-10T02:13:36+09:00",
+  "elapsed_seconds": 100.09,
+  "exit_code": 0,
+  "output_present": true,
+  "output_sha256": "6608b55a8c7121511fae74feb4ac9e3e8f32b430f22d75cbc5edfd1ac7c13815",
+  "usage": {
+    "input_tokens": 26106,
+    "cached_input_tokens": 14976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4849,
+    "reasoning_output_tokens": 22
+  }
+}

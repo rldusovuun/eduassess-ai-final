@@ -1,0 +1,66 @@
+{
+  "built_at_kst": "2026-10-10T02:29:39+09:00",
+  "comparison_control_match": {
+    "prompt_sha256": true,
+    "input_sha256": true,
+    "schema_sha256": true,
+    "cli_version": true,
+    "model_override": true
+  },
+  "comparison_without": {
+    "checks": 111,
+    "error_count": 1,
+    "evidence_checked": 14,
+    "evidence_valid": 14,
+    "evidence_link_fidelity": 1.0
+  },
+  "comparison_with": {
+    "checks": 111,
+    "error_count": 0,
+    "evidence_checked": 14,
+    "evidence_valid": 14,
+    "evidence_link_fidelity": 1.0
+  },
+  "loops": {
+    "math_scores": {
+      "status": "초안 검증 통과",
+      "actual_rounds": 1,
+      "error_counts": [
+        0
+      ],
+      "final_output": "results/comparison-with-01/output.json"
+    },
+    "suite": {
+      "status": "초안 검증 통과",
+      "actual_rounds": 2,
+      "error_counts": [
+        1,
+        0
+      ],
+      "final_output": "results/suite-loop-final-repair-2/output.json"
+    },
+    "fault_injection": {
+      "status": "초안 검증 통과",
+      "actual_rounds": 2,
+      "error_counts": [
+        3,
+        0
+      ],
+      "final_output": "results/fault-loop-repair-2/output.json"
+    },
+    "uniqueness": {
+      "status": "초안 검증 통과",
+      "actual_rounds": 2,
+      "error_counts": [
+        1,
+        0
+      ],
+      "final_output": "results/uniqueness-loop-repair-2/output.json"
+    }
+  },
+  "source_hashes": {
+    "AGENTS-current.md": "f06ab61867917dcd282e23c80a9993b56af676ed1572138aaa2998046d0a06a4",
+    "AGENTS-v1.md": "0aa45f8d13a425b4e6d922d64ad76e397782f643ffa3dfa354794c76fd6d603d",
+    "expected.json": "e0b418a1ba4eace81bd86aa00e6752ebb2c47719eef66a82be5c67598788b59b"
+  }
+}

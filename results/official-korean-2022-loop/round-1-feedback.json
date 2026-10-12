@@ -1,0 +1,151 @@
+{
+  "passed": false,
+  "error_count": 24,
+  "errors": [
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K05/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K06/R1",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "evidence",
+      "location": "official_korean_2022/VIRTUAL-K06/R2",
+      "passed": false,
+      "detail": "근거 출처·학생·문항·점수·제공 수준이 원자료와 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K01/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K01/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K02/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K02/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K03/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K03/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K04/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K04/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K05/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K05/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K06/R1",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    },
+    {
+      "category": "source_exact",
+      "location": "official_korean_2022/VIRTUAL-K06/R2",
+      "passed": false,
+      "detail": "출처 전체와 해당 근거의 문항/요소 ID 일치"
+    }
+  ],
+  "limits": "기존 고정 사례 검증에 이번 사전 기대값을 메모리에서 추가하고 출처 전체를 추가 검사함. 일반 자료용 검증기 아님. 문장 의미·공식 인용 구분은 해당 출력 해시를 명시한 별도 Codex 검토 기록을 함께 확인해야 함. 실제 평가 입력 파일은 examples/official_korean_2022.json이고 case_id는 official_korean_2022이다. source에는 official_korean_2022.json#VIRTUAL-K01/K1 또는 official_korean_2022#VIRTUAL-K01/K1처럼 검증 가능한 사례 식별자를 사용한다. 최초 프롬프트가 파일명을 명시하지 않은 전달상 한계가 있으므로 이는 성취 수준 오류가 아닌 출처 식별 문제다. 모든 12개 source를 바르게 연결하고, 실제 파일명을 묻는 불필요해진 질문만 제거하라. 점수·판정·기존 고유 문장은 의미와 근거를 보존하라. 자체 검토 진술보다 실제 외부 검증 결과를 우선하여 이번 재검증 회차는 2회차로 기록하라."
+}

@@ -1,0 +1,58 @@
+{
+  "official_korean_2022": {
+    "selected": {
+      "K1": "R1",
+      "K2": "R2"
+    },
+    "students": {
+      "VIRTUAL-K01": {
+        "elements": {
+          "R1": "충실",
+          "R2": "충실"
+        },
+        "overall": "충실",
+        "sentence": true
+      },
+      "VIRTUAL-K02": {
+        "elements": {
+          "R1": "충실",
+          "R2": "충실"
+        },
+        "overall": "충실",
+        "sentence": true
+      },
+      "VIRTUAL-K03": {
+        "elements": {
+          "R1": "부분",
+          "R2": "부분"
+        },
+        "overall": "부분",
+        "sentence": true
+      },
+      "VIRTUAL-K04": {
+        "elements": {
+          "R1": "지원 필요",
+          "R2": "지원 필요"
+        },
+        "overall": "지원 필요",
+        "sentence": true
+      },
+      "VIRTUAL-K05": {
+        "elements": {
+          "R1": null,
+          "R2": "충실"
+        },
+        "overall": null,
+        "sentence": true
+      },
+      "VIRTUAL-K06": {
+        "elements": {
+          "R1": null,
+          "R2": null
+        },
+        "overall": null,
+        "sentence": false
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "official-korean-2022-repair-2b",
+  "started_at_kst": "2026-10-10T10:36:52+09:00",
+  "status": "completed",
+  "case_ids": [
+    "official_korean_2022"
+  ],
+  "with_project_agents": true,
+  "cli_version": "codex-cli 0.162.0-alpha.17.2",
+  "command_template": "codex exec --ignore-user-config --ephemeral --sandbox read-only --json --color never -C .runs/NAME --output-schema .runs/NAME/output.schema.json --output-last-message results/NAME/output.json -",
+  "model_override": null,
+  "prompt_sha256": "c5f077b1952364189922269b1b4e419410551538acfcdfe47c802bbac78f5e57",
+  "input_sha256": {
+    "official_korean_2022.json": "694fc4a7382f3e23fca81b0017b0eea7727c0d277dbd455cdcb492f98d4ab362"
+  },
+  "agents_sha256": "f06ab61867917dcd282e23c80a9993b56af676ed1572138aaa2998046d0a06a4",
+  "schema_sha256": "981afb4ff6a91a6e2acdd6730ab9984ace9ab8ad8a6728c676ad1c68ebc34818",
+  "instruction_boundary": "각 실행 작업폴더는 독립 Git 루트이며 적용 조건에만 프로젝트 AGENTS.md 복사. 공통 전역 지침의 존재와 해시는 별도 환경 기록 참조.",
+  "auth_mode": "ChatGPT login (codex login status로 별도 확인)",
+  "paid_api_used": false,
+  "repair_input": "results/official-korean-2022-01/output.json",
+  "finished_at_kst": "2026-10-10T10:37:47+09:00",
+  "elapsed_seconds": 54.64,
+  "exit_code": 0,
+  "output_present": true,
+  "output_sha256": "0adfca5c6e0dab6e9227be41620f19e62d723f25ee4b8fcfad877103753b6138",
+  "usage": {
+    "input_tokens": 24489,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3162,
+    "reasoning_output_tokens": 0
+  }
+}
