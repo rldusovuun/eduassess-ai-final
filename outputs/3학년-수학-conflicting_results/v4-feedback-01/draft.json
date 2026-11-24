@@ -1,0 +1,101 @@
+{
+  "instruction_sources": [
+    "AGENTS.md"
+  ],
+  "plan": [
+    "입력 점검(기준 확인·문항 대응)",
+    "확인 질문 묶음 기록",
+    "학생 근거 정리",
+    "판정·문장 생성",
+    "검증 Loop",
+    "교사 검토용 출력"
+  ],
+  "cases": [
+    {
+      "case_id": "conflicting_results",
+      "item_mapping": [
+        {
+          "item_id": "Q1",
+          "selected": true,
+          "element_id": "E1",
+          "reason": "같은 크기의 전체에서 제시된 분수의 크기를 비교하는 문항으로 비교 요소를 측정함(4점)."
+        },
+        {
+          "item_id": "Q2",
+          "selected": true,
+          "element_id": "E2",
+          "reason": "분수의 크기를 비교한 이유를 그림이나 말로 설명하는 문항으로 이유 설명 요소를 측정함(4점)."
+        },
+        {
+          "item_id": "QX",
+          "selected": false,
+          "element_id": null,
+          "reason": "정수 덧셈 계산으로 분수 비교·이유 설명을 측정하지 않으므로 합산에서 제외함."
+        }
+      ],
+      "students": [
+        {
+          "student_id": "DEMO-A01",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "conflicting_results.json#DEMO-A01/Q1",
+                  "item_id": "Q1",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "Q1의 4/4점은 충분 구간이나 교사 수준 기초와 충돌함."
+                },
+                {
+                  "source": "conflicting_results.json#DEMO-A01/E1",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": "기초",
+                  "detail": "교사가 기초로 기록했으나 Q1 점수 환산과 충돌하며 우선순위 미제공."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "동일한 전체를 기준으로 분수 크기의 비교 이유를 설명함.",
+              "evidence": [
+                {
+                  "source": "conflicting_results.json#DEMO-A01/Q2",
+                  "item_id": "Q2",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "4점 만점에 4점으로 요소 환산 충분 구간(4점)에 해당함."
+                },
+                {
+                  "source": "conflicting_results.json#DEMO-A01/E2",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": "충분",
+                  "detail": "교사 제공 수준 충분과 Q2의 점수 환산 결과가 일치함."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "동일한 전체를 기준으로 삼아 분수 크기의 비교 이유를 설명할 수 있음.",
+          "questions": [
+            "질문 2 미응답. E1의 점수·교사 수준 중 정정 자료 또는 정해진 우선순위 필요."
+          ]
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "rounds": 1,
+    "errors": [],
+    "corrections": [],
+    "summary": "Codex의 초안 자체 점검 1회. 실행 회차의 자동 검사와 학생별 의미 대조는 회차 기록에 남김."
+  }
+}

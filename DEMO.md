@@ -1,8 +1,24 @@
 # EduAssess AI 실제 실행 데모
 
-이 문서는 보존된 Codex 실행 출력과 검증 기록으로 입력부터 최종 평가 초안까지 설명합니다. 이번 문서 작성 중 새 모델 실행이나 가상의 성공 기록을 추가하지 않았습니다. 아래 성취기준·문항·학생은 모두 직접 만든 가상 자료이며 공식 교육과정 인용이 아닙니다.
+가상 평가 자료를 실제 Codex에서 처리한 기록입니다. 먼저 교수님 피드백을 반영한 v4 실행을 보여주고, 이어 이전 지침으로 수행한 입력·수정·검증 과정을 보존합니다. 이 페이지의 성취기준·문항·학생은 직접 만든 가상 자료입니다.
 
 **[실행 지침](AGENTS.md) · [최종 전체 문장](results/FINAL-COMMENTS.md) · [최종 원본 JSON](results/uniqueness-loop-repair-2/output.json) · [README로 돌아가기](README.md)**
+
+## 새 지침 실행 — v4-feedback-01
+
+1. 기존 가상 수학 점수형·과학 수준형·수학 혼합형 자료를 점검했습니다. 판정 전에 공통 질문 1개와 학생 ID별 질문 4개를 한 묶음으로 기록했습니다. 상한을 넘은 과학 학생 3개의 미질문 사유도 남겼습니다. [판정 전 질문 기록](results/v4-feedback-01/preflight.md)
+2. 시험 조건은 가상 교사 응답 0건이었습니다. 혼합 수학 A01은 E1이 충돌하여 E1과 종합을 보류하고 합의된 E2의 문장을 작성했습니다. 점수형 A03의 Q2 0점은 유효한 점수로 처리했고, Q1·Q2가 비어 있는 A07의 문장은 비웠습니다. 과학에서는 종합 규칙이 없어도 확인된 요소의 문장을 작성했습니다.
+3. 아래 각 폴더에 최초 초안, 1회차 검증, 교사 검토용 결과를 저장했습니다. 1회차 자동 검사 215/215, 근거 28/28, 중복 0개를 확인했고 Codex의 원자료 대조에서도 미해결 오류가 없어 종료했습니다. 13개 항목 중 종합 판정 보류 9개와 근거 부족 빈 문장 2개는 유지했습니다. [자동 검사](results/v4-feedback-01/round-1-automatic.json) · [학생별 원자료 대조](results/v4-feedback-01/round-1-review.json)
+
+| 입력 | 저장 방식 | 실제 산출물 |
+|---|---|---|
+| [수학 점수형](examples/math_scores.json) | 기본 경로 | [초안](outputs/3학년-수학-math_scores/v4-feedback-01/draft.json) · [1회차](outputs/3학년-수학-math_scores/v4-feedback-01/round-1-validation.json) · [교사 검토용](outputs/3학년-수학-math_scores/v4-feedback-01/final.md) |
+| [수학 혼합형](examples/conflicting_results.json) | 기본 경로 | [초안](outputs/3학년-수학-conflicting_results/v4-feedback-01/draft.json) · [1회차](outputs/3학년-수학-conflicting_results/v4-feedback-01/round-1-validation.json) · [교사 검토용](outputs/3학년-수학-conflicting_results/v4-feedback-01/final.md) |
+| [과학 수준형](examples/science_levels.json) | 시험 지정 경로 | [초안](outputs/v4-feedback-01/과학-지정위치/draft.json) · [1회차](outputs/v4-feedback-01/과학-지정위치/round-1-validation.json) · [교사 검토용](outputs/v4-feedback-01/과학-지정위치/final.md) |
+
+별도 CLI 생성, 2·3회차, 실제 교사 답변 반영 및 교사 최종 승인은 이 시험에서 미실행입니다. 지침 해시와 저장 경로는 [실행 기록](results/v4-feedback-01/execution.json)에 있습니다.
+
+## 이전 지침으로 수행한 데모 — v1~v3
 
 ## 1. 두 학년·교과의 가상 평가 자료 입력
 
@@ -160,7 +176,7 @@
 - 전체 6개 사례의 16개 학생 항목 중 비어 있지 않은 평가 문장 13개가 모두 다릅니다. 근거 부족·중복 ID 확인 등으로 비운 항목 3개는 중복 검사에서 제외합니다. 독립 사례 사이에 재사용된 가상 ID가 있으므로 실제 서로 다른 학생 16명이라는 뜻은 아닙니다.
 - 완성 문장 및 그 안의 완결 문장을 공백·문장부호·ID 차이를 제외해 검사한 결과 중복 그룹은 0개입니다.
 - 중복 수정 전후 학생 항목 집합을 보존했고 핵심 판정·근거 데이터의 변경은 0건입니다. 의미 보존 검토는 개발 과정의 Codex 검토이며 독립 교사의 심사는 아닙니다.
-- 수학·과학을 포함한 전체 수정 실행은 동일한 현재 AGENTS.md를 사용했습니다. 두 학년·교과와 서로 다른 입력 방식의 재사용 사례이며, 모든 교육 맥락을 검증한 것은 아닙니다.
+- 수학·과학을 포함한 당시 전체 수정 실행은 공통 v3 지침을 사용했습니다. [v3 지침 스냅샷](results/instruction-snapshots/AGENTS-v3.md)
 
 근거: [최종 외부 검증](results/uniqueness-loop/round-2-validation.json), [수정 전후 집계](results/uniqueness/summary.json), [의미 검토](results/manual-review.md), [중복 검증 보고서](results/UNIQUENESS.md)
 

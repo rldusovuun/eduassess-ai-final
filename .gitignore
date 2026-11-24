@@ -12,4 +12,5 @@ auth.json
 *.docx
 *.xlsx
 real-data/
+/outputs/
 

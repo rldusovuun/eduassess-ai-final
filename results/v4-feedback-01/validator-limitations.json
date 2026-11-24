@@ -1,0 +1,35 @@
+{
+  "baseline": "기존 v3 수정 출력 중 가상 math_scores만 사용, 변조 전 자동 검사 통과",
+  "probes": [
+    {
+      "id": "opposite_meaning",
+      "mutation": "제시된 분수의 크기를 전혀 비교하지 못함.",
+      "automatic_passed": true,
+      "limitation_reproduced": true
+    },
+    {
+      "id": "bad_source_suffix",
+      "mutation": "math_scores#DEMO-A01/Q999",
+      "item_id_kept": "Q1",
+      "automatic_passed": true,
+      "limitation_reproduced": true
+    },
+    {
+      "id": "circled_number_duplicate",
+      "prefixes": [
+        "①",
+        "②"
+      ],
+      "automatic_passed": true,
+      "duplicate_groups": 0,
+      "exact_copy_control_groups": 1,
+      "limitation_reproduced": true
+    },
+    {
+      "id": "unknown_case",
+      "without_fixture_raised_file_not_found": true,
+      "with_fixture_raised_key_error": true,
+      "limitation_reproduced": true
+    }
+  ]
+}

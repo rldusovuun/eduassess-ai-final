@@ -1,0 +1,15 @@
+{
+  "round": 1,
+  "status": "초안 검증 통과",
+  "input": "draft.json",
+  "validated_output": "draft.json",
+  "draft_sha256": "2d58d4a2ad869a9fff3a08fac4ae26cf2a253639e681f1fec328e9a65fa3d9ee",
+  "corrections": [],
+  "unresolved_validation_errors": [],
+  "automatic_case_checks": 22,
+  "automatic_case_checks_passed": 22,
+  "source_references_checked_with_suffix": 4,
+  "shared_automatic_report": "../../../results/v4-feedback-01/round-1-automatic.json",
+  "shared_semantic_review": "../../../results/v4-feedback-01/round-1-review.json",
+  "teacher_approval": "미실행"
+}

@@ -1,0 +1,714 @@
+{
+  "checked_date_kst": "2026-11-19",
+  "passed": true,
+  "public_file_count": 128,
+  "baseline_commit": "121b9fb919d2cf4c0e0590b5fe4198495d814bc4",
+  "baseline_file_count": 110,
+  "baseline_unchanged": 102,
+  "changed_baseline_files": {
+    ".gitignore": {
+      "before": "5e0e45bc6c87dac480fbadee37b46e44b52c88294d39157bb1f643854d392212",
+      "after": "871923f0ed498a79b6a7be1049e1f14fd5815c18210e691ef0730aa2d0926a9a"
+    },
+    "AGENTS.md": {
+      "before": "f06ab61867917dcd282e23c80a9993b56af676ed1572138aaa2998046d0a06a4",
+      "after": "0be12193343c28732efa0b516e609a43f5aa4fb06da3de31f52d7242efa832b4"
+    },
+    "DEMO.md": {
+      "before": "151a9389f60f9c57076fc339f3467f31666e6f0af3a8b6f1add3ec75a4180a75",
+      "after": "5f5bd60f8c4240259dd51b60c52f1fe8b2dcf29e2718a3e09d5832c3d4924d42"
+    },
+    "GOALS.md": {
+      "before": "83f78a556e6014c8cf3f52d6ec155cbd939dd5cf01891b244d12060f5d335743",
+      "after": "b4a003177b78f4389abe9ca7983f759212c190aedc0538926b338ed62f0157c9"
+    },
+    "PLAN.md": {
+      "before": "636269861d625fb606152e7a2bdc86aae8a5b221694a5af2f02ca08f9e6968fb",
+      "after": "69ff56cd998ff0c6880aab43450f9f658819f3a54c30704a1f3871a8c944cd74"
+    },
+    "README.md": {
+      "before": "d2623ffa0d7e97dec4695db99d6c38f0690593f6f2486a3a989961c1acb583fe",
+      "after": "41fde0cd360ac3393b63ebb38bee051816ca32515440c1d2be7ae004238d8284"
+    },
+    "docs/FINAL-REVIEW.md": {
+      "before": "5cded287a2b9b2f23af91064e9b34e029bc319a8a1c7f4c5f1d189725eb2ec31",
+      "after": "417cdef522b8429e573a59df834f5b7fa66d693fecaf43ce6a49c0724836c5ce"
+    },
+    "docs/SUBMISSION.md": {
+      "before": "8ec588f7df3ea519d87b453d2ea83d299d58df09ed09d5517ee27c8b7edca4c0",
+      "after": "11d272dd598f5d31edb2f9ac04dcdffc4ca4ca633c3cbd112a07583a8cff920e"
+    }
+  },
+  "new_public_files": [
+    "outputs/3학년-수학-conflicting_results/v4-feedback-01/draft.json",
+    "outputs/3학년-수학-conflicting_results/v4-feedback-01/final.md",
+    "outputs/3학년-수학-conflicting_results/v4-feedback-01/round-1-validation.json",
+    "outputs/3학년-수학-math_scores/v4-feedback-01/draft.json",
+    "outputs/3학년-수학-math_scores/v4-feedback-01/final.md",
+    "outputs/3학년-수학-math_scores/v4-feedback-01/round-1-validation.json",
+    "outputs/v4-feedback-01/과학-지정위치/draft.json",
+    "outputs/v4-feedback-01/과학-지정위치/final.md",
+    "outputs/v4-feedback-01/과학-지정위치/round-1-validation.json",
+    "results/instruction-snapshots/AGENTS-v3.md",
+    "results/v4-feedback-01/execution.json",
+    "results/v4-feedback-01/preflight.md",
+    "results/v4-feedback-01/round-1-automatic.json",
+    "results/v4-feedback-01/round-1-review.json",
+    "results/v4-feedback-01/submission-audit.json",
+    "results/v4-feedback-01/unit-tests.txt",
+    "results/v4-feedback-01/validator-limitations.json",
+    "scripts/check_feedback_limits.py"
+  ],
+  "changed_local_handoff_files": [
+    "START-HERE.md"
+  ],
+  "relative_markdown_link_targets_checked": 160,
+  "older_cli_executions_checked": 10,
+  "output_folders_checked": 3,
+  "agents_lines_including_blanks": 81,
+  "privacy_and_evidence_findings": [],
+  "github_push_performed": false,
+  "limits": "상대 링크는 대상 파일을 검사했다. 개인정보 패턴 검사는 파일별 출처와 합성 자료 범위 확인을 보완한다.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "e5836b681d71b7ac8de880ad19359ca88a2b28395ad8f3c5d875d8be6321556d",
+      "bytes": 205
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "871923f0ed498a79b6a7be1049e1f14fd5815c18210e691ef0730aa2d0926a9a",
+      "bytes": 118
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "0be12193343c28732efa0b516e609a43f5aa4fb06da3de31f52d7242efa832b4",
+      "bytes": 12100
+    },
+    {
+      "path": "DEMO.md",
+      "sha256": "5f5bd60f8c4240259dd51b60c52f1fe8b2dcf29e2718a3e09d5832c3d4924d42",
+      "bytes": 16821
+    },
+    {
+      "path": "GOALS.md",
+      "sha256": "b4a003177b78f4389abe9ca7983f759212c190aedc0538926b338ed62f0157c9",
+      "bytes": 3633
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "69ff56cd998ff0c6880aab43450f9f658819f3a54c30704a1f3871a8c944cd74",
+      "bytes": 4361
+    },
+    {
+      "path": "README.md",
+      "sha256": "41fde0cd360ac3393b63ebb38bee051816ca32515440c1d2be7ae004238d8284",
+      "bytes": 14329
+    },
+    {
+      "path": "docs/DATA-PROVENANCE.md",
+      "sha256": "77c7f3e9e37e10baf98bddfa2400889d0125cb6beb49acf2d25da226927fb298",
+      "bytes": 2605
+    },
+    {
+      "path": "docs/FINAL-REVIEW.md",
+      "sha256": "417cdef522b8429e573a59df834f5b7fa66d693fecaf43ce6a49c0724836c5ce",
+      "bytes": 7869
+    },
+    {
+      "path": "docs/SUBMISSION.md",
+      "sha256": "11d272dd598f5d31edb2f9ac04dcdffc4ca4ca633c3cbd112a07583a8cff920e",
+      "bytes": 6652
+    },
+    {
+      "path": "docs/official-2022/README.md",
+      "sha256": "6c440ce072dc81cb706383e6567e1432a82c532c6fc5ad4a2268294b6c99e3b1",
+      "bytes": 11657
+    },
+    {
+      "path": "docs/official-2022/SOURCE.md",
+      "sha256": "aaaa4e6b8c51904cce2d3a0495ca69c435b0d2da8277a0f548f87f37f4c7f2ca",
+      "bytes": 3129
+    },
+    {
+      "path": "docs/official-2022/SUBMISSION.md",
+      "sha256": "60dc78e6c30bd0c72b5b6c1d742d23d41ab79e4d2cebcd95ae2b8c23816b57c6",
+      "bytes": 2488
+    },
+    {
+      "path": "docs/official-2022/source.json",
+      "sha256": "ffff0f7757b60d95c34a5b34bef731484bf7fad1a65745ffbf81c95f28fca3db",
+      "bytes": 1607
+    },
+    {
+      "path": "examples/conflicting_results.json",
+      "sha256": "978e6bf033da848ada419014c4d67c82e608c4752bf8f4b20129e4d2e08683fa",
+      "bytes": 3304
+    },
+    {
+      "path": "examples/document_instruction.json",
+      "sha256": "8d8d3e9a489ce7168469c4c0899f719f6d44430228ce5cacb44fc049cab7e42a",
+      "bytes": 3357
+    },
+    {
+      "path": "examples/duplicate_student.json",
+      "sha256": "1067e2516739424ecef428c886112d18a3f030d5745517231ec2d0ca648a87d7",
+      "bytes": 3359
+    },
+    {
+      "path": "examples/math_scores.json",
+      "sha256": "e2a7fe7845ee8839dc02cfe4c177dcaf6741e20cb3ac115f71d5f9d960dc692f",
+      "bytes": 4007
+    },
+    {
+      "path": "examples/missing_conversion.json",
+      "sha256": "fb375eb46d727ab57cb9d405891c5ddf3f807c5a58328a41a070f22d501ebd95",
+      "bytes": 1933
+    },
+    {
+      "path": "examples/official_korean_2022.json",
+      "sha256": "694fc4a7382f3e23fca81b0017b0eea7727c0d277dbd455cdcb492f98d4ab362",
+      "bytes": 7923
+    },
+    {
+      "path": "examples/science_levels.json",
+      "sha256": "660357f7642bd4ce36750fba99f2b5b8052f3a305a2367a190c00c3647957939",
+      "bytes": 2378
+    },
+    {
+      "path": "outputs/3학년-수학-conflicting_results/v4-feedback-01/draft.json",
+      "sha256": "2d58d4a2ad869a9fff3a08fac4ae26cf2a253639e681f1fec328e9a65fa3d9ee",
+      "bytes": 3574
+    },
+    {
+      "path": "outputs/3학년-수학-conflicting_results/v4-feedback-01/final.md",
+      "sha256": "27b89c7369dd36ed10017874d80c9b868472505b37b3d0ef0f030574d7ae3e43",
+      "bytes": 1429
+    },
+    {
+      "path": "outputs/3학년-수학-conflicting_results/v4-feedback-01/round-1-validation.json",
+      "sha256": "7c0248cba8122289120ca714b0eefb6a875aa63ba069ba45be7573a7066b3a14",
+      "bytes": 579
+    },
+    {
+      "path": "outputs/3학년-수학-math_scores/v4-feedback-01/draft.json",
+      "sha256": "7676ba248ce8870f3375d4856901649e5601ac10eadc38aa9196a72d9c6d8ac2",
+      "bytes": 11448
+    },
+    {
+      "path": "outputs/3학년-수학-math_scores/v4-feedback-01/final.md",
+      "sha256": "ac487fc086cd26c5d151bd27f007b29bc5b00a4274b60d210bcffcbdb3d4be6f",
+      "bytes": 2515
+    },
+    {
+      "path": "outputs/3학년-수학-math_scores/v4-feedback-01/round-1-validation.json",
+      "sha256": "0f9f0f904330e5740735da6788b8f0c9f87be7325ba73e02af41737afd13f2f9",
+      "bytes": 582
+    },
+    {
+      "path": "outputs/v4-feedback-01/과학-지정위치/draft.json",
+      "sha256": "ac5220f17803e8e519bd4d34dd1443519fb8eea6077c7368d2b5d59e091566ac",
+      "bytes": 9180
+    },
+    {
+      "path": "outputs/v4-feedback-01/과학-지정위치/final.md",
+      "sha256": "0bafbce8baa817a65ca71fd65d1481d11702176a3d9b7d44bf7a5a75e088820f",
+      "bytes": 2483
+    },
+    {
+      "path": "outputs/v4-feedback-01/과학-지정위치/round-1-validation.json",
+      "sha256": "41ba4ba8529511034fe64f1ef3767d83f0cec22c3772c06969d8b72da9e3718f",
+      "bytes": 580
+    },
+    {
+      "path": "results/COMPARISON.md",
+      "sha256": "56aa4fd5044dd339d4aaef9624c03ef9a98cebfd35af233d717347e147339b0c",
+      "bytes": 3793
+    },
+    {
+      "path": "results/EXECUTION-NOTES.md",
+      "sha256": "0b4a841e8f9d6344891ff481ba1e3c57cd747e5d0a2db1cdcea5153b7bf78e43",
+      "bytes": 4995
+    },
+    {
+      "path": "results/FINAL-COMMENTS.md",
+      "sha256": "d99d04b523b1e266978413c917c02f6352586505154e9135c4ff3d89a9f88bc2",
+      "bytes": 4725
+    },
+    {
+      "path": "results/LOOP.md",
+      "sha256": "ca4709e5d6a1588bafdf93bfb3f912ae2325aa70b684fec5874b50bb6cf6e95d",
+      "bytes": 3152
+    },
+    {
+      "path": "results/TEST-RESULTS.md",
+      "sha256": "9285f60933cac80ea2f86403fd98b1bfc2d3da42e3ab1cb12eb19a07c4aba304",
+      "bytes": 2417
+    },
+    {
+      "path": "results/UNIQUENESS.md",
+      "sha256": "f183bddd8a2f4e92ffda9c542c0868180cc7187a8f931159f045b3e57b93737c",
+      "bytes": 2864
+    },
+    {
+      "path": "results/comparison-with-01/output.json",
+      "sha256": "20296b9109742769be821d1d9284b915f7ef370365e080835e5fc878b3bc8c83",
+      "bytes": 12890
+    },
+    {
+      "path": "results/comparison-with-01/prompt.txt",
+      "sha256": "ddd583e0d56ae1d8da8a5d3d76625aa9b74d9c6bae12d630b07c096cd68634e9",
+      "bytes": 5350
+    },
+    {
+      "path": "results/comparison-with-01/run.json",
+      "sha256": "22be3a07c3c187ed4dae779e382c7c48cf0a4a356cabf513bf8b14a48f0e47e2",
+      "bytes": 1589
+    },
+    {
+      "path": "results/comparison-without-01/output.json",
+      "sha256": "2a3f17b8f98cd475ca531ac67ebbdb0551270245c9e704bdae10636dfb37f66c",
+      "bytes": 14170
+    },
+    {
+      "path": "results/comparison-without-01/prompt.txt",
+      "sha256": "ddd583e0d56ae1d8da8a5d3d76625aa9b74d9c6bae12d630b07c096cd68634e9",
+      "bytes": 5350
+    },
+    {
+      "path": "results/comparison-without-01/run.json",
+      "sha256": "5e1a7c0b1b06289b904245243aebbd63d34ce901195665ebfbe6360c8a63594f",
+      "bytes": 1526
+    },
+    {
+      "path": "results/comparison-without-01/validation.json",
+      "sha256": "c49767b8ce436b713275ca992b4536a676abc60ce21189c32f7f311dc10dd87b",
+      "bytes": 20966
+    },
+    {
+      "path": "results/comparison-without/prompt.txt",
+      "sha256": "ddd583e0d56ae1d8da8a5d3d76625aa9b74d9c6bae12d630b07c096cd68634e9",
+      "bytes": 5350
+    },
+    {
+      "path": "results/comparison-without/run.json",
+      "sha256": "975ada531b141ee9d791cdedd401d6b2cb66363adec0cacd615faae642b59a5c",
+      "bytes": 1255
+    },
+    {
+      "path": "results/fault-injection/injection.json",
+      "sha256": "593e1856628e5309e7a429499c79b256f3fe8fc46023cd1ef262e2c0177043bf",
+      "bytes": 621
+    },
+    {
+      "path": "results/fault-injection/input.json",
+      "sha256": "b33442b7c5f7c4e55036ea127bd0b35028472df57613b081057f559fc26fb6d6",
+      "bytes": 13163
+    },
+    {
+      "path": "results/fault-injection/validation.json",
+      "sha256": "c0519931aec042bd30c869fe14f9075632367faf433486fec170e9ad0c6b9dcb",
+      "bytes": 21388
+    },
+    {
+      "path": "results/fault-loop-repair-2/output.json",
+      "sha256": "aa3b349bb1e35aaeb0f25c274f524579da442740fc4b8757f0175fb616c201d2",
+      "bytes": 13845
+    },
+    {
+      "path": "results/fault-loop-repair-2/prompt.txt",
+      "sha256": "31fcea5e03a6f32b5e302d333a0744763272a95efd06585bcc9ff318a58727a8",
+      "bytes": 19625
+    },
+    {
+      "path": "results/fault-loop-repair-2/run.json",
+      "sha256": "d3ed68f02b01dc5e591bd8a0c060fcd7e6660966b7efee0e77ff2cfc2cb7f06f",
+      "bytes": 1617
+    },
+    {
+      "path": "results/fault-loop/loop.json",
+      "sha256": "f2e50a74cb68ce499989351ff2e86b066a8b269ecc7218b8e3268d9498268bfb",
+      "bytes": 1034
+    },
+    {
+      "path": "results/fault-loop/round-1-validation.json",
+      "sha256": "c0519931aec042bd30c869fe14f9075632367faf433486fec170e9ad0c6b9dcb",
+      "bytes": 21388
+    },
+    {
+      "path": "results/fault-loop/round-2-validation.json",
+      "sha256": "25a8390f0378f9ef44a7ed2e78b7874362ff7f6d4923ea2baba0de98140c2c86",
+      "bytes": 20740
+    },
+    {
+      "path": "results/instruction-snapshots/AGENTS-v1.md",
+      "sha256": "0aa45f8d13a425b4e6d922d64ad76e397782f643ffa3dfa354794c76fd6d603d",
+      "bytes": 8325
+    },
+    {
+      "path": "results/instruction-snapshots/AGENTS-v2.md",
+      "sha256": "5ef79a322947752a80fbe8f486d284f12075deabeaefb179f9e97b6751d1e9df",
+      "bytes": 8690
+    },
+    {
+      "path": "results/instruction-snapshots/AGENTS-v3.md",
+      "sha256": "f06ab61867917dcd282e23c80a9993b56af676ed1572138aaa2998046d0a06a4",
+      "bytes": 10509
+    },
+    {
+      "path": "results/instruction-snapshots/validator-v2.txt",
+      "sha256": "9cfb1ee3f565ced7142924aeee3c49a98cf74f3a469187b371e6736d5bc8c18f",
+      "bytes": 8171
+    },
+    {
+      "path": "results/loop-control-tests.txt",
+      "sha256": "92632cdd8fa783b8b164d7ddf08809d548cb2352ee7c96685ba4b1b11eeaa56d",
+      "bytes": 1162
+    },
+    {
+      "path": "results/manual-review.md",
+      "sha256": "5e1892cc62c9f22d41620e26e3282b1ad2edf9e2b82870865d6aaa0375c8a988",
+      "bytes": 5562
+    },
+    {
+      "path": "results/math-loop/loop.json",
+      "sha256": "b9e7f2879d435774810cebcea4a1214de3150233aa7c1020d5ca8ca41e44fdc9",
+      "bytes": 689
+    },
+    {
+      "path": "results/math-loop/round-1-validation.json",
+      "sha256": "25a8390f0378f9ef44a7ed2e78b7874362ff7f6d4923ea2baba0de98140c2c86",
+      "bytes": 20740
+    },
+    {
+      "path": "results/metrics.json",
+      "sha256": "02d39ff4213d4b3d0f9547815aca83e0136726311fe7bbbebd657e215511e209",
+      "bytes": 1758
+    },
+    {
+      "path": "results/official-korean-2022-01/output.json",
+      "sha256": "9f5251ae7635141a5d262f881039309b43e485ac88488ce54787e7ebbbb21313",
+      "bytes": 12546
+    },
+    {
+      "path": "results/official-korean-2022-01/prompt.txt",
+      "sha256": "eb76e777779a08c70aab08952a6c7d70708ffb93189cd2734d6b8e3dc2a3753a",
+      "bytes": 9410
+    },
+    {
+      "path": "results/official-korean-2022-01/run.json",
+      "sha256": "bd75633852e1a3eb8a7c86e8804d3a2cd2158b62e98eac34840b39c07deae453",
+      "bytes": 1609
+    },
+    {
+      "path": "results/official-korean-2022-loop/loop.json",
+      "sha256": "beec463dae8a67c61781882699b342376e2fc16f7ff73f1b985e05e2cfb961cc",
+      "bytes": 2108
+    },
+    {
+      "path": "results/official-korean-2022-loop/preservation.json",
+      "sha256": "9dfbea4cd053e642df06f23a9e2f04c769986d4a0f16a340891c598e9348b7d1",
+      "bytes": 10214
+    },
+    {
+      "path": "results/official-korean-2022-loop/round-1-feedback.json",
+      "sha256": "436bdc12db381d45275a89aa0e9b537ff12a63da232263d187124fb9a3c9a21a",
+      "bytes": 6280
+    },
+    {
+      "path": "results/official-korean-2022-loop/round-1-semantic-review.json",
+      "sha256": "b094ec016e188d04f470bf0acb5c00e8e3a308b63f9a9128d28d9e19edb0c62f",
+      "bytes": 2497
+    },
+    {
+      "path": "results/official-korean-2022-loop/round-1-validation.json",
+      "sha256": "b121ee2409a096d67af8ad6949013d337e50a1e8153ec584ec1a877864351914",
+      "bytes": 27321
+    },
+    {
+      "path": "results/official-korean-2022-loop/round-2-semantic-review.json",
+      "sha256": "b0e5c150ce5729d1325e9354f8e9876a09b7797bde76248207343ea54e6d0772",
+      "bytes": 5398
+    },
+    {
+      "path": "results/official-korean-2022-loop/round-2-validation.json",
+      "sha256": "c7da533f27661eae579db9b7733aea696cecf86a24baf4e451b60c5e99da3562",
+      "bytes": 22110
+    },
+    {
+      "path": "results/official-korean-2022-loop/submission.json",
+      "sha256": "da2de44dc7816e6ecf41a14b2f13de5700dc111ad8429930242c96b331c28b56",
+      "bytes": 17330
+    },
+    {
+      "path": "results/official-korean-2022-repair-2/attempt.json",
+      "sha256": "5c4e358d9c743f4c6a06faf488ba15a20019da5a8a2245a04176b8348c56498b",
+      "bytes": 566
+    },
+    {
+      "path": "results/official-korean-2022-repair-2/prompt.txt",
+      "sha256": "3fdca32d24819ba5241f6b982425768ae9724683e270b59995e5a0ef3a93470c",
+      "bytes": 28716
+    },
+    {
+      "path": "results/official-korean-2022-repair-2b/output.json",
+      "sha256": "0adfca5c6e0dab6e9227be41620f19e62d723f25ee4b8fcfad877103753b6138",
+      "bytes": 13030
+    },
+    {
+      "path": "results/official-korean-2022-repair-2b/prompt.txt",
+      "sha256": "3fdca32d24819ba5241f6b982425768ae9724683e270b59995e5a0ef3a93470c",
+      "bytes": 28716
+    },
+    {
+      "path": "results/official-korean-2022-repair-2b/run.json",
+      "sha256": "6fb9cc366aa748eb37f80cc4ffb4449e57c676131d681e0cd031be607b30f573",
+      "bytes": 1658
+    },
+    {
+      "path": "results/submission-audit.json",
+      "sha256": "f265653e499fd8075fe6bad28408dd45a02a0c520daa9cd883655a74d249a1d7",
+      "bytes": 15487
+    },
+    {
+      "path": "results/suite-01/output.json",
+      "sha256": "c1c56239b75c1a105471446e98b25ad941ba166ba53fa7356724380370e761aa",
+      "bytes": 16913
+    },
+    {
+      "path": "results/suite-01/prompt.txt",
+      "sha256": "6f3b67d6e8f4d5ae6480ff59011c1bd1b13e8c6d79a9cbea1b60e45942a30d27",
+      "bytes": 17134
+    },
+    {
+      "path": "results/suite-01/run.json",
+      "sha256": "4bff63ba892a065ebcd57aac3033d8de5b6bdc4d94ecc30b8badd95cf3d74ead",
+      "bytes": 2094
+    },
+    {
+      "path": "results/suite-loop-final-repair-2/output.json",
+      "sha256": "6608b55a8c7121511fae74feb4ac9e3e8f32b430f22d75cbc5edfd1ac7c13815",
+      "bytes": 18357
+    },
+    {
+      "path": "results/suite-loop-final-repair-2/prompt.txt",
+      "sha256": "6b1fdd77e8b2ef1d265bbaf8fd3cb57ee01283ce73f0fe0060b01d7de0887f26",
+      "bytes": 35004
+    },
+    {
+      "path": "results/suite-loop-final-repair-2/run.json",
+      "sha256": "a4cff3667319d6aaa537c7c9ffb8378104862ee913182702eb3323744167523c",
+      "bytes": 2141
+    },
+    {
+      "path": "results/suite-loop-final/loop.json",
+      "sha256": "55ece18fe140104217acd7ab6242f1c6d70824ecfa0280fabba841607c577998",
+      "bytes": 1046
+    },
+    {
+      "path": "results/suite-loop-final/round-1-validation.json",
+      "sha256": "4632efb21f0610fa49c27e785b2ad7f08a5dee25ae8343f13c166a9e2bc47c92",
+      "bytes": 33918
+    },
+    {
+      "path": "results/suite-loop-final/round-2-validation.json",
+      "sha256": "f67cfb635805848516ebada21be350d8c1fb2e44fdc8f584588fff8e5213e5b2",
+      "bytes": 31494
+    },
+    {
+      "path": "results/suite-loop-repair-2/prompt.txt",
+      "sha256": "6b1fdd77e8b2ef1d265bbaf8fd3cb57ee01283ce73f0fe0060b01d7de0887f26",
+      "bytes": 35004
+    },
+    {
+      "path": "results/suite-loop-repair-2/run.json",
+      "sha256": "0800ec897a1431c5add33acb654354f9a120c6fbe9cded948fa58657112f3650",
+      "bytes": 1860
+    },
+    {
+      "path": "results/suite-loop/loop.json",
+      "sha256": "d9fa6f05ade32c6ec794b9d06469950b45339cce7c2ec51ceb7315c77066b5f6",
+      "bytes": 726
+    },
+    {
+      "path": "results/suite-loop/round-1-validation.json",
+      "sha256": "4632efb21f0610fa49c27e785b2ad7f08a5dee25ae8343f13c166a9e2bc47c92",
+      "bytes": 33918
+    },
+    {
+      "path": "results/uniqueness-loop-repair-2/output.json",
+      "sha256": "3414773961520e0ee25fb491e560e3d1cfa3f73e688c2fd1201da55c9dc56134",
+      "bytes": 23811
+    },
+    {
+      "path": "results/uniqueness-loop-repair-2/prompt.txt",
+      "sha256": "03b6a8ddffdb76d05938109be890be0d33352c822537fbae82252ddd82a944df",
+      "bytes": 55775
+    },
+    {
+      "path": "results/uniqueness-loop-repair-2/run.json",
+      "sha256": "5ad7486123a26c51fb1c30641a371035c408ca20e84e794b19ff8420089feb28",
+      "bytes": 2250
+    },
+    {
+      "path": "results/uniqueness-loop/loop.json",
+      "sha256": "97cc6461be45dc94e55ebb2c6c33d750fd91ccac32e72e18adb97399898acd94",
+      "bytes": 1044
+    },
+    {
+      "path": "results/uniqueness-loop/round-1-validation.json",
+      "sha256": "3063733dfcf25e54210cf89c1cb02ffcb1a91a3128b8ddac756ed86673d018b7",
+      "bytes": 54692
+    },
+    {
+      "path": "results/uniqueness-loop/round-2-validation.json",
+      "sha256": "752c831ad4ffa8774714dc59f77bd82aeae401d84ca45f56e05f6ece720c1c8e",
+      "bytes": 51637
+    },
+    {
+      "path": "results/uniqueness/before.json",
+      "sha256": "f84949a381e63203942903ce84f475ad2a59071532f3f976d1b7c55e2e0b9932",
+      "bytes": 1427
+    },
+    {
+      "path": "results/uniqueness/input.json",
+      "sha256": "bfd4c0434e2b8fd91aa8b7d6b45e7aedea1771adb189c79ca136d5c52f74a979",
+      "bytes": 32350
+    },
+    {
+      "path": "results/uniqueness/summary.json",
+      "sha256": "57896260eae99d1c801aa5c92fc8fa4a6b771149a377c06f152b94773655a22e",
+      "bytes": 2344
+    },
+    {
+      "path": "results/uniqueness/unit-tests.txt",
+      "sha256": "9e898cec15ce4aef7a1e13a75069d4f7ab21090b947d7c7427942e9962987bc7",
+      "bytes": 1748
+    },
+    {
+      "path": "results/uniqueness/with-recheck.json",
+      "sha256": "3bce7c53a3e983fea182e765e3a55db1c96e28d0ef649621d7c4af5ee97e0334",
+      "bytes": 23537
+    },
+    {
+      "path": "results/uniqueness/without-recheck.json",
+      "sha256": "e554d1bf3813f73bcefabff33d75d0eaa267a59610807cb99e4ac8cd90aaabf3",
+      "bytes": 26634
+    },
+    {
+      "path": "results/v4-feedback-01/execution.json",
+      "sha256": "31fbff91f14ff9e7b8e7e4efb2bc388515fce754770fbf8ac6f78d3a652042c9",
+      "bytes": 3196
+    },
+    {
+      "path": "results/v4-feedback-01/preflight.md",
+      "sha256": "d1e3168ae5f0ac8bd9c200333cda523b6bfde2f5c0e63fc2898fc499418073ee",
+      "bytes": 2474
+    },
+    {
+      "path": "results/v4-feedback-01/round-1-automatic.json",
+      "sha256": "ef4aa86f512780b8eeb01edd6460d129577d8cc697b575aa35e468be57e850de",
+      "bytes": 40507
+    },
+    {
+      "path": "results/v4-feedback-01/round-1-review.json",
+      "sha256": "17ba2a2abcb3efcda1d7b5870a8ed341f034a16a4977d0a42cf501f3e6969b51",
+      "bytes": 5922
+    },
+    {
+      "path": "results/v4-feedback-01/submission-audit.json",
+      "sha256": null,
+      "note": "자체 해시는 생략"
+    },
+    {
+      "path": "results/v4-feedback-01/unit-tests.txt",
+      "sha256": "e45ce58d34305f96118a1310c036d32550039b6b1995bf1e37e60b4767e0b2c9",
+      "bytes": 1725
+    },
+    {
+      "path": "results/v4-feedback-01/validator-limitations.json",
+      "sha256": "36cd109f5573c27adec4479028d1720f3baa3eb6916d08598dd4a7eb9c6dc472",
+      "bytes": 965
+    },
+    {
+      "path": "scripts/audit_submission.py",
+      "sha256": "5befe1859bee2a37d35c4818d21427d5bb64b253303b60c5c648cbcd0bde586d",
+      "bytes": 7000
+    },
+    {
+      "path": "scripts/build_reports.py",
+      "sha256": "f073bc3bb9b3bc69e4735bc6ff6ca6990b76cce26f70d0c5c6fb993ea14d569f",
+      "bytes": 6776
+    },
+    {
+      "path": "scripts/check_feedback_limits.py",
+      "sha256": "0eb2c27a8068e1c6e73b82bf7e6163e505d8f13d0a18342948e6fc1d11616d43",
+      "bytes": 4257
+    },
+    {
+      "path": "scripts/check_official_2022.py",
+      "sha256": "cd62cb11c338d336d1263ab81527ca9c8744789826829adc3c3015dc6ea6d94a",
+      "bytes": 3199
+    },
+    {
+      "path": "scripts/create_fixtures.py",
+      "sha256": "88a248a9943839975f8874ee6479722a83e11d151dd624e5bb6f8d49f088380b",
+      "bytes": 10600
+    },
+    {
+      "path": "scripts/inject_faults.py",
+      "sha256": "8365963d0a07e8c1d15e0d487aea9e421d56a6299531af4d2820fce96c554e87",
+      "bytes": 1768
+    },
+    {
+      "path": "scripts/prepare_uniqueness.py",
+      "sha256": "bd8b901b73f79d0f2cac76bd62ac497ac9c87b86be1e46864d07bad0065bf0b9",
+      "bytes": 1337
+    },
+    {
+      "path": "scripts/report_uniqueness.py",
+      "sha256": "3a91b6282dd93157a14a06076179daf01cd25fc71dc843ee52f549e7a2e6f196",
+      "bytes": 4776
+    },
+    {
+      "path": "scripts/run_codex.py",
+      "sha256": "bdadeec87bcd0c44a86abe8dc815730854a77045fe5e5ecaa81c75c09d362235",
+      "bytes": 6785
+    },
+    {
+      "path": "scripts/run_loop.py",
+      "sha256": "c1cee4bef6812b55b2dee9c56c88042332cdcb90cd86974e85d1487975669f78",
+      "bytes": 2891
+    },
+    {
+      "path": "scripts/validate.py",
+      "sha256": "b1467e005e48ad83a41abb653b588465405f03c448a0f867227e5ab10680cdf9",
+      "bytes": 9816
+    },
+    {
+      "path": "tests/expected.json",
+      "sha256": "e0b418a1ba4eace81bd86aa00e6752ebb2c47719eef66a82be5c67598788b59b",
+      "bytes": 3684
+    },
+    {
+      "path": "tests/official_korean_2022.expected.json",
+      "sha256": "cf26f23ab75c669d55f5ff5f4b4d63efef9cd4026ac7b6fc845a2d9ad83a5f40",
+      "bytes": 1199
+    },
+    {
+      "path": "tests/output.schema.json",
+      "sha256": "981afb4ff6a91a6e2acdd6730ab9984ace9ab8ad8a6728c676ad1c68ebc34818",
+      "bytes": 6152
+    },
+    {
+      "path": "tests/test_loop_control.py",
+      "sha256": "4265f66fef86823c2d261ecaa89e42898b1156e2623bcc41a465ef69aff436a8",
+      "bytes": 2656
+    },
+    {
+      "path": "tests/test_uniqueness.py",
+      "sha256": "ef827c51e774853a9608e9cc93661115d135096e5a1ebb7930f9ca44d75f59df",
+      "bytes": 1378
+    }
+  ]
+}

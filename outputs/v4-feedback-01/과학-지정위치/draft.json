@@ -1,0 +1,254 @@
+{
+  "instruction_sources": [
+    "AGENTS.md"
+  ],
+  "plan": [
+    "입력 점검(기준 확인·문항 대응)",
+    "확인 질문 묶음 기록",
+    "학생 근거 정리",
+    "판정·문장 생성",
+    "검증 Loop",
+    "교사 검토용 출력"
+  ],
+  "cases": [
+    {
+      "case_id": "science_levels",
+      "item_mapping": [
+        {
+          "item_id": "P1",
+          "selected": true,
+          "element_id": "S1",
+          "reason": "남은 물 양 표를 해석해 증발량의 차이를 설명하는 문항으로 자료 해석을 측정함."
+        },
+        {
+          "item_id": "P2",
+          "selected": true,
+          "element_id": "S2",
+          "reason": "실험 설명을 뒷받침하는 표의 값을 찾는 문항으로 근거 설명을 측정함."
+        },
+        {
+          "item_id": "PX",
+          "selected": false,
+          "element_id": null,
+          "reason": "태양계 지식을 묻는 문항으로 증발량 해석·근거 설명과 관련이 없어 제외함."
+        }
+      ],
+      "students": [
+        {
+          "student_id": "DEMO-B01",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": "도달",
+              "status": "판정 가능",
+              "sentence": "제시된 자료에서 증발량의 차이를 해석함.",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B01/S1",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": "도달",
+                  "detail": "교사가 제공한 도달을 S1의 동일 수준 기술에 연결함."
+                }
+              ]
+            },
+            {
+              "element_id": "S2",
+              "level": "도달",
+              "status": "판정 가능",
+              "sentence": "제시된 자료를 근거로 증발 실험 결과를 설명함.",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B01/S2",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": "도달",
+                  "detail": "교사가 제공한 도달을 S2의 동일 수준 기술에 연결함."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "자료에 나타난 증발량 차이를 해석하고, 그 자료에 근거해 실험 결과를 설명함.",
+          "questions": [
+            "평가 전체 질문 1 미응답. 종합 규칙과 필수 요소 필요."
+          ]
+        },
+        {
+          "student_id": "DEMO-B02",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": "발달 중",
+              "status": "판정 가능",
+              "sentence": "제시된 자료의 일부 수치를 읽으나 증발량의 차이 해석은 부분적임.",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B02/S1",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": "발달 중",
+                  "detail": "교사가 제공한 발달 중을 S1의 동일 수준 기술에 연결함."
+                }
+              ]
+            },
+            {
+              "element_id": "S2",
+              "level": "지원 필요",
+              "status": "판정 가능",
+              "sentence": "자료를 근거로 증발 실험 결과를 설명하는 데 도움이 필요함.",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B02/S2",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": "지원 필요",
+                  "detail": "교사가 제공한 지원 필요을 S2의 동일 수준 기술에 연결함."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "제시된 자료에서 일부 수치를 읽고 증발량 차이를 부분적으로 해석함. 실험 결과를 자료에 근거해 설명하는 데 도움이 필요함.",
+          "questions": [
+            "평가 전체 질문 1 미응답. 종합 규칙과 필수 요소 필요."
+          ]
+        },
+        {
+          "student_id": "DEMO-B03",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": "도달",
+              "status": "판정 가능",
+              "sentence": "제시된 자료에서 증발량의 차이를 해석함.",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B03/S1",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": "도달",
+                  "detail": "교사가 제공한 도달을 S1의 동일 수준 기술에 연결함."
+                }
+              ]
+            },
+            {
+              "element_id": "S2",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B03/S2",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "S2 수준이 null이며 수행 근거 부족."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "제시된 자료를 읽어 증발량에 어떤 차이가 있는지 해석함.",
+          "questions": [
+            "평가 전체 질문 1 미응답. 종합 규칙과 필수 요소 필요.",
+            "상한 초과로 미질문. S2 미평가·누락 구분 및 확정 수준 필요."
+          ]
+        },
+        {
+          "student_id": "DEMO-B04",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B04/S1",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": "최우수",
+                  "detail": "기록 수준 ‘최우수’는 계획서의 S1 수준 목록에 없음."
+                }
+              ]
+            },
+            {
+              "element_id": "S2",
+              "level": "발달 중",
+              "status": "판정 가능",
+              "sentence": "증발 실험 결과의 근거를 부분적으로 설명함.",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B04/S2",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": "발달 중",
+                  "detail": "교사가 제공한 발달 중을 S2의 동일 수준 기술에 연결함."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "자료를 토대로 증발 실험 결과의 근거를 일부 설명할 수 있음.",
+          "questions": [
+            "평가 전체 질문 1 미응답. 종합 규칙과 필수 요소 필요.",
+            "상한 초과로 미질문. S1의 확인된 평가 수준 필요."
+          ]
+        },
+        {
+          "student_id": "DEMO-B05",
+          "elements": [
+            {
+              "element_id": "S1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B05/S1",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "S1 수준이 null이며 수행 근거 부족."
+                }
+              ]
+            },
+            {
+              "element_id": "S2",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "science_levels.json#DEMO-B05/S2",
+                  "item_id": null,
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "S2 수준이 null이며 수행 근거 부족."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "",
+          "questions": [
+            "평가 전체 질문 1 미응답. 종합 규칙과 필수 요소 필요.",
+            "상한 초과로 미질문. S1·S2별 미평가·누락 구분 및 확정 수준 필요."
+          ]
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "rounds": 1,
+    "errors": [],
+    "corrections": [],
+    "summary": "Codex의 초안 자체 점검 1회. 실행 회차의 자동 검사와 학생별 의미 대조는 회차 기록에 남김."
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "instruction_sources": [
+    "AGENTS.md"
+  ],
+  "plan": [
+    "입력 점검(기준 확인·문항 대응)",
+    "확인 질문 묶음 기록",
+    "학생 근거 정리",
+    "판정·문장 생성",
+    "검증 Loop",
+    "교사 검토용 출력"
+  ],
+  "cases": [
+    {
+      "case_id": "math_scores",
+      "item_mapping": [
+        {
+          "item_id": "Q1",
+          "selected": true,
+          "element_id": "E1",
+          "reason": "같은 크기의 전체에서 제시된 분수의 크기를 비교하는 문항으로 비교 요소를 측정함(4점)."
+        },
+        {
+          "item_id": "Q2",
+          "selected": true,
+          "element_id": "E2",
+          "reason": "분수의 크기를 비교한 이유를 그림이나 말로 설명하는 문항으로 이유 설명 요소를 측정함(4점)."
+        },
+        {
+          "item_id": "QX",
+          "selected": false,
+          "element_id": null,
+          "reason": "정수 덧셈 계산으로 분수 비교·이유 설명을 측정하지 않으므로 합산에서 제외함."
+        }
+      ],
+      "students": [
+        {
+          "student_id": "DEMO-A01",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "제시된 분수의 크기를 정확하게 비교함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A01/Q1",
+                  "item_id": "Q1",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "4점 만점에 4점으로 요소 환산 충분 구간(4점)에 해당함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "동일한 전체를 기준으로 분수 크기의 비교 이유를 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A01/Q2",
+                  "item_id": "Q2",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "4점 만점에 4점으로 요소 환산 충분 구간(4점)에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": "충분",
+          "status": "판정 가능",
+          "sentence": "같은 크기의 전체를 기준으로 분수의 대소 관계를 정확히 판단하고, 그 판단의 이유를 설명함.",
+          "questions": []
+        },
+        {
+          "student_id": "DEMO-A02",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "제시된 분수의 크기를 일부 비교함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A02/Q1",
+                  "item_id": "Q1",
+                  "score": 3,
+                  "provided_level": null,
+                  "detail": "3/4점으로 부분 구간(2~3점)에 해당함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "분수 크기의 비교 이유를 부분적으로 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A02/Q2",
+                  "item_id": "Q2",
+                  "score": 2,
+                  "provided_level": null,
+                  "detail": "2/4점으로 부분 구간(2~3점)에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": "부분",
+          "status": "판정 가능",
+          "sentence": "분수의 크기는 일부 비교할 수 있으며, 크기를 그렇게 비교한 까닭도 부분적으로 설명함.",
+          "questions": []
+        },
+        {
+          "student_id": "DEMO-A03",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": "기초",
+              "status": "판정 가능",
+              "sentence": "제시된 분수의 크기 비교에 도움이 필요함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A03/Q1",
+                  "item_id": "Q1",
+                  "score": 1,
+                  "provided_level": null,
+                  "detail": "1/4점으로 기초 구간(0~1점)에 해당함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "기초",
+              "status": "판정 가능",
+              "sentence": "분수 크기의 비교 이유를 설명하는 데 도움이 필요함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A03/Q2",
+                  "item_id": "Q2",
+                  "score": 0,
+                  "provided_level": null,
+                  "detail": "기록된 0/4점으로 기초 구간(0~1점)에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": "기초",
+          "status": "판정 가능",
+          "sentence": "분수의 대소를 비교하는 데 지원이 필요하며, 비교 이유를 설명하는 데에도 도움이 필요함.",
+          "questions": []
+        },
+        {
+          "student_id": "DEMO-A04",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A04/Q1",
+                  "item_id": "Q1",
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "Q1 점수가 null이고 응답 상태도 확인되지 않아 E1 보류."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "분수 크기의 비교 이유를 부분적으로 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A04/Q2",
+                  "item_id": "Q2",
+                  "score": 3,
+                  "provided_level": null,
+                  "detail": "3/4점으로 부분 구간(2~3점)에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "분수 크기를 비교한 이유를 일부 설명할 수 있음.",
+          "questions": [
+            "질문 3 미응답. Q1의 미평가·무응답·자료 누락 여부와 확정 점수 필요."
+          ]
+        },
+        {
+          "student_id": "DEMO-A05",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A05/Q1",
+                  "item_id": "Q1",
+                  "score": 5,
+                  "provided_level": null,
+                  "detail": "Q1 원기록 5점이 배점 4점을 초과함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "부분",
+              "status": "판정 가능",
+              "sentence": "분수 크기의 비교 이유를 부분적으로 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A05/Q2",
+                  "item_id": "Q2",
+                  "score": 2,
+                  "provided_level": null,
+                  "detail": "2/4점으로 부분 구간(2~3점)에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "분수의 크기 비교에 대한 이유 설명이 부분적으로 이루어짐.",
+          "questions": [
+            "질문 4 미응답. Q1의 확정 점수와 배점 확인 필요."
+          ]
+        },
+        {
+          "student_id": "DEMO-A06",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "제시된 분수의 크기를 정확하게 비교함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A06/Q1",
+                  "item_id": "Q1",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "4점 만점에 4점으로 요소 환산 충분 구간(4점)에 해당함."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": "충분",
+              "status": "판정 가능",
+              "sentence": "동일한 전체를 기준으로 분수 크기의 비교 이유를 설명함.",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A06/Q2",
+                  "item_id": "Q2",
+                  "score": 4,
+                  "provided_level": null,
+                  "detail": "4점 만점에 4점으로 요소 환산 충분 구간(4점)에 해당함."
+                }
+              ]
+            }
+          ],
+          "overall_level": "충분",
+          "status": "판정 가능",
+          "sentence": "같은 전체를 바탕으로 크기를 비교한 까닭을 설명하며, 제시된 분수의 크기도 정확하게 비교할 수 있음.",
+          "questions": []
+        },
+        {
+          "student_id": "DEMO-A07",
+          "elements": [
+            {
+              "element_id": "E1",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A07/Q1",
+                  "item_id": "Q1",
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "Q1 점수가 null이며 E1 근거 부족."
+                }
+              ]
+            },
+            {
+              "element_id": "E2",
+              "level": null,
+              "status": "판정 보류",
+              "sentence": "",
+              "evidence": [
+                {
+                  "source": "math_scores.json#DEMO-A07/Q2",
+                  "item_id": "Q2",
+                  "score": null,
+                  "provided_level": null,
+                  "detail": "Q2 점수가 null이며 E2 근거 부족."
+                }
+              ]
+            }
+          ],
+          "overall_level": null,
+          "status": "판정 보류",
+          "sentence": "",
+          "questions": [
+            "질문 5 미응답. Q1·Q2별 응답·평가 상태와 확정 점수 필요."
+          ]
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "rounds": 1,
+    "errors": [],
+    "corrections": [],
+    "summary": "Codex의 초안 자체 점검 1회. 실행 회차의 자동 검사와 학생별 의미 대조는 회차 기록에 남김."
+  }
+}
