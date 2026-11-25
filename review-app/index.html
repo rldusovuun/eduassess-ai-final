@@ -5,6 +5,10 @@
 <div class="workspace"><aside><h2>학생 목록</h2><div id="students"></div></aside><article><div id="detail"></div><p id="notice" role="status"></p></article></div></main>
 <main id="review-view" hidden><div class="intro"><div><p class="eyebrow">교사 검토</p><h1 id="unit"></h1><p id="review-standard"></p></div><button id="save-review">수정본 저장</button></div>
 <details><summary>수준 제안 기준</summary><p id="rule"></p></details>
-<div class="workspace section"><aside><h2 id="roster-title"></h2><div id="roster"></div></aside><article><h2 id="student-id"></h2><h3>AI 제안</h3><div class="comment"><b id="proposal"></b><p id="basis"></p><p id="original-sentence"></p></div><details><summary>문항별 정오와 출처</summary><p id="source"></p><ul id="evidence"></ul></details>
+<div class="workspace section"><aside><h2 id="roster-title"></h2><div id="roster"></div></aside><article><h2 id="student-id"></h2>
+<h3>AI 제안 수준과 판정 사유</h3><b id="proposal"></b><p id="basis"></p>
+<section class="comment section"><h3>AI 평가 문장</h3><p id="original-sentence"></p>
+<section id="sentence-support" hidden><h4>이 문장의 근거</h4><ul id="sentence-items"></ul></section></section>
+<details><summary>전체 문항별 정오와 출처</summary><p id="source"></p><ul id="evidence"></ul></details>
 <h3 class="section">교사 수정</h3><label class="field">평가 결과<select id="teacher-level"><option>상</option><option>중</option><option>하</option><option>판정보류</option></select></label><label class="field">판정 사유<textarea id="teacher-reason"></textarea></label><label class="field">평가 문장<textarea id="teacher-sentence"></textarea></label></article></div></main>
 <footer>EduAssess AI &nbsp; · &nbsp; 최종 판단은 교사가 수행합니다.</footer><script defer src="review.js"></script></body></html>
