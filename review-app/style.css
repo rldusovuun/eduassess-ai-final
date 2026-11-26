@@ -20,3 +20,27 @@
   .student{flex-direction:column;align-items:flex-start;gap:2px;padding:8px 5px}
   .student-title{flex-wrap:wrap;gap:4px}
 }
+#review-view .student-title{margin-bottom:16px}
+#student-score{font-variant-numeric:tabular-nums;color:#375548}
+#review-view>h1{font-size:clamp(24px,3vw,34px);margin:24px 0 16px}
+#file-message:not(:empty){max-width:1116px;margin:8px auto;padding:0 12px}
+#file-message:empty{display:none}
+.grade-sheet{width:100%;border-collapse:collapse;table-layout:fixed;background:white}
+.grade-sheet th,.grade-sheet td{border:1px solid #cddad2;padding:9px 12px;text-align:left;overflow-wrap:anywhere}
+.grade-sheet th{position:sticky;top:0;background:#e3ede6;color:#234c39}
+.grade-sheet th:nth-child(1){width:13%}
+.grade-sheet th:nth-child(2){width:16%}
+.grade-sheet th:nth-child(3){width:12%}
+.grade-sheet tbody tr{cursor:pointer}
+.grade-sheet tbody tr:hover,.grade-sheet tbody tr:focus-within{background:#f1f7f2}
+.grade-sheet button{color:#215b43;background:none;border:0;padding:2px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.detail-actions{display:flex;justify-content:space-between;gap:12px}
+#back-sheet{background:white;border:1px solid #9db4a4;border-radius:6px;padding:8px 14px;color:#20553e}
+@media(max-width:600px){
+  .grade-sheet{font-size:14px}
+  .grade-sheet th,.grade-sheet td{padding:7px 4px}
+  .grade-sheet th:nth-child(1){width:16%}
+  .grade-sheet th:nth-child(2){width:18%}
+  .grade-sheet th:nth-child(3){width:20%}
+  .grade-sheet .tag{font-size:12px;padding:2px 3px;white-space:normal}
+}

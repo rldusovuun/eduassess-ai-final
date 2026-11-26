@@ -1,14 +1,16 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EduAssess AI · 평가 검토실</title><link rel="stylesheet" href="style.css"><script defer src="grades.js"></script><script defer src="sample.js"></script><script defer src="app.js"></script></head><body>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EduAssess AI · 평가 검토실</title><link rel="stylesheet" href="style.css"><script defer src="grades.js"></script><script defer src="triangle-demo.js"></script><script defer src="sample.js"></script><script defer src="app.js"></script></head><body>
 <header><b class="brand"><i>e</i> EduAssess <small>AI</small></b><span>교사 평가 검토실</span></header>
-<section class="filebar" aria-label="평가 자료"><label>교사 검토 자료 열기 <input id="review-file" type="file" accept=".json,application/json"></label><span>학생별 제안이 담긴 draft.json 또는 교사 수정본 선택</span><p id="file-message" role="status"></p></section>
+<details class="filebar"><summary>평가 자료 열기</summary><label>교사 검토 자료 <input id="review-file" type="file" accept=".json,application/json"></label></details><p id="file-message" role="status"></p>
 <main id="sample-view"><div class="intro"><div><p class="eyebrow">3학년 수학 &nbsp; / &nbsp; 가상 평가</p><h1>분수의 크기 비교</h1><p id="standard"></p></div><div class="summary">검토 대상 <strong>7</strong> <span>명</span> <br>판정 보류 <strong id="held"></strong> <span>명</span></div></div>
 <div class="workspace"><aside><h2>학생 목록</h2><div id="students"></div></aside><article><div id="detail"></div><p id="notice" role="status"></p></article></div></main>
-<main id="review-view" hidden><div class="intro"><div><p class="eyebrow">교사 검토</p><h1 id="unit"></h1><p id="review-standard"></p></div><button id="save-review">수정본 저장</button></div>
+<main id="review-view" hidden><h1 id="unit"></h1>
+<section id="sheet"><table class="grade-sheet" aria-label="학생별 평가"><thead><tr><th scope="col">학생 이름</th><th scope="col">총점</th><th scope="col">평가 결과</th><th scope="col">평가 문장</th></tr></thead><tbody id="sheet-rows"></tbody></table></section>
+<section id="student-detail" hidden><div class="detail-actions"><button id="back-sheet">← 학생 목록</button><button id="save-review">수정본 저장</button></div><p id="review-standard"></p>
 <details><summary>수준 제안 기준</summary><p id="rule"></p></details>
-<div class="workspace section"><aside><h2 id="roster-title"></h2><div id="roster"></div></aside><article><h2 id="student-id"></h2>
+<article class="section"><div class="student-title"><h2 id="student-id" tabindex="-1"></h2><span id="student-score"></span></div>
 <h3>AI 제안 수준과 판정 사유</h3><b id="proposal"></b><p id="basis"></p>
 <section class="comment section"><h3>AI 평가 문장</h3><p id="original-sentence"></p>
 <section id="sentence-support" hidden><h4>이 문장의 근거</h4><ul id="sentence-items"></ul></section></section>
 <details><summary>전체 문항별 정오와 출처</summary><p id="source"></p><ul id="evidence"></ul></details>
-<h3 class="section">교사 수정</h3><label class="field">평가 결과<select id="teacher-level"><option>상</option><option>중</option><option>하</option><option>판정보류</option></select></label><label class="field">판정 사유<textarea id="teacher-reason"></textarea></label><label class="field">평가 문장<textarea id="teacher-sentence"></textarea></label></article></div></main>
+<h3 class="section">교사 수정</h3><label class="field">평가 결과<select id="teacher-level"><option>상</option><option>중</option><option>하</option><option>판정보류</option></select></label><label class="field">판정 사유<textarea id="teacher-reason"></textarea></label><label class="field">평가 문장<textarea id="teacher-sentence"></textarea></label></article></section></main>
 <footer>EduAssess AI &nbsp; · &nbsp; 최종 판단은 교사가 수행합니다.</footer><script defer src="review.js"></script></body></html>
