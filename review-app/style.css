@@ -26,6 +26,8 @@
 #file-message:not(:empty){max-width:1116px;margin:8px auto;padding:0 12px}
 #file-message:empty{display:none}
 .grade-sheet{width:100%;border-collapse:collapse;table-layout:fixed;background:white}
+.export-actions{display:flex;justify-content:flex-end;margin-bottom:10px}
+#export-class{background:#20553e;color:white;border:0;border-radius:6px;padding:9px 15px}
 .grade-sheet th,.grade-sheet td{border:1px solid #cddad2;padding:9px 12px;text-align:left;overflow-wrap:anywhere}
 .grade-sheet th{position:sticky;top:0;background:#e3ede6;color:#234c39}
 .grade-sheet th:nth-child(1){width:13%}

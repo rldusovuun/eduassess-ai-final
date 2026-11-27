@@ -140,6 +140,26 @@
     setTimeout(()=>URL.revokeObjectURL(url),2000); dirty=false;
     get("file-message").textContent="수정본 다운로드를 요청했습니다. 저장한 JSON을 다시 열어 계속 검토할 수 있습니다.";
   };
+  get("export-class").onclick = async event => {
+    const button = event.currentTarget;
+    if (!confirm(`전체 ${data.students.length}명의 현재 평가 결과와 문장을 확인하셨나요? 확인을 누르면 학급 전체를 엑셀 한 파일로 저장합니다. 판정보류와 빈 문장도 그대로 포함됩니다.`)) return;
+    button.disabled = true;
+    try {
+      const rows = data.students.map(s => [studentName(s), scoreText(s), s.teacher.level, s.teacher.sentence]);
+      const unit = (data.unit || "학급").replace(/[<>:"/\\|?*]/g, "-");
+      const blob = await classWorkbook([["학생 이름", "총점", "평가 결과", "평가 문장"], ...rows]);
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = unit + "-전체학생-" + Date.now() + ".xlsx";
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 2000);
+      get("file-message").textContent = `${rows.length}명의 평가가 담긴 엑셀 파일 다운로드를 요청했습니다.`;
+    } catch {
+      get("file-message").textContent = "엑셀 파일을 만들지 못했습니다. 다시 시도해 주세요.";
+    } finally {
+      button.disabled = false;
+    }
+  };
   const mode = new URLSearchParams(location.search).get("demo");
   if (mode !== "fractions") openReview(makeTriangleDemo());
   if (location.protocol === "file:" && mode === "local") {

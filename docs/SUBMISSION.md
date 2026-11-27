@@ -1,27 +1,38 @@
-# 최종 과제 로컬 제출 후보
+# 기말 과제 공개 후보 · 2026-11-26
 
-검토일 2026-11-19 · `128개 파일` · AGENTS.md v4 · 이번 후보 GitHub 푸시 미실행
+## 교수님이 확인할 자료
 
-이전 공개 기준은 커밋 `121b9fb`의 110개 파일입니다. 이번 후보에는 두 피드백을 반영한 지침, v4 가상 실행, 이전 지침으로 얻은 시험 기록을 포함합니다. [최종 검토](FINAL-REVIEW.md) · [데모](../DEMO.md) · [새 제출 감사](../results/v4-feedback-01/submission-audit.json)
+| 자료 | 확인할 내용 |
+|---|---|
+| [4학년 수학 삼각형 웹앱](../review-app/index.html) | 공개용 가상 학생 27명의 학급 평가표, 개별 근거, 교사 수정, 학급 전체 엑셀 내려받기 |
+| [README](../README.md) · [시연 순서](../DEMO.md) | 로컬 실행 방법과 가상 사례 확인 절차 |
+| [개선 체크리스트](../CHECKLIST.md) | 화면을 고친 이유와 전후 화면. [엑셀 기능 전후 기록](../screenshots/20261126-class-xlsx-01/README.md)도 포함 |
+| [검증 기록](FINAL-REVIEW.md) | 현재 앱의 확인 범위와 과거 평가 에이전트의 검증 한계 |
 
-## 포함 파일
+## 제출 전 남은 항목
 
-아래 목록이 검토용 묶음의 전체 파일입니다. 현재 가상 사례 3개에서 생성한 `outputs/`의 9개 파일만 이 경로에서 포함합니다. 일반 평가 산출물은 Git에서 기본 제외합니다.
+로컬 앱은 시연 가능하다. 11월 26일 검토 당시 서로 다른 커밋 날짜는 11월 24·25·26일로 3일이었다. 제출 시에는 11월 19일부터 커밋한 날짜를 다시 세어 5일 기준을 확인한다. 공개 저장소와 배포 주소의 비로그인 접속 확인, 과정 영상과 트레일러 및 제작 코드, 패들릿 제출은 남아 있다. 영상 제작은 추후 진행한다.
+
+## 공개 범위
+
+아래는 현재 작업 폴더에서 선정한 파일 목록이다. 기존 지침의 시험 결과를 포함하며, 11월 19일의 128개 파일 감사 결과는 [당시 기록](../results/v4-feedback-01/submission-audit.json)으로 보존한다. 엑셀 생성에 사용하는 JSZip은 배포본과 라이선스를 함께 포함한다.
+
+작업용 인수인계 파일 3개, 실제 학생 자료, 상업 평가지 원본, 인증 정보, 개인 실행 로그와 일반 산출물은 제외한다. outputs 폴더에서는 이전에 검증한 가상 사례 파일 9개만 포함한다. 이미지 파일은 공개 가상 예제의 전후 스크린샷 8장이다.
+
+## 포함 파일 151개
 
 - `.gitattributes`
 - `.gitignore`
 - `AGENTS.md`
+- `CHECKLIST.md`
 - `DEMO.md`
-- `GOALS.md`
-- `PLAN.md`
-- `README.md`
 - `docs/DATA-PROVENANCE.md`
 - `docs/FINAL-REVIEW.md`
-- `docs/SUBMISSION.md`
 - `docs/official-2022/README.md`
+- `docs/official-2022/source.json`
 - `docs/official-2022/SOURCE.md`
 - `docs/official-2022/SUBMISSION.md`
-- `docs/official-2022/source.json`
+- `docs/SUBMISSION.md`
 - `examples/conflicting_results.json`
 - `examples/document_instruction.json`
 - `examples/duplicate_student.json`
@@ -29,6 +40,7 @@
 - `examples/missing_conversion.json`
 - `examples/official_korean_2022.json`
 - `examples/science_levels.json`
+- `GOALS.md`
 - `outputs/3학년-수학-conflicting_results/v4-feedback-01/draft.json`
 - `outputs/3학년-수학-conflicting_results/v4-feedback-01/final.md`
 - `outputs/3학년-수학-conflicting_results/v4-feedback-01/round-1-validation.json`
@@ -38,12 +50,8 @@
 - `outputs/v4-feedback-01/과학-지정위치/draft.json`
 - `outputs/v4-feedback-01/과학-지정위치/final.md`
 - `outputs/v4-feedback-01/과학-지정위치/round-1-validation.json`
-- `results/COMPARISON.md`
-- `results/EXECUTION-NOTES.md`
-- `results/FINAL-COMMENTS.md`
-- `results/LOOP.md`
-- `results/TEST-RESULTS.md`
-- `results/UNIQUENESS.md`
+- `PLAN.md`
+- `README.md`
 - `results/comparison-with-01/output.json`
 - `results/comparison-with-01/prompt.txt`
 - `results/comparison-with-01/run.json`
@@ -53,6 +61,8 @@
 - `results/comparison-without-01/validation.json`
 - `results/comparison-without/prompt.txt`
 - `results/comparison-without/run.json`
+- `results/COMPARISON.md`
+- `results/EXECUTION-NOTES.md`
 - `results/fault-injection/injection.json`
 - `results/fault-injection/input.json`
 - `results/fault-injection/validation.json`
@@ -62,11 +72,13 @@
 - `results/fault-loop/loop.json`
 - `results/fault-loop/round-1-validation.json`
 - `results/fault-loop/round-2-validation.json`
+- `results/FINAL-COMMENTS.md`
 - `results/instruction-snapshots/AGENTS-v1.md`
 - `results/instruction-snapshots/AGENTS-v2.md`
 - `results/instruction-snapshots/AGENTS-v3.md`
 - `results/instruction-snapshots/validator-v2.txt`
 - `results/loop-control-tests.txt`
+- `results/LOOP.md`
 - `results/manual-review.md`
 - `results/math-loop/loop.json`
 - `results/math-loop/round-1-validation.json`
@@ -101,12 +113,14 @@
 - `results/suite-loop-repair-2/run.json`
 - `results/suite-loop/loop.json`
 - `results/suite-loop/round-1-validation.json`
+- `results/TEST-RESULTS.md`
 - `results/uniqueness-loop-repair-2/output.json`
 - `results/uniqueness-loop-repair-2/prompt.txt`
 - `results/uniqueness-loop-repair-2/run.json`
 - `results/uniqueness-loop/loop.json`
 - `results/uniqueness-loop/round-1-validation.json`
 - `results/uniqueness-loop/round-2-validation.json`
+- `results/UNIQUENESS.md`
 - `results/uniqueness/before.json`
 - `results/uniqueness/input.json`
 - `results/uniqueness/summary.json`
@@ -120,6 +134,28 @@
 - `results/v4-feedback-01/submission-audit.json`
 - `results/v4-feedback-01/unit-tests.txt`
 - `results/v4-feedback-01/validator-limitations.json`
+- `review-app/app.js`
+- `review-app/grades.js`
+- `review-app/index.html`
+- `review-app/review.js`
+- `review-app/sample.js`
+- `review-app/style.css`
+- `review-app/triangle-demo.js`
+- `review-app/vendor/jszip/jszip.min.js`
+- `review-app/vendor/jszip/LICENSE.markdown`
+- `review-app/xlsx.js`
+- `screenshots/20261125-grade4-public-01/01-before.png`
+- `screenshots/20261125-grade4-public-01/02-after.png`
+- `screenshots/20261125-grade4-public-01/README.md`
+- `screenshots/20261125-roster-score-01/01-before.png`
+- `screenshots/20261125-roster-score-01/02-after.png`
+- `screenshots/20261125-roster-score-01/README.md`
+- `screenshots/20261125-sheet-01/01-before.png`
+- `screenshots/20261125-sheet-01/02-after.png`
+- `screenshots/20261125-sheet-01/README.md`
+- `screenshots/20261126-class-xlsx-01/01-before.png`
+- `screenshots/20261126-class-xlsx-01/02-after.png`
+- `screenshots/20261126-class-xlsx-01/README.md`
 - `scripts/audit_submission.py`
 - `scripts/build_reports.py`
 - `scripts/check_feedback_limits.py`
@@ -136,11 +172,3 @@
 - `tests/output.schema.json`
 - `tests/test_loop_control.py`
 - `tests/test_uniqueness.py`
-
-## 제외 파일
-
-- 작업용 인수인계 파일 `START-HERE.md`, `NEW-CHAT-PROMPT.md`, `HANDOFF-BASELINE.json`
-- 비공개 실행 로그와 폴더, 실제 학생 자료, 인증·환경 정보, Git 관리 데이터와 캐시
-- 외부 PDF·이미지·교재 원본, 명시 목록에 없는 일반 평가 산출물과 상위 프로젝트 자료
-
-공식 국어 사례에는 짧은 성취기준 인용과 출처가 있으며 문항·지문·루브릭·학생 점수는 직접 만든 자료입니다. 패턴 검사와 포함 파일 범위는 제출 감사에 기록했습니다. [자료 출처](DATA-PROVENANCE.md) · [공식 인용 범위](official-2022/SOURCE.md)

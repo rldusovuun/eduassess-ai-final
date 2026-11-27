@@ -4,7 +4,7 @@
 <main id="sample-view"><div class="intro"><div><p class="eyebrow">3학년 수학 &nbsp; / &nbsp; 가상 평가</p><h1>분수의 크기 비교</h1><p id="standard"></p></div><div class="summary">검토 대상 <strong>7</strong> <span>명</span> <br>판정 보류 <strong id="held"></strong> <span>명</span></div></div>
 <div class="workspace"><aside><h2>학생 목록</h2><div id="students"></div></aside><article><div id="detail"></div><p id="notice" role="status"></p></article></div></main>
 <main id="review-view" hidden><h1 id="unit"></h1>
-<section id="sheet"><table class="grade-sheet" aria-label="학생별 평가"><thead><tr><th scope="col">학생 이름</th><th scope="col">총점</th><th scope="col">평가 결과</th><th scope="col">평가 문장</th></tr></thead><tbody id="sheet-rows"></tbody></table></section>
+<section id="sheet"><div class="export-actions"><button id="export-class" type="button">전체 학생 엑셀 다운로드</button></div><table class="grade-sheet" aria-label="학생별 평가"><thead><tr><th scope="col">학생 이름</th><th scope="col">총점</th><th scope="col">평가 결과</th><th scope="col">평가 문장</th></tr></thead><tbody id="sheet-rows"></tbody></table></section>
 <section id="student-detail" hidden><div class="detail-actions"><button id="back-sheet">← 학생 목록</button><button id="save-review">수정본 저장</button></div><p id="review-standard"></p>
 <details><summary>수준 제안 기준</summary><p id="rule"></p></details>
 <article class="section"><div class="student-title"><h2 id="student-id" tabindex="-1"></h2><span id="student-score"></span></div>
@@ -13,4 +13,4 @@
 <section id="sentence-support" hidden><h4>이 문장의 근거</h4><ul id="sentence-items"></ul></section></section>
 <details><summary>전체 문항별 정오와 출처</summary><p id="source"></p><ul id="evidence"></ul></details>
 <h3 class="section">교사 수정</h3><label class="field">평가 결과<select id="teacher-level"><option>상</option><option>중</option><option>하</option><option>판정보류</option></select></label><label class="field">판정 사유<textarea id="teacher-reason"></textarea></label><label class="field">평가 문장<textarea id="teacher-sentence"></textarea></label></article></section></main>
-<footer>EduAssess AI &nbsp; · &nbsp; 최종 판단은 교사가 수행합니다.</footer><script defer src="review.js"></script></body></html>
+<footer>EduAssess AI &nbsp; · &nbsp; 최종 판단은 교사가 수행합니다.</footer><script defer src="vendor/jszip/jszip.min.js"></script><script defer src="xlsx.js"></script><script defer src="review.js"></script></body></html>

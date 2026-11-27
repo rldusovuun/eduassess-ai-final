@@ -8,6 +8,8 @@ auth.json
 *.log
 *.pdf
 *.png
+!/screenshots/20261126-class-xlsx-01/01-before.png
+!/screenshots/20261126-class-xlsx-01/02-after.png
 !/screenshots/20261125-sheet-01/01-before.png
 !/screenshots/20261125-sheet-01/02-after.png
 !/screenshots/20261125-roster-score-01/01-before.png
