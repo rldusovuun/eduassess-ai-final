@@ -7,7 +7,7 @@
 [data-grade="상"]{background:#d7efdd;color:#174c2e}
 [data-grade="중"]{background:#dceafa;color:#204e7d}
 [data-grade="하"]{background:#ffe4c4;color:#78400e}
-[data-grade="판정보류"]{background:#ebe4f4;color:#533b71}
+[data-grade="판정보류"]{background:#fce5e3;color:#a32529}
 .field select{display:block;margin-top:4px;font:inherit;padding:8px 14px;border:1px solid currentColor;border-radius:5px}
 .workspace > aside{position:sticky;top:12px}
 .workspace > article{min-width:0;overflow-wrap:anywhere}
@@ -46,3 +46,55 @@
   .grade-sheet th:nth-child(3){width:20%}
   .grade-sheet .tag{font-size:12px;padding:2px 3px;white-space:normal}
 }
+
+/* The class toolbar and sheet share a single reading edge. */
+body{background:#fbfcfb;color:#20332b}
+header{background:#094434;padding:15px max(3vw,24px)}
+.brand{font:700 23px system-ui,sans-serif;letter-spacing:-.035em}
+.brand i{width:25px;height:29px;border:2px solid currentColor;border-radius:4px;font:600 19px/1 system-ui}
+#review-view,.class-toolbar{width:100%;max-width:1540px;margin:auto;padding-inline:clamp(16px,3vw,48px)}
+.class-toolbar,.class-heading,.class-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.class-toolbar{justify-content:space-between;padding-block:30px 22px}
+.class-heading h1{font-size:clamp(28px,3vw,44px);margin:0;letter-spacing:-.055em}
+#class-count{background:#eaf0eb;border-radius:20px;padding:3px 12px;color:#395247;font-weight:650;white-space:nowrap}
+.class-actions button{border:1px solid #185c42;border-radius:7px;padding:9px 16px;font-weight:650}
+#open-file{background:white;color:#17583f}
+#export-class{background:#10543d}
+.grade-sheet{border:1px solid #cfdbd3}
+.grade-sheet th,.grade-sheet td{border:0;border-bottom:1px solid #dde6df;padding:12px 16px}
+.grade-sheet th{background:#e2ede5;font-weight:700}
+.grade-sheet :is(th,td):nth-child(2),.grade-sheet :is(th,td):nth-child(3){text-align:center}
+.grade-sheet .tag{min-width:46px;text-align:center;border-radius:20px;padding:3px 10px;font-weight:700}
+.grade-sheet tbody tr:hover,.grade-sheet tbody tr:focus-within{background:#edf6ef}
+.requires-review,#student-score.requires-review{color:#a32529;font-weight:700}
+.review-note{display:block;margin-top:2px}
+.issue{border-color:#af2b30;background:#fff0ef;color:#852025}
+
+
+@media(max-width:600px){.grade-sheet th,.grade-sheet td{padding:8px 4px}.grade-sheet .tag{min-width:0;padding:2px 4px}}
+
+/* Student review follows the reading order of the class sheet. */
+#student-detail{padding-bottom:18px}
+#student-detail #back-sheet{padding:3px 0;border:0;background:transparent;font-size:15px;font-weight:650}
+.student-overview{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:12px 0 18px;padding:17px 22px;background:#e9f1eb;border-block:1px solid #cdded2}
+.student-overview h2{margin:0;font-size:28px;line-height:1.3}
+#record-id{color:#506658;font-size:13px}
+.student-overview dl,.panel-title{display:flex;align-items:center;gap:20px;margin:0}
+.student-overview dl>div{padding-inline:18px;border-left:1px solid #c5d7cb}
+.student-overview dt,.review-panel h4{font-size:14px;color:#455d50;font-weight:650}
+.student-overview dd{margin:3px 0 0;font-weight:700}
+.review-columns{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:start;gap:20px}
+.review-panel{padding:20px 24px;min-width:0;background:white;border:1px solid #ccdacf;border-radius:10px;overflow-wrap:anywhere}
+.panel-title{justify-content:space-between;padding-bottom:12px;border-bottom:1px solid #dae3dd}
+.panel-title h3{margin:0;font-size:21px}
+.review-panel h4{margin:16px 0 4px}
+#original-sentence{padding:12px 14px;border-left:3px solid #95b7a0;background:#f3f7f4}
+.review-panel summary{font-weight:650}
+.evidence-list{padding-top:14px;margin-top:18px;border-top:1px solid #dbe5de}
+#evidence{list-style:none;padding:0;margin:8px 0}
+#evidence li{padding:7px 0;border-bottom:1px solid #edf1ee}
+#evidence select{font:inherit;padding:3px 5px}
+.teacher-panel{border-top:3px solid #256346}
+.teacher-panel textarea{background:#fcfdfb}
+.teacher-panel #teacher-sentence{min-height:7em}
+@media(max-width:800px){.review-columns{grid-template-columns:1fr}.student-overview dl>div{padding-inline:8px}}

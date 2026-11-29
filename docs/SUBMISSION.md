@@ -17,9 +17,9 @@
 
 아래는 현재 작업 폴더에서 선정한 파일 목록이다. 기존 지침의 시험 결과를 포함하며, 11월 19일의 128개 파일 감사 결과는 [당시 기록](../results/v4-feedback-01/submission-audit.json)으로 보존한다. 엑셀 생성에 사용하는 JSZip은 배포본과 라이선스를 함께 포함한다.
 
-작업용 인수인계 파일 3개, 실제 학생 자료, 상업 평가지 원본, 인증 정보, 개인 실행 로그와 일반 산출물은 제외한다. outputs 폴더에서는 이전에 검증한 가상 사례 파일 9개만 포함한다. 이미지 파일은 공개 가상 예제의 전후 스크린샷 8장이다.
+작업용 인수인계 파일 3개, 실제 학생 자료, 상업 평가지 원본, 인증 정보, 개인 실행 로그와 일반 산출물은 제외한다. outputs 폴더에서는 이전에 검증한 가상 사례 파일 9개만 포함한다. 이미지 파일은 공개 가상 예제의 전후 스크린샷 24장이다.
 
-## 포함 파일 151개
+## 포함 파일 175개
 
 - `.gitattributes`
 - `.gitignore`
@@ -156,6 +156,30 @@
 - `screenshots/20261126-class-xlsx-01/01-before.png`
 - `screenshots/20261126-class-xlsx-01/02-after.png`
 - `screenshots/20261126-class-xlsx-01/README.md`
+- `screenshots/20261127-materials-01/01-before.png`
+- `screenshots/20261127-materials-01/02-after.png`
+- `screenshots/20261127-materials-01/README.md`
+- `screenshots/20261127-json-only-01/01-before.png`
+- `screenshots/20261127-json-only-01/02-after.png`
+- `screenshots/20261127-json-only-01/README.md`
+- `screenshots/20261127-evidence-01/01-before.png`
+- `screenshots/20261127-evidence-01/02-after.png`
+- `screenshots/20261127-evidence-01/README.md`
+- `screenshots/20261127-ox-01/01-before.png`
+- `screenshots/20261127-ox-01/02-after.png`
+- `screenshots/20261127-ox-01/README.md`
+- `screenshots/20261127-sheet-design-01/01-before.png`
+- `screenshots/20261127-sheet-design-01/02-after.png`
+- `screenshots/20261127-sheet-design-01/README.md`
+- `screenshots/20261127-unconfirmed-01/01-before.png`
+- `screenshots/20261127-unconfirmed-01/02-after.png`
+- `screenshots/20261127-unconfirmed-01/README.md`
+- `screenshots/20261127-mark-edit-01/01-before.png`
+- `screenshots/20261127-mark-edit-01/02-after.png`
+- `screenshots/20261127-mark-edit-01/README.md`
+- `screenshots/20261129-detail-design-01/01-before.png`
+- `screenshots/20261129-detail-design-01/02-after.png`
+- `screenshots/20261129-detail-design-01/README.md`
 - `scripts/audit_submission.py`
 - `scripts/build_reports.py`
 - `scripts/check_feedback_limits.py`

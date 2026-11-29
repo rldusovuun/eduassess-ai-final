@@ -4,13 +4,27 @@
   let data, active, dirty = false, request = 0;
   const record = obj => obj !== null && typeof obj === "object" && !Array.isArray(obj);
   const string = x => typeof x === "string";
+  const correctMarks = new Set(["○", "O", "정답"]);
+  const wrongMarks = new Set(["×", "X", "오답"]);
+  const explicitReview = reason => /교사\s*확인\s*필요/.test(reason);
+  get("open-file").onclick = () => get("review-file").click();
 
-  function scoreText(student) {
+  function missingRecord(student, key) {
+    return !Object.hasOwn(student.answers,key) || ["", "미기록"].includes(student.answers[key].trim());
+  }
+
+  function effectiveMark(student, key) {
+    const edits=student.teacher?.markCorrections;
+    return edits && Object.hasOwn(edits,key) ? edits[key] : student.answers[key];
+  }
+
+  function scoreText(student, {compact = false} = {}) {
     const items = Object.keys(data.mapping);
-    if (!items.length) return "점수 자료 없음";
-    const marks = items.map(id => student.answers[id]);
-    const correct = marks.filter(mark => mark === "○").length;
-    const graded = correct + marks.filter(mark => mark === "×").length;
+    if (!items.length) return compact ? "미확인" : "점수 자료 없음";
+    const marks = items.map(id => effectiveMark(student,id));
+    const correct = marks.filter(mark => correctMarks.has(mark)).length;
+    const graded = correct + marks.filter(mark => wrongMarks.has(mark)).length;
+    if (compact && graded < items.length) return "미확인";
     if (!graded) return "점수 미확인";
     if (graded < items.length) return `정답 ${correct}개 · ${items.length - graded}개 미확인`;
     if (Number.isFinite(data.pointsPerItem) && data.pointsPerItem > 0) {
@@ -27,6 +41,9 @@
       if (!record(s) || ![s.id,s.source,s.proposal,s.reason,s.sentence].every(string) ||
           !s.id.trim() || ids.has(s.id) || !record(s.answers)) return false;
       ids.add(s.id);
+      const edits=s.teacher?.markCorrections;
+      if (edits !== undefined && (!record(edits) || !Object.entries(edits).every(([k,v]) =>
+        Object.hasOwn(d.mapping,k) && string(s.answers[k] ?? "") && missingRecord(s,k) && ["O","X"].includes(v)))) return false;
       const refs = s.sentence_items;
       if (refs !== undefined && (!Array.isArray(refs) || !refs.every(k =>
         (string(k) || Number.isInteger(k)) && Object.hasOwn(s.answers,k)))) return false;
@@ -39,30 +56,66 @@
     active = index;
     const s = data.students[index];
     const t = s.teacher ?? {level:s.proposal,reason:s.reason,sentence:s.sentence};
-    get("student-id").textContent = studentName(s) === s.id ? s.id : studentName(s)+" · "+s.id;
+    get("student-id").textContent = studentName(s);
+    get("record-id").textContent = studentName(s) === s.id ? "" : s.id;
+    showLevel(get("current-level"),t);
     get("student-score").textContent = scoreText(s);
+    get("student-score").classList.toggle("requires-review", get("student-score").textContent.includes("미확인"));
     get("proposal").textContent = s.proposal;
     get("proposal").className = "tag";
     get("proposal").dataset.grade = reviewGrade(s.proposal);
     get("basis").textContent = s.reason;
+    get("basis").classList.toggle("requires-review",reviewGrade(s.proposal)==="판정보류" || explicitReview(s.reason));
     get("original-sentence").textContent = s.sentence;
-    const refs = [...new Set((s.sentence_items ?? []).map(String))];
-    get("sentence-support").hidden = !refs.length;
-    get("sentence-items").replaceChildren(...refs.map(k => {
-      const item = document.createElement("li");
-      const mark = s.answers[k];
-      const result = mark === "○" ? "정답" : mark === "×" ? "오답" : mark;
-      item.textContent = k+"번 · "+data.mapping[k]+" · "+result;
-      return item;
-    }));
+    const refs = new Set((s.sentence_items ?? []).map(String));
     get("source").textContent = s.source;
-    get("evidence").replaceChildren(...Object.entries(s.answers).map(([k,v]) => {
+    get("evidence").replaceChildren(...Object.keys(data.mapping).map(k => {
       const li = document.createElement("li");
-      li.textContent = k+"번 · "+data.mapping[k]+" · "+v;
+      li.append(k+"번 · "+data.mapping[k]+" · ");
+      if (missingRecord(s,k)) {
+        const label=document.createElement("label");
+        label.textContent="원자료 미기록 · 교사 확인 ";
+        const control=document.createElement("select");
+        control.setAttribute("aria-label",k+"번 문항 정오 정정");
+        control.add(new Option("미기록",""));
+        control.add(new Option("O · 정답","O"));
+        control.add(new Option("X · 오답","X"));
+        control.value=s.teacher.markCorrections?.[k] || "";
+        control.classList.toggle("requires-review",!control.value);
+        control.onchange=()=>{
+          const edits={...s.teacher.markCorrections};
+          if(control.value) Object.defineProperty(edits,k,{value:control.value,enumerable:true,configurable:true});
+          else delete edits[k];
+          s.teacher.markCorrections=edits;
+          control.classList.toggle("requires-review",!control.value);
+          const cell=get("sheet-rows").rows[index].cells[1];
+          cell.textContent=scoreText(s,{compact:true});
+          cell.classList.toggle("requires-review",cell.textContent==="미확인");
+          get("student-score").textContent=scoreText(s);
+          get("student-score").classList.toggle("requires-review",get("student-score").textContent.includes("미확인"));
+          dirty=true;
+          get("file-message").textContent="문항 기록을 반영했습니다. 교사 수정란에서 평가 결과·사유·문장을 확인한 뒤 수정본을 저장하세요.";
+          get("mark-note").hidden=!Object.keys(edits).length;
+        };
+        label.append(control);li.append(label);
+      } else {
+        const v=s.answers[k];
+        const mark=document.createElement("strong");
+        mark.textContent=correctMarks.has(v) ? "O" : wrongMarks.has(v) ? "X" : v;
+        mark.classList.toggle("requires-review", !correctMarks.has(v) && !wrongMarks.has(v));
+        li.append(mark);
+      }
+      if (refs.has(k)) {
+        const label = document.createElement("small");
+        label.className = "tag";
+        label.textContent = "AI 문장 근거";
+        li.append(" ", label);
+      }
       return li;
     }));
     for (const [k,id] of Object.entries(fields)) get(id).value = t[k];
     get("teacher-level").dataset.grade = t.level;
+    get("mark-note").hidden=!Object.keys(t.markCorrections || {}).length;
     get("sheet").hidden = true;
     get("student-detail").hidden = false;
     get("student-id").focus();
@@ -70,6 +123,19 @@
 
   function studentName(student) {
     return typeof student.name === "string" && student.name.trim() || student.id;
+  }
+
+  function showLevel(cell, teacher) {
+    const badge = document.createElement("span");
+    badge.className = "tag";
+    badge.textContent = badge.dataset.grade = teacher.level;
+    cell.replaceChildren(badge);
+    if (teacher.level !== "판정보류" && explicitReview(teacher.reason)) {
+      const note = document.createElement("small");
+      note.className = "review-note requires-review";
+      note.textContent = "교사 확인 필요";
+      cell.append(note);
+    }
   }
 
   get("back-sheet").onclick = () => {
@@ -89,6 +155,8 @@
     }
     data = next; dirty = false;
     get("unit").textContent = data.unit || "학생별 평가 검토";
+    get("class-count").textContent = "학생 "+data.students.length+"명";
+    get("class-count").hidden = get("export-class").hidden = false;
     get("review-standard").textContent = data.standard || "";
     get("rule").textContent = data.rule;
     get("sheet-rows").replaceChildren(...data.students.map((s,i) => {
@@ -96,11 +164,10 @@
       const name = document.createElement("button");
       name.textContent = studentName(s);
       row.insertCell().append(name);
-      row.insertCell().textContent = scoreText(s);
-      const badge = document.createElement("span");
-      badge.className = "tag";
-      badge.textContent = badge.dataset.grade = s.teacher.level;
-      row.insertCell().append(badge);
+      const score=row.insertCell();
+      score.textContent=scoreText(s, {compact:true});
+      score.classList.toggle("requires-review",score.textContent.includes("미확인"));
+      showLevel(row.insertCell(),s.teacher);
       row.insertCell().textContent = s.teacher.sentence;
       row.onclick = () => select(i);
       return row;
@@ -129,8 +196,8 @@
     for (const [k,field] of Object.entries(fields)) s.teacher[k]=get(field).value;
     const row=get("sheet-rows").rows[active];
     row.cells[3].textContent=s.teacher.sentence;
-    const badge=row.querySelector(".tag");
-    badge.textContent=badge.dataset.grade=s.teacher.level;
+    showLevel(row.cells[2],s.teacher);
+    showLevel(get("current-level"),s.teacher);
     get("teacher-level").dataset.grade=s.teacher.level;
     dirty=true; get("file-message").textContent="저장할 변경 사항이 있습니다.";
   };
