@@ -1,6 +1,6 @@
 # EduAssess AI
 
-**기말 제출 후보** · [로컬 웹앱](review-app/index.html)에서 학생을 선택해 근거와 문장을 검토하고, 학급 전체 문장을 엑셀로 받을 수 있습니다. [개선 전후 체크리스트](CHECKLIST.md) · [공개할 파일과 남은 제출 항목](docs/SUBMISSION.md)
+**[공개 웹앱 열기](https://rldusovuun.github.io/eduassess-ai-final/review-app/)** · 학생을 선택해 근거와 문장을 검토하고, 학급 전체 문장을 엑셀로 받을 수 있습니다. [개선 전후 체크리스트](CHECKLIST.md) · [공개 파일과 남은 제출 항목](docs/SUBMISSION.md)
 
 [4학년 수학 ‘삼각형’ 공개 시연용 웹앱](review-app/index.html)은 직접 만든 5문항과 가상 학생 27명의 결과로 교사의 검토 과정을 보여 줍니다. 파일을 선택하지 않아도 열립니다.
 
@@ -119,7 +119,7 @@ python -m unittest discover -s tests -p "test_*.py" -v
 
 단일 비교와 소수 가상 사례는 기능 시연입니다. 재실행 시 출력이 달라질 수 있으며, 의미 검토도 개발 과정의 Codex 검토로 독립 교사의 평가가 아닙니다. 자동 검사만으로 교육적 타당도나 모든 오류의 부재를 보장하지 않습니다. 최종 판단은 교사가 수행합니다.
 
-이전 버전의 110개 파일은 기준 커밋 `121b9fb`에 공개된 이력이 있습니다. 이번 최종 과제 후보는 로컬 검토본이며 GitHub 푸시는 미실행 상태입니다. [제출 대상과 제외 목록](docs/SUBMISSION.md)
+이전 버전의 110개 파일은 기준 커밋 `121b9fb`에 공개된 이력이 있습니다. 이번 기말 과제는 [별도 공개 저장소](https://github.com/rldusovuun/eduassess-ai-final)에서 관리합니다. [제출 대상과 제외 목록](docs/SUBMISSION.md)
 
 문서 구성은 [참고 저장소](https://github.com/angelboymo3/research-proposal-agent)의 목적·사용법·파일 안내·결과물 연결 방식을 참고했습니다. 지침과 실행 결과는 이 프로젝트의 기존 자료를 사용했습니다.
 
